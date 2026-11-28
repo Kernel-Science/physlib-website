@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "1edac1ae605e2408563022288cfc19452d72afe0",
-  "generatedAt": "2026-11-28T11:06:38.204Z",
+  "commit": "044fec03c76fa14d51aa542517618eeb2151d4e4",
+  "generatedAt": "2026-11-28T22:35:48.350Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -2836,7 +2836,7 @@
       "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/API-map.md",
       "title": "Configuration space of the harmonic oscillator",
       "alpha": true,
-      "abstract": "The one-dimensional harmonic oscillator is a mass on a spring: one particle on a line, pulled back\nby a force proportional to its displacement. Its configuration is a single real coordinate, so its\nconfiguration space is a one-dimensional smooth manifold, a trajectory is a curve from time into\nthat manifold, and the kinetic energy comes from the mass metric, the mass-scaled Euclidean inner\nproduct on tangent vectors. Treated geometrically rather than in coordinates, the configuration\nspace carries a global chart onto the Euclidean model and a map into physical space; smoothness of a\ntrajectory reduces to smoothness of its coordinate curve, the velocity is the derivative of that\ncurve, and the geometric kinetic energy is the familiar mass-scaled expression.",
+      "abstract": "The one-dimensional harmonic oscillator is a mass on a spring: one particle on a line, pulled back\nby a force proportional to its displacement. Its configuration is a single real coordinate, so its\nconfiguration space is a one-dimensional smooth manifold, a trajectory is a curve from time into\nthat manifold, and the kinetic energy comes from the mass metric, the mass-scaled Euclidean inner\nproduct on tangent vectors. Treated geometrically rather than in coordinates, the configuration\nspace carries a global chart onto the Euclidean model and a map into physical space; smoothness of a\ntrajectory reduces to smoothness of its coordinate curve, the velocity is the derivative of that\ncurve, and the geometric kinetic energy agrees with the kinetic energy of the coordinate curve.\nThe spring potential energy depends on the distance from equilibrium and agrees with the\nquadratic potential in the global coordinate. Subtracting it from the kinetic energy gives a\nsmooth Lagrangian on the tangent bundle.",
       "abstractHeading": "Abstract (Alpha)",
       "content": [
         {
@@ -2849,8 +2849,12 @@
               "body": "The configuration space of the classical harmonic oscillator, in the geometric setting of Terek {1},\ncarries a single global coordinate valued in one-dimensional Euclidean space; two configurations are\nequal when their coordinates are, and a configuration can be applied like a function to read off its\ncoordinate. [1] The configuration space carries the topology induced by its global coordinate, and\nis equivalent and homeomorphic to the Euclidean model, which transports Hausdorffness and second\ncountability across. [2]\n\nThe configuration space is a smooth manifold, charted by a single global chart, and that chart is an\nanalytic diffeomorphism onto the Euclidean model. [3] Each tangent space is a finite-dimensional\nnormed real vector space, with a chart-induced continuous linear equivalence to the Euclidean\ncoordinate model. [4] The configuration space maps to the actual position of the particle in\nphysical space {2}, by reading off the underlying coordinate. [5]"
             },
             {
-              "title": "Trajectories and kinetic energy",
-              "body": "A trajectory of the oscillator is a curve from time {3} into the configuration space, with its\ncoordinate curve and its curve of positions in physical space. [6] A trajectory is smooth exactly\nwhen its coordinate curve is, and likewise differentiable; the geometric velocity is a tangent\nvector, and it is the time derivative of the coordinate curve. [7]\n\nThe configuration space carries the oscillator's mass Riemannian metric, the mass-scaled Euclidean\ninner product in global tangent coordinates, which is positive definite and computable in\ncoordinates. [8] The geometric kinetic energy of a tangent vector v is ½ g(v, v) for that metric g,\nand recovers the standard mass-scaled coordinate expression ½ m ‖v‖². [9]"
+              "title": "Trajectories and energy",
+              "body": "A trajectory of the oscillator is a curve from time {3} into the configuration space, with its\ncoordinate curve and its curve of positions in physical space. [6] A trajectory is smooth exactly\nwhen its coordinate curve is, and likewise differentiable; the geometric velocity is a tangent\nvector, and it is the time derivative of the coordinate curve. [7]\n\nThe configuration space carries the oscillator's mass Riemannian metric, the mass-scaled Euclidean\ninner product in global tangent coordinates, which is positive definite and computable in\ncoordinates. [8] The geometric kinetic energy of a tangent vector v is ½ g(v, v) for that metric g,\nand recovers the standard mass-scaled coordinate expression ½ m ‖v‖². [9]\nAlong a trajectory γ, evaluating this metric energy at the velocity at time t gives the kinetic\nenergy of the coordinate curve `γ.coord` at t. [10]\n\nFor a configuration q, let r be the distance from its physical position `q.toSpace` to the\nequilibrium position at the origin. The spring potential energy is ½ k r², where k is the spring\nconstant. Since r equals the norm of the global coordinate `q.val`, this energy agrees with the\ncoordinate potential energy at `q.val`. [11]"
+            },
+            {
+              "title": "The Lagrangian",
+              "body": "The map taking a tangent vector at q to its position and velocity coordinates is jointly smooth\non the tangent bundle. [12] At each such vector the geometric Lagrangian is kinetic energy minus\nspring potential energy. In these coordinates it agrees with the oscillator's coordinate\nLagrangian at every time. Composing the smooth coordinate Lagrangian at time zero with the\nposition and velocity map gives smoothness of the geometric Lagrangian on the tangent bundle. [13]"
             }
           ]
         }
@@ -2864,7 +2868,7 @@
               "text": "ConfigurationSpace",
               "fullName": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace",
               "kind": "structure",
-              "line": 86,
+              "line": 90,
               "doc": "The one-dimensional configuration space `Q` of the harmonic oscillator: the space of possible positions of the oscillator, equipped with a single chosen global coordinate modeled by `EuclideanSpace ℝ (Fin 1)`.",
               "signature": "structure ConfigurationSpace where\n  val : EuclideanSpace ℝ (Fin 1)"
             },
@@ -2875,7 +2879,7 @@
               "text": "ext",
               "fullName": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.ext",
               "kind": "lemma",
-              "line": 95,
+              "line": 99,
               "doc": "Two configurations are equal when their chosen global coordinates are equal.",
               "signature": "lemma ext {x y : ConfigurationSpace} (h : x.val = y.val) : x = y"
             },
@@ -2883,7 +2887,7 @@
               "text": "coe_apply",
               "fullName": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.coe_apply",
               "kind": "lemma",
-              "line": 108,
+              "line": 112,
               "doc": "Applying a configuration as a function reads the corresponding component of its global coordinate.",
               "signature": "lemma coe_apply (x : ConfigurationSpace) (i : Fin 1) : x i = x.val i"
             }
@@ -2898,7 +2902,7 @@
               "text": "valEquiv",
               "fullName": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valEquiv",
               "kind": "def",
-              "line": 129,
+              "line": 133,
               "doc": "The coordinate equivalence between configuration space and its `EuclideanSpace ℝ (Fin 1)` model, given by `ConfigurationSpace.val` with its wrapper inverse.",
               "signature": "def valEquiv : ConfigurationSpace ≃ EuclideanSpace ℝ (Fin 1) where"
             },
@@ -2906,7 +2910,7 @@
               "text": "valHomeomorphism",
               "fullName": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valHomeomorphism",
               "kind": "def",
-              "line": 139,
+              "line": 143,
               "doc": "The global coordinate homeomorphism between configuration space and its `EuclideanSpace ℝ (Fin 1)` model. Continuity in both directions is exactly the universal property of the induced topology, so no norm or isometry structure is involved. This homeomorphism underlies the single global chart used for the smooth-manifold structure.",
               "signature": "def valHomeomorphism : ConfigurationSpace ≃ₜ EuclideanSpace ℝ (Fin 1) where"
             }
@@ -2921,7 +2925,7 @@
               "text": "valDiffeomorph",
               "fullName": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valDiffeomorph",
               "kind": "def",
-              "line": 198,
+              "line": 202,
               "doc": "The global coordinate chart as an analytic diffeomorphism between `ConfigurationSpace` and its `EuclideanSpace ℝ (Fin 1)` model, upgrading `valHomeomorphism` to a smooth identification.",
               "signature": "def valDiffeomorph :\n    ConfigurationSpace ≃ₘ^ω⟮𝓘(ℝ, EuclideanSpace ℝ (Fin 1)), 𝓘(ℝ, EuclideanSpace ℝ (Fin 1))⟯\n      EuclideanSpace ℝ (Fin 1) where"
             },
@@ -2944,7 +2948,7 @@
               "text": "tangentCoord",
               "fullName": "ClassicalMechanics.HarmonicOscillator.tangentCoord",
               "kind": "def",
-              "line": 242,
+              "line": 246,
               "doc": "The chart-induced continuous linear equivalence from the tangent space at `q` to the Euclidean coordinate model `EuclideanSpace ℝ (Fin 1)`.",
               "signature": "def tangentCoord (q : ConfigurationSpace) :\n    TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q ≃L[ℝ] EuclideanSpace ℝ (Fin 1) where"
             },
@@ -2952,7 +2956,7 @@
               "text": "instNormedAddCommGroupTangent",
               "fullName": "ClassicalMechanics.HarmonicOscillator.instNormedAddCommGroupTangent",
               "kind": "instance",
-              "line": 231,
+              "line": 235,
               "doc": "The model-space normed additive group structure on tangent spaces.",
               "signature": "instance instNormedAddCommGroupTangent (q : ConfigurationSpace) :\n    NormedAddCommGroup (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)"
             },
@@ -2960,7 +2964,7 @@
               "text": "instNormedSpaceTangent",
               "fullName": "ClassicalMechanics.HarmonicOscillator.instNormedSpaceTangent",
               "kind": "instance",
-              "line": 236,
+              "line": 240,
               "doc": "The model-space real normed vector space structure on tangent spaces.",
               "signature": "instance instNormedSpaceTangent (q : ConfigurationSpace) :\n    NormedSpace ℝ (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)"
             },
@@ -2968,7 +2972,7 @@
               "text": "instFiniteDimensionalTangent",
               "fullName": "ClassicalMechanics.HarmonicOscillator.instFiniteDimensionalTangent",
               "kind": "instance",
-              "line": 251,
+              "line": 274,
               "doc": "Each tangent space is finite-dimensional because it is linearly equivalent to `EuclideanSpace ℝ (Fin 1)` through `tangentCoord`.",
               "signature": "instance instFiniteDimensionalTangent (q : ConfigurationSpace) :\n    FiniteDimensional ℝ (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)"
             }
@@ -2983,7 +2987,7 @@
               "text": "toSpace",
               "fullName": "ClassicalMechanics.ConfigurationSpace.toSpace",
               "kind": "def",
-              "line": 268,
+              "line": 291,
               "doc": "The position in one-dimensional space associated to the configuration.",
               "signature": "def toSpace (q : ConfigurationSpace) : Space 1"
             },
@@ -2991,7 +2995,7 @@
               "text": "toSpace_apply",
               "fullName": "ClassicalMechanics.ConfigurationSpace.toSpace_apply",
               "kind": "lemma",
-              "line": 272,
+              "line": 295,
               "doc": "The physical-space coordinate associated to a configuration is its chosen global coordinate.",
               "signature": "lemma toSpace_apply (q : ConfigurationSpace) (i : Fin 1) : q.toSpace i = q.val i"
             }
@@ -3084,7 +3088,7 @@
               "text": "massMetricVal",
               "fullName": "ClassicalMechanics.HarmonicOscillator.massMetricVal",
               "kind": "def",
-              "line": 82,
+              "line": 86,
               "doc": "The value of the oscillator mass metric at `q`. It is the mass-scaled pullback of the Euclidean inner product along `tangentCoord q`, so `massMetricVal S q v w = S.m * ⟪tangentCoord q v, tangentCoord q w⟫_ℝ`.",
               "signature": "noncomputable def massMetricVal (S : HarmonicOscillator) (q : ConfigurationSpace) :\n    TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q →L[ℝ]\n      TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q →L[ℝ] ℝ"
             },
@@ -3092,7 +3096,7 @@
               "text": "massMetricVal_apply",
               "fullName": "ClassicalMechanics.HarmonicOscillator.massMetricVal_apply",
               "kind": "lemma",
-              "line": 90,
+              "line": 94,
               "doc": "Applying the mass metric value to two tangent vectors gives the mass-scaled Euclidean inner product of their coordinate representatives.",
               "signature": "lemma massMetricVal_apply\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v w : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    massMetricVal S q v w = S.m * ⟪tangentCoord q v, tangentCoord q w⟫_ℝ"
             },
@@ -3100,7 +3104,7 @@
               "text": "massMetricVal_pos",
               "fullName": "ClassicalMechanics.HarmonicOscillator.massMetricVal_pos",
               "kind": "lemma",
-              "line": 105,
+              "line": 109,
               "doc": "The oscillator mass metric is positive on nonzero tangent vectors.",
               "signature": "lemma massMetricVal_pos\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) (hv : v ≠ 0) :\n    0 < massMetricVal S q v v"
             },
@@ -3108,7 +3112,7 @@
               "text": "massRiemannianMetric",
               "fullName": "ClassicalMechanics.HarmonicOscillator.massRiemannianMetric",
               "kind": "def",
-              "line": 161,
+              "line": 165,
               "doc": "The mass-scaled Euclidean inner product as a Riemannian metric on the oscillator configuration space.",
               "signature": "noncomputable def massRiemannianMetric (S : HarmonicOscillator) :\n    ContMDiffRiemannianMetric 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ω\n      (EuclideanSpace ℝ (Fin 1))\n      (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) : ConfigurationSpace → T…"
             },
@@ -3116,7 +3120,7 @@
               "text": "massRiemannianMetric_pos",
               "fullName": "ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_pos",
               "kind": "lemma",
-              "line": 201,
+              "line": 205,
               "doc": "The oscillator mass Riemannian metric is positive definite.",
               "signature": "lemma massRiemannianMetric_pos\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)\n    (hv : v ≠ 0) :\n    0 < S.massRiemannianMetric.inner q v v"
             },
@@ -3124,7 +3128,7 @@
               "text": "massRiemannianMetric_inner_apply",
               "fullName": "ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_inner_apply",
               "kind": "lemma",
-              "line": 210,
+              "line": 214,
               "doc": "In the global coordinate, the oscillator mass metric is the mass-scaled Euclidean inner product of coordinate representatives.",
               "signature": "lemma massRiemannianMetric_inner_apply\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v w : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    S.massRiemannianMetric.inner q v w =\n      S.m * ⟪tangentCoord q v, tangentCoord …"
             }
@@ -3139,7 +3143,7 @@
               "text": "geometricKineticEnergy",
               "fullName": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy",
               "kind": "def",
-              "line": 180,
+              "line": 184,
               "doc": "The defining formula for the oscillator geometric kinetic energy.",
               "signature": "noncomputable def geometricKineticEnergy\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) : ℝ"
             },
@@ -3147,7 +3151,7 @@
               "text": "geometricKineticEnergy_eq",
               "fullName": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_eq",
               "kind": "lemma",
-              "line": 187,
+              "line": 191,
               "doc": "The geometric kinetic energy is one half the mass Riemannian metric applied to `v` twice.",
               "signature": "lemma geometricKineticEnergy_eq\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    geometricKineticEnergy S q v =\n      (1 / 2 : ℝ) * S.massRiemannianMetric.inner q v v"
             },
@@ -3155,9 +3159,93 @@
               "text": "geometricKineticEnergy_massMetric_eq",
               "fullName": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_massMetric_eq",
               "kind": "lemma",
-              "line": 219,
+              "line": 223,
               "doc": "The metric-induced kinetic energy for the mass metric has the standard harmonic-oscillator coordinate form.",
               "signature": "lemma geometricKineticEnergy_massMetric_eq\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    geometricKineticEnergy S q v =\n      (1 / 2 : ℝ) * S.m * ⟪tangentCoord q v, tan…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 10,
+          "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
+          "declarations": [
+            {
+              "text": "geometricKineticEnergy_eq_kineticEnergy",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_eq_kineticEnergy",
+              "kind": "lemma",
+              "line": 232,
+              "doc": "Along a trajectory, the mass metric gives the kinetic energy of the coordinate curve.",
+              "signature": "lemma geometricKineticEnergy_eq_kineticEnergy (S : HarmonicOscillator) (γ : Trajectory) (t : Time) :\n    S.geometricKineticEnergy (γ t) (γ.velocity t) = S.kineticEnergy γ.coord t"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 11,
+          "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean",
+          "declarations": [
+            {
+              "text": "geometricPotentialEnergy",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy",
+              "kind": "def",
+              "line": 51,
+              "doc": "The spring potential energy is half the spring constant times the squared distance from the equilibrium position at the origin.",
+              "signature": "noncomputable def geometricPotentialEnergy (S : HarmonicOscillator) (q : ConfigurationSpace) : ℝ"
+            },
+            {
+              "text": "geometricPotentialEnergy_eq_potentialEnergy",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy_eq_potentialEnergy",
+              "kind": "lemma",
+              "line": 55,
+              "doc": "The physical displacement and the global coordinate give the same spring potential energy.",
+              "signature": "lemma geometricPotentialEnergy_eq_potentialEnergy\n    (S : HarmonicOscillator) (q : ConfigurationSpace) :\n    S.geometricPotentialEnergy q = S.potentialEnergy q.val"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 12,
+          "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean",
+          "declarations": [
+            {
+              "text": "contMDiff_tangentCoord",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.contMDiff_tangentCoord",
+              "kind": "lemma",
+              "line": 255,
+              "doc": "The global position and velocity coordinates are jointly smooth on the tangent bundle.",
+              "signature": "lemma contMDiff_tangentCoord :\n    ContMDiff (𝓡 1).tangent 𝓘(ℝ, EuclideanSpace ℝ (Fin 1) × EuclideanSpace ℝ (Fin 1)) ∞\n      (fun p : TangentBundle (𝓡 1) ConfigurationSpace =>\n        (p.proj.val, tangentCoord p.proj p.snd))"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 13,
+          "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean",
+          "declarations": [
+            {
+              "text": "geometricLagrangian",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.geometricLagrangian",
+              "kind": "def",
+              "line": 47,
+              "doc": "The kinetic energy of the tangent velocity `v` minus the spring potential energy at `q`.",
+              "signature": "noncomputable def geometricLagrangian\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) : ℝ"
+            },
+            {
+              "text": "geometricLagrangian_eq_lagrangian",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.geometricLagrangian_eq_lagrangian",
+              "kind": "lemma",
+              "line": 54,
+              "doc": "In global position and velocity coordinates, the geometric Lagrangian agrees with the oscillator's coordinate Lagrangian at every time `t`.",
+              "signature": "lemma geometricLagrangian_eq_lagrangian\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)\n    (t : Time) :\n    S.geometricLagrangian q v = S.lagrangian t q.val (tangentCoord q v)"
+            },
+            {
+              "text": "contMDiff_geometricLagrangian",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.contMDiff_geometricLagrangian",
+              "kind": "lemma",
+              "line": 63,
+              "doc": "The geometric Lagrangian is smooth on the tangent bundle of the configuration space.",
+              "signature": "lemma contMDiff_geometricLagrangian\n    (S : HarmonicOscillator) :\n    ContMDiff (𝓡 1).tangent 𝓘(ℝ, ℝ) ∞\n      (fun p : TangentBundle (𝓡 1) ConfigurationSpace =>\n        S.geometricLagrangian p.1 p.2)"
             }
           ],
           "exists": true
@@ -3241,6 +3329,34 @@
           "done": true,
           "citations": [
             9
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            10
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            11
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            12
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            13
           ],
           "alpha": true
         }
@@ -4958,7 +5074,7 @@
               "text": "NewtonianSystem",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem",
               "kind": "structure",
-              "line": 53,
+              "line": 75,
               "doc": "A finite system of point particles satisfying Newton's laws.",
               "signature": "structure NewtonianSystem (d : ℕ) where\n  frame : ReferenceFrame d\n  frame_inertial : frame.IsInertial\n  particles : Multiset frame.Particle\n  internalForces : Multiset (frame.InternalForce particles)\n  externalForces : Multiset (frame.For…"
             },
@@ -4966,7 +5082,7 @@
               "text": "reverse_count_eq",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.reverse_count_eq",
               "kind": "lemma",
-              "line": 162,
+              "line": 184,
               "doc": "A force and its reverse have the same multiplicity.",
               "signature": "lemma reverse_count_eq :\n    system.internalForces.count force.1.reverse = system.internalForces.count force.1"
             },
@@ -4974,7 +5090,7 @@
               "text": "internalForce_sum_zero",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.internalForce_sum_zero",
               "kind": "lemma",
-              "line": 181,
+              "line": 203,
               "doc": "The internal forces cancel in pairs by Newton's third law.",
               "signature": "lemma internalForce_sum_zero (t : ℝ) :\n    (system.internalForces.map (fun f => f.value t)).sum = 0"
             }
@@ -5035,7 +5151,7 @@
               "text": "mass",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.mass",
               "kind": "def",
-              "line": 219,
+              "line": 224,
               "doc": "Total mass.",
               "signature": "def mass : ℝ"
             },
@@ -5043,7 +5159,7 @@
               "text": "momentum",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.momentum",
               "kind": "def",
-              "line": 223,
+              "line": 228,
               "doc": "Total momentum at `t`.",
               "signature": "def momentum : system.Vector"
             },
@@ -5051,7 +5167,7 @@
               "text": "kineticEnergy",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
               "kind": "def",
-              "line": 231,
+              "line": 232,
               "doc": "Total kinetic energy at `t`.",
               "signature": "def kineticEnergy : ℝ"
             },
@@ -5059,7 +5175,7 @@
               "text": "netExternalForce",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.netExternalForce",
               "kind": "def",
-              "line": 227,
+              "line": 240,
               "doc": "Net external force at `t`.",
               "signature": "def netExternalForce : system.Vector"
             }
@@ -5097,8 +5213,8 @@
               "text": "centerOfMass_eq_of_noExternalForces",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_noExternalForces",
               "kind": "lemma",
-              "line": 79,
-              "doc": "The center of mass follows the straight line fixed by its initial position and momentum.",
+              "line": 94,
+              "doc": "With no external forces, the center of mass follows its initial straight-line motion.",
               "signature": "lemma centerOfMass_eq_of_noExternalForces (hExt : S.externalForces = 0) (t₀ t : ℝ) :\n    S.centerOfMass t = S.centerOfMass t₀ + (t - t₀) • (S.mass⁻¹ • S.momentum t₀)"
             }
           ],
@@ -11376,7 +11492,7 @@
               "text": "HasDenseDomain",
               "fullName": "LinearPMap.HasDenseDomain",
               "kind": "def",
-              "line": 113,
+              "line": 111,
               "doc": "A LinearPMap `U` has dense domain iff `U.domain` is dense in `H`.",
               "signature": "def HasDenseDomain (U : H →ₗ.[ℂ] H') : Prop"
             },
@@ -11384,7 +11500,7 @@
               "text": "IsUnbounded",
               "fullName": "LinearPMap.IsUnbounded",
               "kind": "def",
-              "line": 118,
+              "line": 116,
               "doc": "A LinearPMap is an unbounded operator iff it has dense domain and is closable.",
               "signature": "def IsUnbounded (U : H →ₗ.[ℂ] H') : Prop"
             },
@@ -11392,7 +11508,7 @@
               "text": "isClosable_of_continuous",
               "fullName": "LinearPMap.isClosable_of_continuous",
               "kind": "lemma",
-              "line": 404,
+              "line": 397,
               "doc": "Continuous operators are closable.",
               "signature": "lemma isClosable_of_continuous (h : Continuous U) : U.IsClosable"
             },
@@ -11400,7 +11516,7 @@
               "text": "IsClosed.continuous_of_isClosed_domain",
               "fullName": "LinearPMap.IsClosed.continuous_of_isClosed_domain",
               "kind": "lemma",
-              "line": 471,
+              "line": 464,
               "doc": "The **closed graph theorem** for partial linear maps: a closed operator with closed domain is continuous.",
               "signature": "lemma IsClosed.continuous_of_isClosed_domain [CompleteSpace H] [CompleteSpace H']\n    (hU : U.IsClosed) (h : _root_.IsClosed (U.domain : Set H)) :\n    Continuous U"
             }
@@ -11409,21 +11525,21 @@
         },
         {
           "index": 2,
-          "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+          "file": "Physlib/QuantumMechanics/Operators/Symmetric.lean",
           "declarations": [
             {
               "text": "IsSymmetric",
               "fullName": "LinearPMap.IsSymmetric",
               "kind": "def",
-              "line": 123,
-              "doc": "A LinearPMap `T` is symmetric iff `⟪T x, y⟫_ℂ = ⟪x, T y⟫_ℂ` for all `x y : T.domain`.",
+              "line": 57,
+              "doc": "An operator `T` is symmetric if `⟪T x, y⟫_ℂ = ⟪x, T y⟫_ℂ` for all `x y : T.domain`.",
               "signature": "def IsSymmetric (T : H →ₗ.[ℂ] H) : Prop"
             },
             {
               "text": "isSymmetric_iff_inner_map_self_real",
               "fullName": "LinearPMap.isSymmetric_iff_inner_map_self_real",
               "kind": "lemma",
-              "line": 738,
+              "line": 66,
               "doc": null,
               "signature": "lemma isSymmetric_iff_inner_map_self_real :\n    T.IsSymmetric ↔ ∀ x : T.domain, conj ⟪T x, x⟫_ℂ = ⟪T x, x⟫_ℂ"
             }
@@ -11432,39 +11548,39 @@
         },
         {
           "index": 3,
-          "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+          "file": "Physlib/QuantumMechanics/Operators/Symmetric.lean",
           "declarations": [
             {
               "text": "IsSymmetric.isClosable",
               "fullName": "LinearPMap.IsSymmetric.isClosable",
               "kind": "lemma",
-              "line": 746,
-              "doc": null,
-              "signature": "lemma IsSymmetric.isClosable [CompleteSpace H] (h : T.IsSymmetric) (h' : T.HasDenseDomain) :\n    T.IsClosable"
+              "line": 102,
+              "doc": "A densely-defined symmetric operator on a Hilbert space is closable.",
+              "signature": "lemma isClosable [CompleteSpace H] (h' : T.HasDenseDomain) : T.IsClosable"
             },
             {
               "text": "IsSymmetric.closure",
               "fullName": "LinearPMap.IsSymmetric.closure",
               "kind": "lemma",
-              "line": 824,
+              "line": 166,
               "doc": "The closure of a symmetric densely-defined operator is symmetric: `T††` is a symmetric closed extension of `T`, so it extends `T.closure`, whose symmetry then descends.",
-              "signature": "lemma IsSymmetric.closure [CompleteSpace H] (hsym : T.IsSymmetric) (hdense : T.HasDenseDomain) :\n    T.closure.IsSymmetric"
+              "signature": "lemma closure [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure.IsSymmetric"
             },
             {
               "text": "IsSymmetric.add",
               "fullName": "LinearPMap.IsSymmetric.add",
               "kind": "lemma",
-              "line": 794,
+              "line": 135,
               "doc": null,
-              "signature": "lemma IsSymmetric.add (h₁ : T₁.IsSymmetric) (h₂ : T₂.IsSymmetric) : (T₁ + T₂).IsSymmetric"
+              "signature": "protected lemma add (h₂ : T₂.IsSymmetric) : (T + T₂).IsSymmetric"
             },
             {
               "text": "IsSymmetric.pow",
               "fullName": "LinearPMap.IsSymmetric.pow",
               "kind": "lemma",
-              "line": 775,
+              "line": 116,
               "doc": null,
-              "signature": "lemma IsSymmetric.pow (h : T.IsSymmetric) (n : ℕ) : (T ^ n).IsSymmetric"
+              "signature": "protected lemma pow (n : ℕ) : (T ^ n).IsSymmetric"
             }
           ],
           "exists": true
@@ -11477,7 +11593,7 @@
               "text": "IsSelfAdjoint.isSymmetric",
               "fullName": "LinearPMap.IsSelfAdjoint.isSymmetric",
               "kind": "lemma",
-              "line": 95,
+              "line": 97,
               "doc": "A self-adjoint operator is symmetric.",
               "signature": "lemma isSymmetric : T.IsSymmetric"
             },
@@ -11534,7 +11650,7 @@
               "text": "adjoint_smul",
               "fullName": "LinearPMap.adjoint_smul",
               "kind": "lemma",
-              "line": 312,
+              "line": 305,
               "doc": null,
               "signature": "lemma adjoint_smul [CompleteSpace H] (U : H →ₗ.[ℂ] H') {c : ℂ} (hc : c ≠ 0) :\n    (c • U)† = conj c • U†"
             },
@@ -11542,7 +11658,7 @@
               "text": "adjoint_neg",
               "fullName": "LinearPMap.adjoint_neg",
               "kind": "lemma",
-              "line": 324,
+              "line": 317,
               "doc": null,
               "signature": "lemma adjoint_neg [CompleteSpace H] (U : H →ₗ.[ℂ] H') : (-U)† = -U†"
             },
@@ -11550,7 +11666,7 @@
               "text": "adjoint_antitone",
               "fullName": "LinearPMap.adjoint_antitone",
               "kind": "lemma",
-              "line": 327,
+              "line": 320,
               "doc": null,
               "signature": "lemma adjoint_antitone [CompleteSpace H]\n    (h₁₂ : U₁.HasDenseDomain ∨ ¬U₂.HasDenseDomain) (h_le : U₁ ≤ U₂) : U₂† ≤ U₁†"
             },
@@ -11558,7 +11674,7 @@
               "text": "adjoint_add_le_add_adjoint",
               "fullName": "LinearPMap.adjoint_add_le_add_adjoint",
               "kind": "lemma",
-              "line": 345,
+              "line": 338,
               "doc": null,
               "signature": "lemma adjoint_add_le_add_adjoint [CompleteSpace H]\n    (U₁ U₂ : H →ₗ.[ℂ] H') (h₁₂ : (U₁ + U₂).HasDenseDomain) : U₁† + U₂† ≤ (U₁ + U₂)†"
             },
@@ -11566,7 +11682,7 @@
               "text": "adjoint_compRestricted_le_compRestricted_adjoint",
               "fullName": "LinearPMap.adjoint_compRestricted_le_compRestricted_adjoint",
               "kind": "lemma",
-              "line": 366,
+              "line": 359,
               "doc": null,
               "signature": "lemma adjoint_compRestricted_le_compRestricted_adjoint [CompleteSpace H] [CompleteSpace H']\n    (hV : V.HasDenseDomain) (hVU : (V ∘ᵣ U).HasDenseDomain) : U† ∘ᵣ V† ≤ (V ∘ᵣ U)†"
             },
@@ -11574,7 +11690,7 @@
               "text": "IsUnbounded.adjoint",
               "fullName": "LinearPMap.IsUnbounded.adjoint",
               "kind": "lemma",
-              "line": 652,
+              "line": 645,
               "doc": null,
               "signature": "lemma IsUnbounded.adjoint [CompleteSpace H] [CompleteSpace H'] (h : U.IsUnbounded) :\n    U†.IsUnbounded"
             },
@@ -11582,7 +11698,7 @@
               "text": "IsUnbounded.adjoint_closure_eq_adjoint",
               "fullName": "LinearPMap.IsUnbounded.adjoint_closure_eq_adjoint",
               "kind": "lemma",
-              "line": 675,
+              "line": 668,
               "doc": null,
               "signature": "lemma IsUnbounded.adjoint_closure_eq_adjoint [CompleteSpace H] (h : U.IsUnbounded) :\n    U.closure† = U†"
             },
@@ -11590,7 +11706,7 @@
               "text": "IsUnbounded.adjoint_adjoint_eq_closure",
               "fullName": "LinearPMap.IsUnbounded.adjoint_adjoint_eq_closure",
               "kind": "lemma",
-              "line": 685,
+              "line": 678,
               "doc": null,
               "signature": "lemma IsUnbounded.adjoint_adjoint_eq_closure [CompleteSpace H] [CompleteSpace H']\n    (h : U.IsUnbounded) :\n    U†† = U.closure"
             }
@@ -11605,7 +11721,7 @@
               "text": "IsSymmetric.isSelfAdjoint_of_range_eq_top",
               "fullName": "LinearPMap.IsSymmetric.isSelfAdjoint_of_range_eq_top",
               "kind": "lemma",
-              "line": 53,
+              "line": 55,
               "doc": "Self-adjointness from surjectivity of `T ± i`: a symmetric, densely-defined operator `T` for which `T + I • 1` and `T - I • 1` both have full range is self-adjoint.",
               "signature": "lemma IsSymmetric.isSelfAdjoint_of_range_eq_top (hsym : T.IsSymmetric) (hdense : T.HasDenseDomain)\n    (hadd : (T + I • 1).toFun.range = ⊤) (hsub : (T - I • 1).toFun.range = ⊤) :\n    IsSelfAdjoint T"
             },
@@ -11613,7 +11729,7 @@
               "text": "IsSymmetric.isSelfAdjoint_iff",
               "fullName": "LinearPMap.IsSymmetric.isSelfAdjoint_iff",
               "kind": "lemma",
-              "line": 44,
+              "line": 46,
               "doc": "A densely-defined symmetric operators is self-adjoint *if and only if* it has the same domain as its adjoint.",
               "signature": "lemma IsSymmetric.isSelfAdjoint_iff (h : T.IsSymmetric) (h' : T.HasDenseDomain) :\n    IsSelfAdjoint T ↔ T†.domain = T.domain"
             }
@@ -11628,7 +11744,7 @@
               "text": "unitaryConj",
               "fullName": "LinearPMap.unitaryConj",
               "kind": "def",
-              "line": 584,
+              "line": 577,
               "doc": "The conjugation `u A u⁻¹` of a partially-defined operator `A : H →ₗ.[ℂ] H` by a unitary `u : H ≃ₗᵢ[ℂ] H'`, with domain `u (A.domain) = u⁻¹ ⁻¹' (A.domain)` and action `y ↦ u (A (u⁻¹ y))`. Since `u` and `u⁻¹` are `ℂ`-linear, the result is again `ℂ`-linear.",
               "signature": "def unitaryConj : H' →ₗ.[ℂ] H' where"
             },
@@ -11636,7 +11752,7 @@
               "text": "mem_unitaryConj_domain_iff",
               "fullName": "LinearPMap.mem_unitaryConj_domain_iff",
               "kind": "lemma",
-              "line": 592,
+              "line": 585,
               "doc": "Membership in the conjugated domain: `x ∈ D(u A u⁻¹) ↔ u⁻¹ x ∈ D(A)`.",
               "signature": "lemma mem_unitaryConj_domain_iff {x : H'} :\n    x ∈ (unitaryConj u A).domain ↔ u.symm x ∈ A.domain"
             },
@@ -11644,7 +11760,7 @@
               "text": "unitaryConj_apply",
               "fullName": "LinearPMap.unitaryConj_apply",
               "kind": "lemma",
-              "line": 596,
+              "line": 589,
               "doc": "The defining formula `(u A u⁻¹) x = u (A (u⁻¹ x))`.",
               "signature": "lemma unitaryConj_apply (x : (unitaryConj u A).domain) :\n    unitaryConj u A x = u (A ⟨u.symm (x : H'), (mem_unitaryConj_domain_iff u A).mp x.2⟩)"
             },
@@ -11652,7 +11768,7 @@
               "text": "IsFormalAdjoint.unitaryConj",
               "fullName": "LinearPMap.IsFormalAdjoint.unitaryConj",
               "kind": "lemma",
-              "line": 613,
+              "line": 606,
               "doc": "Unitary conjugation preserves formal adjointness. If `A` is a formal adjoint of `B`, then `u A u⁻¹` is a formal adjoint of `u B u⁻¹`. Unitary conjugation preserves symmetry when `A = B`.",
               "signature": "lemma IsFormalAdjoint.unitaryConj {B : H →ₗ.[ℂ] H} (h : A.IsFormalAdjoint B) :\n    (unitaryConj u A).IsFormalAdjoint (unitaryConj u B)"
             },
@@ -11660,7 +11776,7 @@
               "text": "HasDenseDomain.unitaryConj_dense_domain",
               "fullName": "LinearPMap.HasDenseDomain.unitaryConj_dense_domain",
               "kind": "lemma",
-              "line": 625,
+              "line": 618,
               "doc": "If `A` has dense domain, then so does `u A u⁻¹`: the domain `u⁻¹ ⁻¹' (A.domain)` is the preimage of a dense set under a homeomorphism.",
               "signature": "lemma HasDenseDomain.unitaryConj_dense_domain (hdense : A.HasDenseDomain) :\n    (unitaryConj u A).HasDenseDomain"
             },
@@ -11668,7 +11784,7 @@
               "text": "unitaryConj_sub_smul_surjective",
               "fullName": "LinearPMap.unitaryConj_sub_smul_surjective",
               "kind": "lemma",
-              "line": 629,
+              "line": 622,
               "doc": "If `A - z` is surjective for a scalar `z : ℂ`, then so is `u A u⁻¹ - z`.",
               "signature": "lemma unitaryConj_sub_smul_surjective {z : ℂ} (h : Function.Surjective (A - z • 1).toFun) :\n    Function.Surjective (unitaryConj u A - z • 1).toFun"
             }
@@ -23752,17 +23868,17 @@
               "text": "deriv",
               "fullName": "SpaceTime.deriv",
               "kind": "def",
-              "line": 84,
+              "line": 85,
               "doc": "The derivative of a function `SpaceTime d → ℝ` along the `μ` coordinate.",
               "signature": "noncomputable def deriv {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) : SpaceTime d → M"
             },
             {
-              "text": "tensorDeriv",
-              "fullName": "SpaceTime.tensorDeriv",
+              "text": "derivOfTensor",
+              "fullName": "SpaceTime.derivOfTensor",
               "kind": "def",
-              "line": 566,
+              "line": 567,
               "doc": "The derivative of a tensor, as a tensor.",
-              "signature": "def tensorDeriv (f : SpaceTime d → M) :\n    SpaceTime d → Lorentz.CoVector d ⊗[ℝ] M"
+              "signature": "def derivOfTensor (f : SpaceTime d → M) :\n    SpaceTime d → Lorentz.CoVector d ⊗[ℝ] M"
             }
           ],
           "exists": true
@@ -23772,20 +23888,20 @@
           "file": "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
           "declarations": [
             {
-              "text": "manifoldDeriv",
-              "fullName": "SpaceTime.manifoldDeriv",
+              "text": "derivOfManifold",
+              "fullName": "SpaceTime.derivOfManifold",
               "kind": "def",
-              "line": 99,
+              "line": 100,
               "doc": "The derivative of a function from `SpaceTime d` to a manifold along the `μ` coordinate, as a tangent vector at the value of the function.",
-              "signature": "noncomputable def manifoldDeriv {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N) :\n …"
+              "signature": "noncomputable def derivOfManifold {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N) :…"
             },
             {
-              "text": "manifoldDeriv_eq",
-              "fullName": "SpaceTime.manifoldDeriv_eq",
+              "text": "derivOfManifold_eq",
+              "fullName": "SpaceTime.derivOfManifold_eq",
               "kind": "lemma",
-              "line": 106,
+              "line": 107,
               "doc": null,
-              "signature": "lemma manifoldDeriv_eq {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N)\n    (y : Spa…"
+              "signature": "lemma derivOfManifold_eq {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N)\n    (y : S…"
             }
           ],
           "exists": true
@@ -23795,20 +23911,15 @@
           "file": "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
           "declarations": [
             {
-              "text": "distDeriv",
-              "fullName": "SpaceTime.distDeriv",
-              "kind": "def",
-              "line": 455,
-              "doc": "Given a distribution (function) `f : SpaceTime d →d[ℝ] M` the derivative of `f` in direction `μ`.",
-              "signature": "noncomputable def distDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin 1 ⊕ Fin d) : ((SpaceTime d) →d[ℝ] M) →ₗ[ℝ] (SpaceTime d) →d[ℝ] M where"
+              "text": "derivOfDist"
             },
             {
-              "text": "distTensorDeriv",
-              "fullName": "SpaceTime.distTensorDeriv",
+              "text": "derivOfDistTensor",
+              "fullName": "SpaceTime.derivOfDistTensor",
               "kind": "def",
-              "line": 641,
+              "line": 642,
               "doc": "The derivative of a tensor, as a tensor for distributions.",
-              "signature": "def distTensorDeriv {M d} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] :\n    ((SpaceTime d) →d[ℝ] M) →ₗ[ℝ] ((SpaceTime d) →d[ℝ] Lorentz.CoVector d ⊗[ℝ] M) where"
+              "signature": "def derivOfDistTensor {M d} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] :\n    ((SpaceTime d) →d[ℝ] M) →ₗ[ℝ] ((SpaceTime d) →d[ℝ] Lorentz.CoVector d ⊗[ℝ] M) where"
             }
           ],
           "exists": true
@@ -23924,12 +24035,20 @@
               "signature": "def timeSliceLinearEquiv {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]\n    (c : SpeedOfLight := 1) :\n    (SpaceTime d → M) ≃ₗ[ℝ] (Time → Space d → M) where"
             },
             {
-              "text": "distTimeSlice",
-              "fullName": "SpaceTime.distTimeSlice",
+              "text": "timeSliceOfDist",
+              "fullName": "SpaceTime.timeSliceOfDist",
               "kind": "def",
               "line": 122,
               "doc": "The time slice of a distribution on `SpaceTime d` to form a distribution on `Time × Space d`.",
-              "signature": "noncomputable def distTimeSlice{F} [NormedAddCommGroup F] [NormedSpace ℝ F]\n    (c : SpeedOfLight := 1) :\n    Distribution (⟨Set.univ (α := SpaceTime d), isOpen_univ⟩) F ⊤ ≃L[ℝ]\n    Distribution (⟨Set.univ (α := Time × Space d), isOpen_uni…"
+              "signature": "noncomputable def timeSliceOfDist {F} [NormedAddCommGroup F] [NormedSpace ℝ F]\n    (c : SpeedOfLight := 1) :\n    Distribution (⟨Set.univ (α := SpaceTime d), isOpen_univ⟩) F ⊤ ≃L[ℝ]\n    Distribution (⟨Set.univ (α := Time × Space d), isOpen_…"
+            },
+            {
+              "text": "timeSliceOfTempDist",
+              "fullName": "SpaceTime.timeSliceOfTempDist",
+              "kind": "def",
+              "line": 146,
+              "doc": "The time slice of a tempered distribution on `SpaceTime d` to form a distribution on `Time × Space d`.",
+              "signature": "noncomputable def timeSliceOfTempDist {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (c : SpeedOfLight := 1) :\n    ((SpaceTime d) →d[ℝ] M) ≃L[ℝ] ((Time × Space d) →d[ℝ] M) where"
             }
           ],
           "exists": true
@@ -30127,7 +30246,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 707,
+      "leanFiles": 713,
       "hasApiMap": false
     },
     {
@@ -30152,7 +30271,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics",
-      "leanFiles": 59,
+      "leanFiles": 61,
       "hasApiMap": false
     },
     {
@@ -30177,12 +30296,12 @@
     },
     {
       "path": "Physlib/ClassicalMechanics/HarmonicOscillator",
-      "leanFiles": 13,
+      "leanFiles": 15,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric",
-      "leanFiles": 3,
+      "leanFiles": 5,
       "hasApiMap": true
     },
     {
@@ -30727,7 +30846,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 38,
+      "leanFiles": 39,
       "hasApiMap": false
     },
     {
@@ -30742,7 +30861,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory/CStarAlgebra",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
@@ -30872,7 +30991,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics",
-      "leanFiles": 64,
+      "leanFiles": 67,
       "hasApiMap": false
     },
     {
@@ -30897,7 +31016,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces",
-      "leanFiles": 17,
+      "leanFiles": 19,
       "hasApiMap": false
     },
     {
@@ -30937,7 +31056,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics/Operators",
-      "leanFiles": 25,
+      "leanFiles": 26,
       "hasApiMap": true
     },
     {

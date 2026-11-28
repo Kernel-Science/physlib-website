@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "1edac1ae605e2408563022288cfc19452d72afe0",
+  "revision": "044fec03c76fa14d51aa542517618eeb2151d4e4",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3014,6 +3014,8 @@
     "Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean",
     "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean",
     "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
+    "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean",
+    "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean",
     "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Trajectory.lean",
     "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/AmplitudePhase.lean",
     "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Basic.lean",
@@ -3309,6 +3311,7 @@
     "Physlib/ProbabilisticTheory/CStarAlgebra/Basic.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/Channel.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean",
+    "Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/State.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean",
     "Physlib/ProbabilisticTheory/Channel/Basic.lean",
@@ -3432,6 +3435,7 @@
     "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean",
     "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/TISE.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/Basic.lean",
+    "Physlib/QuantumMechanics/HilbertSpaces/Effect.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Basic.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Basic.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Gaussians.lean",
@@ -3448,6 +3452,7 @@
     "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/SchwartzSubmodule.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/SobolevSubmodule.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/TensorProducts/CompleteTensorProduct.lean",
+    "Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean",
     "Physlib/QuantumMechanics/Hydrogen/Basic.lean",
     "Physlib/QuantumMechanics/Hydrogen/LaplaceRungeLenzVector.lean",
     "Physlib/QuantumMechanics/Hydrogen/Rydberg.lean",
@@ -3476,6 +3481,7 @@
     "Physlib/QuantumMechanics/Operators/StateObservables/ExpectedValue.lean",
     "Physlib/QuantumMechanics/Operators/StateObservables/IsEigenvector.lean",
     "Physlib/QuantumMechanics/Operators/StateObservables/Variance.lean",
+    "Physlib/QuantumMechanics/Operators/Symmetric.lean",
     "Physlib/QuantumMechanics/Operators/Uncertainty.lean",
     "Physlib/QuantumMechanics/PlanckConstant.lean",
     "Physlib/QuantumMechanics/PoschlTeller/Basic.lean",
