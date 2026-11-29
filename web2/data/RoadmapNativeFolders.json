@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "044fec03c76fa14d51aa542517618eeb2151d4e4",
+  "revision": "ef0190f1b59a6504b8e4f7815a24fecbcce7f90c",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3162,6 +3162,7 @@
     "Physlib/Mathematics/ForMathlib/Cutoff.lean",
     "Physlib/Mathematics/ForMathlib/DataStructures/Matrix/LieTrace.lean",
     "Physlib/Mathematics/ForMathlib/Distribution.lean",
+    "Physlib/Mathematics/ForMathlib/Exponential.lean",
     "Physlib/Mathematics/ForMathlib/FDerivCurry.lean",
     "Physlib/Mathematics/ForMathlib/Fin.lean",
     "Physlib/Mathematics/ForMathlib/Fin/Involutions.lean",
@@ -3309,10 +3310,13 @@
     "Physlib/Particles/SuperSymmetry/SU5/Potential.lean",
     "Physlib/ProbabilisticTheory/Basic.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/Basic.lean",
+    "Physlib/ProbabilisticTheory/CStarAlgebra/Centered.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/Channel.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean",
+    "Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/State.lean",
+    "Physlib/ProbabilisticTheory/CStarAlgebra/Statistics.lean",
     "Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean",
     "Physlib/ProbabilisticTheory/Channel/Basic.lean",
     "Physlib/ProbabilisticTheory/Channel/Convex.lean",

@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "044fec03c76fa14d51aa542517618eeb2151d4e4",
-  "generatedAt": "2026-11-28T22:35:48.350Z",
+  "commit": "ef0190f1b59a6504b8e4f7815a24fecbcce7f90c",
+  "generatedAt": "2026-11-29T11:09:01.678Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -2480,7 +2480,7 @@
               "text": "PhaseSpace.normedSpaceDiffeomorph",
               "fullName": "ClassicalMechanics.PhaseSpace.normedSpaceDiffeomorph",
               "kind": "def",
-              "line": 125,
+              "line": 124,
               "doc": "Global covector-position coordinates on the phase space of a real normed space.",
               "signature": "noncomputable def normedSpaceDiffeomorph :\n    PhaseSpace 𝓘(ℝ, E) ⟨E⟩ ≃ₘ^∞ ⟮(𝓘(ℝ, E)).prod 𝓘(ℝ, E →L[ℝ] ℝ),\n      𝓘(ℝ, (E →L[ℝ] ℝ) × E)⟯ (E →L[ℝ] ℝ) × E where"
             },
@@ -2488,7 +2488,7 @@
               "text": "PhaseSpace.innerProductSpaceDiffeomorph",
               "fullName": "ClassicalMechanics.PhaseSpace.innerProductSpaceDiffeomorph",
               "kind": "def",
-              "line": 186,
+              "line": 185,
               "doc": "Global momentum-vector-position coordinates, using the real Hilbert-space Riesz map.",
               "signature": "noncomputable def innerProductSpaceDiffeomorph :\n    PhaseSpace 𝓘(ℝ, E) ⟨E⟩ ≃ₘ^∞ ⟮(𝓘(ℝ, E)).prod 𝓘(ℝ, E →L[ℝ] ℝ),\n      𝓘(ℝ, E × E)⟯ E × E"
             }
@@ -21665,7 +21665,7 @@
               "text": "permT_toComplex",
               "fullName": "realLorentzTensor.permT_toComplex",
               "kind": "lemma",
-              "line": 441,
+              "line": 440,
               "doc": "The map `toComplex` commutes with permT.",
               "signature": "lemma permT_toComplex {n m : ℕ}\n    {c : Fin n → realLorentzTensor.Color}\n    {c1 : Fin m → realLorentzTensor.Color}\n    {σ : Fin m → Fin n} (h : IsReindexing c c1 σ) (t : ℝT(3, c)) :\n    toComplex (permT (S := realLorentzTensor) σ h t)\n  …"
             },
@@ -21673,7 +21673,7 @@
               "text": "prodT_toComplex",
               "fullName": "realLorentzTensor.prodT_toComplex",
               "kind": "lemma",
-              "line": 523,
+              "line": 522,
               "doc": "The map `toComplex` commutes with prodT.",
               "signature": "lemma prodT_toComplex {n m : ℕ}\n    {c : Fin n → realLorentzTensor.Color}\n    {c1 : Fin m → realLorentzTensor.Color}\n    (t : ℝT(3, c)) (t1 : ℝT(3, c1)) :\n    toComplex (c := Fin.append c c1) (prodT (S := realLorentzTensor) t t1)\n      =\n …"
             },
@@ -21681,7 +21681,7 @@
               "text": "contrT_toComplex",
               "fullName": "realLorentzTensor.contrT_toComplex",
               "kind": "lemma",
-              "line": 602,
+              "line": 601,
               "doc": "The map `toComplex` commutes with `contrT`.",
               "signature": "lemma contrT_toComplex {n : ℕ}\n    {c : Fin (n + 1 + 1) → realLorentzTensor.Color} {i j : Fin (n + 1 + 1)}\n    (h : i ≠ j ∧ (realLorentzTensor).τ (c i) = c j) (t : ℝT(3, c)) :\n    toComplex (c := c ∘ Fin.succSuccAbove i j) (contrT (S := re…"
             },
@@ -21689,7 +21689,7 @@
               "text": "evalT_toComplex",
               "fullName": "realLorentzTensor.evalT_toComplex",
               "kind": "lemma",
-              "line": 693,
+              "line": 692,
               "doc": "The map `toComplex` commutes with `evalT`.",
               "signature": "lemma evalT_toComplex {n : ℕ}\n    {c : Fin (n + 1) → realLorentzTensor.Color}\n    (i : Fin (n + 1)) (b : Fin 1 ⊕ Fin 3) (t : ℝT(3, c)) :\n    toComplex (c := c ∘ i.succAbove)\n        ((TensorSpecies.Tensor.evalT (S := realLorentzTensor) (c …"
             }
@@ -30246,7 +30246,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 713,
+      "leanFiles": 717,
       "hasApiMap": false
     },
     {
@@ -30531,7 +30531,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 67,
+      "leanFiles": 68,
       "hasApiMap": false
     },
     {
@@ -30551,7 +30551,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 26,
+      "leanFiles": 27,
       "hasApiMap": false
     },
     {
@@ -30846,7 +30846,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 39,
+      "leanFiles": 42,
       "hasApiMap": false
     },
     {
@@ -30861,7 +30861,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory/CStarAlgebra",
-      "leanFiles": 6,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
