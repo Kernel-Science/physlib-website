@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "ef0190f1b59a6504b8e4f7815a24fecbcce7f90c",
-  "generatedAt": "2026-11-29T11:09:01.678Z",
+  "commit": "56297682d869d466f228cdf8b01dd8ec50093d73",
+  "generatedAt": "2026-11-30T12:10:17.788Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -1417,7 +1417,7 @@
               "text": "ConfigurationSpace",
               "fullName": "ClassicalMechanics.ConfigurationSpace",
               "kind": "structure",
-              "line": 46,
+              "line": 45,
               "doc": "A smooth manifold without boundary.",
               "signature": "structure ConfigurationSpace (I : ModelWithCorners ℝ E H) where\n  carrier : Type*\n  [topologicalSpace : TopologicalSpace carrier]\n  [chartedSpace : ChartedSpace H carrier]\n  [isManifold : IsManifold I ∞ carrier]\n  [boundarylessManifold : B…"
             }
@@ -2016,7 +2016,7 @@
               "text": "ConfigurationSpace",
               "fullName": "ClassicalMechanics.ConfigurationSpace",
               "kind": "structure",
-              "line": 46,
+              "line": 45,
               "doc": "A smooth manifold without boundary.",
               "signature": "structure ConfigurationSpace (I : ModelWithCorners ℝ E H) where\n  carrier : Type*\n  [topologicalSpace : TopologicalSpace carrier]\n  [chartedSpace : ChartedSpace H carrier]\n  [isManifold : IsManifold I ∞ carrier]\n  [boundarylessManifold : B…"
             }
@@ -3439,7 +3439,7 @@
               "text": "LagrangianSystem.action",
               "fullName": "ClassicalMechanics.LagrangianSystem.action",
               "kind": "def",
-              "line": 125,
+              "line": 126,
               "doc": "The action `∫ L(t, γ, γ̇) dt` over `[t₀, t₁]`.",
               "signature": "noncomputable def action (γ : Time → M) (t₀ t₁ : Time) : ℝ"
             }
@@ -3454,7 +3454,7 @@
               "text": "LagrangianSystem.action_eq_integral_coord",
               "fullName": "ClassicalMechanics.LagrangianSystem.action_eq_integral_coord",
               "kind": "lemma",
-              "line": 134,
+              "line": 135,
               "doc": "The action is the integral over `[0, t₁ -ᵥ t₀]` of `S.coord t₀ (s, q s, q' s)`, where `q τ = γ (τ +ᵥ t₀)` and `q' = deriv q`.",
               "signature": "lemma action_eq_integral_coord (S : LagrangianSystem 𝓘(ℝ, E) ⟨E⟩) (γ : Time → E) (t₀ t₁ : Time) :\n    S.action γ t₀ t₁ = ∫ s in Set.Icc 0 (t₁ -ᵥ t₀),\n      S.coord t₀ (s, γ (s +ᵥ t₀), deriv (fun τ : ℝ ↦ γ (τ +ᵥ t₀)) s)"
             }
@@ -23591,7 +23591,7 @@
               "text": "distDiv",
               "fullName": "Space.distDiv",
               "kind": "def",
-              "line": 178,
+              "line": 209,
               "doc": "The divergence of a distribution `(Space d) →d[ℝ] (EuclideanSpace ℝ (Fin d))` as a distribution `(Space d) →d[ℝ] ℝ`.",
               "signature": "noncomputable def distDiv {d} :\n    ((Space d) →d[ℝ] (EuclideanSpace ℝ (Fin d))) →ₗ[ℝ] (Space d) →d[ℝ] ℝ where"
             }
@@ -23606,7 +23606,7 @@
               "text": "distCurl",
               "fullName": "Space.distCurl",
               "kind": "def",
-              "line": 774,
+              "line": 810,
               "doc": "The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.",
               "signature": "noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →ₗ[ℝ]\n    (Space) →d[ℝ] (EuclideanSpace ℝ (Fin 3)) where"
             }
@@ -24376,7 +24376,7 @@
               "text": "Time.deriv",
               "fullName": "Time.deriv",
               "kind": "def",
-              "line": 74,
+              "line": 75,
               "doc": "Given a function `f : Time → M` the derivative of `f`.",
               "signature": "noncomputable def deriv [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (f : Time → M) : Time → M"
             },
@@ -24388,7 +24388,7 @@
               "text": "deriv_smul",
               "fullName": "Time.deriv_smul",
               "kind": "lemma",
-              "line": 225,
+              "line": 226,
               "doc": null,
               "signature": "lemma deriv_smul (f : Time → EuclideanSpace ℝ (Fin d)) (k : ℝ)\n    (hf : Differentiable ℝ f) :\n    ∂ₜ (fun t => k • f t) t = k • ∂ₜ (fun t => f t) t"
             },
@@ -24396,7 +24396,7 @@
               "text": "deriv_div",
               "fullName": "Time.deriv_div",
               "kind": "lemma",
-              "line": 257,
+              "line": 258,
               "doc": "Quotient rule for `Time.deriv` on real-valued functions: if `c` and `g` are differentiable at `t` and `g t ≠ 0`, then `∂ₜ (c / g) t = (∂ₜ c t * g t - c t * ∂ₜ g t) / (g t)^2`.",
               "signature": "lemma deriv_div {c g : Time → ℝ}\n    (hc : DifferentiableAt ℝ c t) (hg : DifferentiableAt ℝ g t) (hgz : g t ≠ 0) :\n    ∂ₜ (fun s => c s / g s) t =\n      (∂ₜ c t * g t - c t * ∂ₜ g t) / (g t) ^ 2"
             },
@@ -24404,7 +24404,7 @@
               "text": "deriv_const",
               "fullName": "Time.deriv_const",
               "kind": "lemma",
-              "line": 275,
+              "line": 287,
               "doc": null,
               "signature": "lemma deriv_const [NormedAddCommGroup M] [NormedSpace ℝ M] (m : M) :\n    ∂ₜ (fun _ => m) t = 0"
             },
@@ -24412,7 +24412,7 @@
               "text": "deriv_contDiff_of_contDiff",
               "fullName": "Time.deriv_contDiff_of_contDiff",
               "kind": "lemma",
-              "line": 312,
+              "line": 324,
               "doc": null,
               "signature": "lemma deriv_contDiff_of_contDiff {M : Type}\n    [NormedAddCommGroup M] [NormedSpace ℝ M] (f : Time → M) (hf : ContDiff ℝ ∞ f) :\n    ContDiff ℝ ∞ (∂ₜ f)"
             },
@@ -24420,7 +24420,7 @@
               "text": "deriv_euclid",
               "fullName": "Time.deriv_euclid",
               "kind": "lemma",
-              "line": 389,
+              "line": 401,
               "doc": null,
               "signature": "lemma deriv_euclid { μ} {f : Time→ EuclideanSpace ℝ (Fin n)}\n    (hf : Differentiable ℝ f) (t : Time) :\n    deriv (fun t => f t μ) t = deriv (fun t => f t) t μ"
             },
@@ -24428,7 +24428,7 @@
               "text": "deriv_lorentzVector",
               "fullName": "Time.deriv_lorentzVector",
               "kind": "lemma",
-              "line": 410,
+              "line": 422,
               "doc": null,
               "signature": "lemma deriv_lorentzVector {d : ℕ} {f : Time → Lorentz.Vector d}\n    (hf : Differentiable ℝ f) (t : Time) (i : Fin 1 ⊕ Fin d) :\n    deriv (fun t => f t i) t = deriv (fun t => f t) t i"
             }
@@ -24443,7 +24443,7 @@
               "text": "Time.manifoldDeriv",
               "fullName": "Time.manifoldDeriv",
               "kind": "def",
-              "line": 143,
+              "line": 144,
               "doc": "The time derivative of a function from `Time` to a manifold, as a tangent vector at the value of the function.",
               "signature": "noncomputable def manifoldDeriv {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] (f : Time → N) : (t : Time) → TangentSpace I (f t)"
             },
@@ -24451,7 +24451,7 @@
               "text": "deriv_eq_manifoldDeriv",
               "fullName": "Time.deriv_eq_manifoldDeriv",
               "kind": "lemma",
-              "line": 166,
+              "line": 167,
               "doc": null,
               "signature": "lemma deriv_eq_manifoldDeriv [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (f : Time → M) (t : Time) :\n    deriv f t = manifoldDeriv 𝓘(ℝ, M) f t"
             }
@@ -30246,7 +30246,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 717,
+      "leanFiles": 718,
       "hasApiMap": false
     },
     {
@@ -30271,7 +30271,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics",
-      "leanFiles": 61,
+      "leanFiles": 62,
       "hasApiMap": false
     },
     {
@@ -30346,7 +30346,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -31441,7 +31441,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 850,
+      "leanFiles": 852,
       "hasApiMap": false
     },
     {
@@ -31576,7 +31576,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics",
-      "leanFiles": 45,
+      "leanFiles": 46,
       "hasApiMap": false
     },
     {
@@ -31592,6 +31592,11 @@
     {
       "path": "PhyslibAlpha/ClassicalMechanics/MomentMap",
       "leanFiles": 4,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -31682,6 +31687,16 @@
     {
       "path": "PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand",
       "leanFiles": 2,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Cosmology",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Cosmology/FLRW",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {

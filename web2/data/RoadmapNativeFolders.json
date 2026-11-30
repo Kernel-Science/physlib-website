@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "ef0190f1b59a6504b8e4f7815a24fecbcce7f90c",
+  "revision": "56297682d869d466f228cdf8b01dd8ec50093d73",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -303,6 +303,13 @@
       "apiMaps": []
     },
     {
+      "path": "ClassicalMechanics.NewtonianPotential",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "ClassicalMechanics.NortonDome",
       "libraries": [
         "PhyslibAlpha"
@@ -571,14 +578,16 @@
     {
       "path": "Cosmology",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
     {
       "path": "Cosmology.FLRW",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": [
         "Physlib"
@@ -3049,6 +3058,7 @@
     "Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean",
     "Physlib/ClassicalMechanics/PhaseSpace/Basic.lean",
     "Physlib/ClassicalMechanics/PointParticle/Basic.lean",
+    "Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean",
     "Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean",
@@ -3876,6 +3886,7 @@
     "PhyslibAlpha/ClassicalMechanics/MomentMap/Cohomology.lean",
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMass.lean",
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMassCocycle.lean",
+    "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/Basic.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/Determinism.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/NewtonianSystem.lean",
@@ -3980,6 +3991,7 @@
     "PhyslibAlpha/CondensedMatter/TightBindingChain/Open/Uncertainty.lean",
     "PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean",
     "PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean",
+    "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
     "PhyslibAlpha/Mathematics/AlgebraGeneration.lean",
