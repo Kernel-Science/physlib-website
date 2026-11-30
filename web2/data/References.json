@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-11-23T14:57:12.914Z",
+  "generatedAt": "2026-11-30T15:46:51.737Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -124,9 +124,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean",
-          "line": 30,
+          "line": 29,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L30"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L29"
         },
         {
           "file": "Physlib/ClassicalMechanics/HamiltonianMechanics/Basic.lean",
@@ -136,9 +136,9 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/Basic.lean",
-          "line": 41,
+          "line": 42,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/Basic.lean#L41"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/Basic.lean#L42"
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
@@ -1471,6 +1471,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Solution.lean#L56"
         },
         {
+          "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean",
+          "line": 57,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean#L57"
+        },
+        {
           "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean",
           "line": 35,
           "subfolder": "Physlib/ClassicalMechanics",
@@ -1478,9 +1484,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
-          "line": 40,
+          "line": 45,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L45"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean",
@@ -1489,7 +1495,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean#L42"
         }
       ],
-      "count": 5
+      "count": 6
     },
     {
       "key": "hall2013quantum",
@@ -2208,9 +2214,9 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean",
-          "line": 48,
+          "line": 64,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L48"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L64"
         },
         {
           "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
@@ -2506,9 +2512,9 @@
       "citations": [
         {
           "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
-          "line": 76,
+          "line": 84,
           "subfolder": "Physlib/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean#L76"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean#L84"
         }
       ],
       "count": 1
@@ -2529,6 +2535,28 @@
       "url": "https://doi.org/10.3390/stats6030049",
       "citations": [],
       "count": 0
+    },
+    {
+      "key": "meszaros_1974",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "P. M\\'esz\\'aros"
+      ],
+      "authorSortKey": "m\\'esz\\'aros",
+      "title": "The behaviour of point masses in an expanding cosmological substratum",
+      "year": "1974",
+      "venue": "Astronomy and Astrophysics 37 no. 2 pp. 225--228 (1974)",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L53"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "michalek_sturmfels_2021",
@@ -2845,9 +2873,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean",
-          "line": 49,
+          "line": 65,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L49"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L65"
         }
       ],
       "count": 1
@@ -2991,10 +3019,10 @@
       "url": "https://doi.org/10.1016/B978-0-12-585001-8.X5001-6",
       "citations": [
         {
-          "file": "Physlib/QuantumMechanics/Operators/Unbounded.lean",
-          "line": 86,
+          "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+          "line": 78,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Unbounded.lean#L86"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Basic.lean#L78"
         }
       ],
       "count": 1
@@ -3035,28 +3063,28 @@
       "url": "https://doi.org/10.1007/978-94-007-4753-1",
       "citations": [
         {
-          "file": "Physlib/QuantumMechanics/Operators/Multiplication.lean",
-          "line": 63,
+          "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+          "line": 79,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Multiplication.lean#L63"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Basic.lean#L79"
+        },
+        {
+          "file": "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
+          "line": 64,
+          "subfolder": "Physlib/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean#L64"
         },
         {
           "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
-          "line": 22,
+          "line": 23,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L22"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L23"
         },
         {
           "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
-          "line": 84,
+          "line": 85,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L84"
-        },
-        {
-          "file": "Physlib/QuantumMechanics/Operators/Unbounded.lean",
-          "line": 87,
-          "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Unbounded.lean#L87"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L85"
         }
       ],
       "count": 4
@@ -3263,15 +3291,15 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean",
-          "line": 60,
+          "line": 64,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L64"
         },
         {
           "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
-          "line": 52,
+          "line": 56,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L52"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L56"
         },
         {
           "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Trajectory.lean",
@@ -3281,9 +3309,9 @@
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/Basic.lean",
-          "line": 42,
+          "line": 43,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/Basic.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/Basic.lean#L43"
         },
         {
           "file": "Physlib/ClassicalMechanics/Lagrangian/Chart.lean",
@@ -3318,6 +3346,28 @@
       "url": null,
       "citations": [],
       "count": 0
+    },
+    {
+      "key": "tong_cosmology",
+      "inBib": true,
+      "type": "misc",
+      "authors": [
+        "David Tong"
+      ],
+      "authorSortKey": "tong",
+      "title": "Lectures on Cosmology",
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L51"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "tong_line_operators_sm",
