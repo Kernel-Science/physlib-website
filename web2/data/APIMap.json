@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "56297682d869d466f228cdf8b01dd8ec50093d73",
-  "generatedAt": "2026-11-30T12:10:17.788Z",
+  "commit": "d7b25854510f111462c4b643f08f3835a946ecac",
+  "generatedAt": "2026-11-30T15:38:18.340Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -5028,6 +5028,10 @@
               "body": "Summing the particle masses gives the total mass M. Summing their momenta gives the total\nmomentum P(t), and summing their individual kinetic energies gives the total kinetic energy.\nThe net external force sums just the forces applied from outside the system. [5]\n\nFor positive M, the center of mass R(t) is the mass-weighted average of the particle positions\nand its velocity is R′(t) = P(t) / M. [6] If the collection of external forces is empty, the\ncenter of mass moves at constant velocity. Its position at any time t is\nR(t) = R(t₀) + (t − t₀) P(t₀) / M for any reference time t₀ {1}. [7]"
             },
             {
+              "title": "Instantaneous virial identity",
+              "body": "The scalar virial G(t) is the sum of each position paired with its momentum.\nIts time derivative is 2 T + W, where T is total kinetic energy and W is the sum of\npositions paired with the net forces on the particles. [11]\n\nThe mass-weighted squared radius I(t) is the sum of mᵢ ‖rᵢ(t)‖². It satisfies I′ = 2 G and the Lagrange-Jacobi identity\nI″ = 4 T + 2 W in arbitrary spatial dimension. [12]"
+            },
+            {
               "title": "An isolated binary star",
               "body": "Consider two stars of masses m₀ and m₁ at positions x₀(t) and x₁(t), interacting only\nthrough gravity. The gravitational forces on the two stars are equal and opposite. [8]\nTheir center of mass R(t) = (m₀ x₀(t) + m₁ x₁(t)) / M, where M = m₀ + m₁, moves at\nconstant velocity because there are no external forces. [7][9] Let G be the gravitational constant and\nr(t) = x₁(t) − x₀(t) the relative displacement. Whenever r(t) ≠ 0, the relative motion\nsatisfies the inverse-square equation r″(t) = −G M r(t) / ‖r(t)‖³ {1}. [10]"
             }
@@ -5272,6 +5276,84 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 11,
+          "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean",
+          "declarations": [
+            {
+              "text": "Particle.virial",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.virial",
+              "kind": "def",
+              "line": 55,
+              "doc": "The scalar virial of a particle about its frame's origin.",
+              "signature": "def Particle.virial {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ"
+            },
+            {
+              "text": "virial",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.virial",
+              "kind": "def",
+              "line": 85,
+              "doc": "The sum of the scalar virials of the particles.",
+              "signature": "def virial (t : ℝ) : ℝ"
+            },
+            {
+              "text": "forceVirial",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.forceVirial",
+              "kind": "def",
+              "line": 89,
+              "doc": "The sum of particle positions paired with the net forces acting on them.",
+              "signature": "def forceVirial (t : ℝ) : ℝ"
+            },
+            {
+              "text": "hasDerivAt_virial",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_virial",
+              "kind": "lemma",
+              "line": 93,
+              "doc": "The total scalar virial changes at twice the kinetic energy plus the force virial.",
+              "signature": "lemma hasDerivAt_virial (t : ℝ) :\n    HasDerivAt S.virial (2 * S.kineticEnergy t + S.forceVirial t) t"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 12,
+          "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean",
+          "declarations": [
+            {
+              "text": "Particle.momentOfInertia",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.momentOfInertia",
+              "kind": "def",
+              "line": 54,
+              "doc": "The mass-weighted squared distance of a particle from its frame's origin.",
+              "signature": "def Particle.momentOfInertia {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ"
+            },
+            {
+              "text": "momentOfInertia",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.momentOfInertia",
+              "kind": "def",
+              "line": 75,
+              "doc": "The total mass-weighted squared distance to the inertial frame's origin.",
+              "signature": "def momentOfInertia (t : ℝ) : ℝ"
+            },
+            {
+              "text": "hasDerivAt_momentOfInertia",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_momentOfInertia",
+              "kind": "lemma",
+              "line": 79,
+              "doc": "The total mass-weighted squared radius changes at twice the scalar virial.",
+              "signature": "lemma hasDerivAt_momentOfInertia (t : ℝ) :\n    HasDerivAt S.momentOfInertia (2 * S.virial t) t"
+            },
+            {
+              "text": "deriv_deriv_momentOfInertia",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.deriv_deriv_momentOfInertia",
+              "kind": "lemma",
+              "line": 96,
+              "doc": "The Lagrange-Jacobi identity for a finite Newtonian particle system.",
+              "signature": "lemma deriv_deriv_momentOfInertia (t : ℝ) :\n    deriv (deriv S.momentOfInertia) t = 4 * S.kineticEnergy t + 2 * S.forceVirial t"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -5323,6 +5405,20 @@
           "done": true,
           "citations": [
             7
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            11
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            12
           ],
           "alpha": true
         },
@@ -30246,7 +30342,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 718,
+      "leanFiles": 720,
       "hasApiMap": false
     },
     {
@@ -30271,7 +30367,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics",
-      "leanFiles": 62,
+      "leanFiles": 64,
       "hasApiMap": false
     },
     {
@@ -30346,12 +30442,12 @@
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle",
-      "leanFiles": 4,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem",
-      "leanFiles": 2,
+      "leanFiles": 4,
       "hasApiMap": true
     },
     {

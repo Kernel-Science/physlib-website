@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "56297682d869d466f228cdf8b01dd8ec50093d73",
+  "revision": "d7b25854510f111462c4b643f08f3835a946ecac",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3061,6 +3061,8 @@
     "Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean",
+    "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean",
+    "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean",
     "Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean",
     "Physlib/ClassicalMechanics/RigidBody/AngularVelocity.lean",
     "Physlib/ClassicalMechanics/RigidBody/Basic.lean",
