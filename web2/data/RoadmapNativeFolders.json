@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "d7b25854510f111462c4b643f08f3835a946ecac",
+  "revision": "12b62692d0c5024cca8f920490d58b48d9448000",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2870,6 +2870,13 @@
       "apiMaps": []
     },
     {
+      "path": "SpaceAndTime.WaveVectorSpace.Fourier",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "StatisticalMechanics",
       "libraries": [
         "Physlib"
@@ -3337,6 +3344,8 @@
     "Physlib/ProbabilisticTheory/Channel/Reversible.lean",
     "Physlib/ProbabilisticTheory/Classical/Basic.lean",
     "Physlib/ProbabilisticTheory/Classical/Dirac.lean",
+    "Physlib/ProbabilisticTheory/Classical/Effect.lean",
+    "Physlib/ProbabilisticTheory/Classical/Measurable.lean",
     "Physlib/ProbabilisticTheory/Effect/Basic.lean",
     "Physlib/ProbabilisticTheory/Effect/Complement.lean",
     "Physlib/ProbabilisticTheory/Effect/Convex.lean",
@@ -3676,7 +3685,8 @@
     "Physlib/SpaceAndTime/WaveVectorSpace/Basic.lean",
     "Physlib/SpaceAndTime/WaveVectorSpace/Derivatives/Basic.lean",
     "Physlib/SpaceAndTime/WaveVectorSpace/DualPairing.lean",
-    "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+    "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
+    "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
     "Physlib/StatisticalMechanics/BoltzmannConstant.lean",
     "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
     "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",

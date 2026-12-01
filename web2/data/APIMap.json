@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "d7b25854510f111462c4b643f08f3835a946ecac",
-  "generatedAt": "2026-11-30T15:38:18.340Z",
+  "commit": "12b62692d0c5024cca8f920490d58b48d9448000",
+  "generatedAt": "2026-12-01T05:41:52.007Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -7468,7 +7468,7 @@
               "text": "gradKineticTerm",
               "fullName": "Electromagnetism.ElectromagneticPotential.gradKineticTerm",
               "kind": "def",
-              "line": 377,
+              "line": 379,
               "doc": "The variational gradient of the kinetic term of an electromagnetic potential.",
               "signature": "noncomputable def gradKineticTerm {d} (𝓕 : FreeSpace) (A : ElectromagneticPotential d) :\n    SpaceTime d → Lorentz.Vector d"
             }
@@ -7514,7 +7514,7 @@
               "text": "gradLagrangian",
               "fullName": "Electromagnetism.ElectromagneticPotential.gradLagrangian",
               "kind": "def",
-              "line": 273,
+              "line": 274,
               "doc": "The variational gradient of the lagrangian of electromagnetic field.",
               "signature": "noncomputable def gradLagrangian {d} (𝓕 : FreeSpace) (A : ElectromagneticPotential d)\n    (J : LorentzCurrentDensity d) : SpaceTime d → Lorentz.Vector d"
             },
@@ -20599,10 +20599,10 @@
             {
               "text": "Lorentz.Vector",
               "fullName": "Lorentz.Vector",
-              "kind": "def",
-              "line": 33,
+              "kind": "structure",
+              "line": 65,
               "doc": "Real contravariant Lorentz vector.",
-              "signature": "def Vector (d : ℕ := 3)"
+              "signature": "structure Vector (d : ℕ := 3) where\n  val : Fin 1 ⊕ Fin d → ℝ"
             },
             {
               "text": "AddCommGroup (Vector d)",
@@ -20636,7 +20636,7 @@
               "text": "Vector.equivEuclid",
               "fullName": "Lorentz.Vector.equivEuclid",
               "kind": "def",
-              "line": 55,
+              "line": 104,
               "doc": "The equivalence between `Vector d` and `EuclideanSpace ℝ (Fin 1 ⊕ Fin d)`.",
               "signature": "def equivEuclid (d : ℕ) :\n    Vector d ≃ₗ[ℝ] EuclideanSpace ℝ (Fin 1 ⊕ Fin d)"
             },
@@ -20644,7 +20644,7 @@
               "text": "Vector.basis",
               "fullName": "Lorentz.Vector.basis",
               "kind": "def",
-              "line": 285,
+              "line": 325,
               "doc": "The basis on `Vector d` indexed by `Fin 1 ⊕ Fin d`.",
               "signature": "def basis {d : ℕ} : Basis (Fin 1 ⊕ Fin d) ℝ (Vector d)"
             },
@@ -20652,7 +20652,7 @@
               "text": "Vector.basis_repr_apply",
               "fullName": "Lorentz.Vector.basis_repr_apply",
               "kind": "lemma",
-              "line": 296,
+              "line": 333,
               "doc": null,
               "signature": "lemma basis_repr_apply {d : ℕ} (p : Vector d) (μ : Fin 1 ⊕ Fin d) :\n    basis.repr p μ = p μ"
             },
@@ -20660,7 +20660,7 @@
               "text": "Vector.coordCLM",
               "fullName": "Lorentz.Vector.coordCLM",
               "kind": "def",
-              "line": 181,
+              "line": 221,
               "doc": "The continuous linear map from a Lorentz vector to one of its coordinates.",
               "signature": "def coordCLM {d : ℕ} (i : Fin 1 ⊕ Fin d) : Vector d →L[ℝ] ℝ"
             },
@@ -20668,7 +20668,7 @@
               "text": "Vector.euclidCLE",
               "fullName": "Lorentz.Vector.euclidCLE",
               "kind": "def",
-              "line": 210,
+              "line": 250,
               "doc": "The continuous linear equivalence between `Vector d` and Euclidean space.",
               "signature": "def euclidCLE (d : ℕ) : Vector d ≃L[ℝ] EuclideanSpace ℝ (Fin 1 ⊕ Fin d)"
             },
@@ -20676,7 +20676,7 @@
               "text": "Vector.timeComponent",
               "fullName": "Lorentz.Vector.timeComponent",
               "kind": "abbrev",
-              "line": 383,
+              "line": 419,
               "doc": "Extract time component from a Lorentz vector",
               "signature": "abbrev timeComponent {d : ℕ} (v : Vector d) : ℝ"
             },
@@ -20684,7 +20684,7 @@
               "text": "Vector.spatialPart",
               "fullName": "Lorentz.Vector.spatialPart",
               "kind": "abbrev",
-              "line": 335,
+              "line": 371,
               "doc": "Extract spatial components from a Lorentz vector, returning them as a vector in Euclidean space.",
               "signature": "abbrev spatialPart {d : ℕ} (v : Vector d) : EuclideanSpace ℝ (Fin d)"
             },
@@ -20692,7 +20692,7 @@
               "text": "Vector.spatialCLM",
               "fullName": "Lorentz.Vector.spatialCLM",
               "kind": "def",
-              "line": 352,
+              "line": 388,
               "doc": "The spatial part of a Lorentz vector as a continuous linear map.",
               "signature": "def spatialCLM (d : ℕ) : Vector d →L[ℝ] EuclideanSpace ℝ (Fin d) where"
             },
@@ -20700,7 +20700,7 @@
               "text": "Vector.temporalCLM",
               "fullName": "Lorentz.Vector.temporalCLM",
               "kind": "def",
-              "line": 393,
+              "line": 429,
               "doc": "The temporal part of a Lorentz vector as a continuous linear map.",
               "signature": "def temporalCLM (d : ℕ) : Vector d →L[ℝ] ℝ"
             },
@@ -20708,7 +20708,7 @@
               "text": "Vector.asSmoothManifold",
               "fullName": "Lorentz.Vector.asSmoothManifold",
               "kind": "def",
-              "line": 436,
+              "line": 472,
               "doc": "The structure of a smooth manifold on Vector .",
               "signature": "def asSmoothManifold (d : ℕ) : ModelWithCorners ℝ (Vector d) (Vector d)"
             }
@@ -20733,7 +20733,7 @@
               "kind": "lemma",
               "line": 45,
               "doc": null,
-              "signature": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : Vector d) :\n    rep Λ v = Λ *ᵥ v"
+              "signature": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : Vector d) :\n    (rep Λ v).val = Λ *ᵥ v.val"
             },
             {
               "text": "Vector.rep_bijective",
@@ -20764,13 +20764,13 @@
               "kind": "lemma",
               "line": 186,
               "doc": null,
-              "signature": "lemma smul_eq_mulVec {d} (Λ : LorentzGroup d) (p : Vector d) :\n    Λ • p = Λ.1 *ᵥ p"
+              "signature": "lemma smul_eq_mulVec {d} (Λ : LorentzGroup d) (p : Vector d) :\n    Λ • p = ⟨Λ.1 *ᵥ p.val⟩"
             },
             {
               "text": "Vector.smul_basis",
               "fullName": "Lorentz.Vector.smul_basis",
               "kind": "lemma",
-              "line": 251,
+              "line": 254,
               "doc": null,
               "signature": "lemma smul_basis {d : ℕ} (Λ : LorentzGroup d) (μ : Fin 1 ⊕ Fin d) :\n    Λ • basis μ = ∑ ν, Λ.1 ν μ • basis ν"
             },
@@ -20778,7 +20778,7 @@
               "text": "Vector.actionCLM",
               "fullName": "Lorentz.Vector.actionCLM",
               "kind": "def",
-              "line": 227,
+              "line": 230,
               "doc": "The Lorentz action on vectors as a continuous linear map.",
               "signature": "def actionCLM {d : ℕ} (Λ : LorentzGroup d) :\n    Vector d →L[ℝ] Vector d"
             }
@@ -20792,10 +20792,10 @@
             {
               "text": "Lorentz.CoVector",
               "fullName": "Lorentz.CoVector",
-              "kind": "def",
-              "line": 33,
+              "kind": "structure",
+              "line": 58,
               "doc": "Real covariant Lorentz vector.",
-              "signature": "def CoVector (d : ℕ := 3)"
+              "signature": "structure CoVector (d : ℕ := 3) where\n  val : Fin 1 ⊕ Fin d → ℝ"
             },
             {
               "text": "AddCommGroup (CoVector d)",
@@ -20829,7 +20829,7 @@
               "text": "CoVector.equivEuclid",
               "fullName": "Lorentz.CoVector.equivEuclid",
               "kind": "def",
-              "line": 53,
+              "line": 97,
               "doc": "The equivalence between `CoVector d` and `EuclideanSpace ℝ (Fin 1 ⊕ Fin d)`.",
               "signature": "def equivEuclid (d : ℕ) :\n    CoVector d ≃ₗ[ℝ] EuclideanSpace ℝ (Fin 1 ⊕ Fin d)"
             },
@@ -20837,15 +20837,15 @@
               "text": "CoVector.basis",
               "fullName": "Lorentz.CoVector.basis",
               "kind": "def",
-              "line": 149,
-              "doc": "The basis on `Vector d` indexed by `Fin 1 ⊕ Fin d`.",
+              "line": 187,
+              "doc": "The basis on `CoVector d` indexed by `Fin 1 ⊕ Fin d`.",
               "signature": "def basis {d : ℕ} : Basis (Fin 1 ⊕ Fin d) ℝ (CoVector d)"
             },
             {
               "text": "CoVector.basis_repr_apply",
               "fullName": "Lorentz.CoVector.basis_repr_apply",
               "kind": "lemma",
-              "line": 160,
+              "line": 195,
               "doc": null,
               "signature": "lemma basis_repr_apply {d : ℕ} (p : CoVector d) (μ : Fin 1 ⊕ Fin d) :\n    basis.repr p μ = p μ"
             }
@@ -20870,13 +20870,13 @@
               "kind": "lemma",
               "line": 48,
               "doc": null,
-              "signature": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : CoVector d) :\n    rep Λ v = (LorentzGroup.transpose Λ⁻¹) *ᵥ v"
+              "signature": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : CoVector d) :\n    (rep Λ v).val = (LorentzGroup.transpose Λ⁻¹) *ᵥ v.val"
             },
             {
               "text": "CoVector.rep_bijective",
               "fullName": "Lorentz.CoVector.rep_bijective",
               "kind": "lemma",
-              "line": 80,
+              "line": 75,
               "doc": null,
               "signature": "lemma rep_bijective (d : ℕ) (Λ : LorentzGroup d) : Function.Bijective (rep Λ)"
             }
@@ -20899,7 +20899,7 @@
               "text": "CoVector.actionCLM",
               "fullName": "Lorentz.CoVector.actionCLM",
               "kind": "def",
-              "line": 181,
+              "line": 184,
               "doc": "The Lorentz action on vectors as a continuous linear map.",
               "signature": "def actionCLM {d : ℕ} (Λ : LorentzGroup d) :\n    CoVector d →L[ℝ] CoVector d"
             }
@@ -20930,7 +20930,7 @@
               "text": "Vector.contract_rep",
               "fullName": "Lorentz.Vector.contract_rep",
               "kind": "lemma",
-              "line": 111,
+              "line": 113,
               "doc": null,
               "signature": "lemma Vector.contract_rep (Λ : LorentzGroup d) (φ : Vector d) (ψ : CoVector d) :\n    Vector.contract ((Vector.rep Λ φ) ⊗ₜ (CoVector.rep Λ ψ)) = Vector.contract (φ ⊗ₜ ψ)"
             },
@@ -20938,7 +20938,7 @@
               "text": "CoVector.contract_rep",
               "fullName": "Lorentz.CoVector.contract_rep",
               "kind": "lemma",
-              "line": 115,
+              "line": 117,
               "doc": null,
               "signature": "lemma CoVector.contract_rep (Λ : LorentzGroup d) (φ : CoVector d) (ψ : Vector d) :\n    CoVector.contract ((CoVector.rep Λ φ) ⊗ₜ (Vector.rep Λ ψ)) = CoVector.contract (φ ⊗ₜ ψ)"
             }
@@ -23702,7 +23702,7 @@
               "text": "distCurl",
               "fullName": "Space.distCurl",
               "kind": "def",
-              "line": 810,
+              "line": 835,
               "doc": "The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.",
               "signature": "noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →ₗ[ℝ]\n    (Space) →d[ℝ] (EuclideanSpace ℝ (Fin 3)) where"
             }
@@ -24028,7 +24028,7 @@
               "text": "spaceTime_integral_eq_time_space_integral",
               "fullName": "SpaceTime.spaceTime_integral_eq_time_space_integral",
               "kind": "lemma",
-              "line": 576,
+              "line": 577,
               "doc": null,
               "signature": "lemma spaceTime_integral_eq_time_space_integral {M} [NormedAddCommGroup M]\n    [NormedSpace ℝ M] {d : ℕ} (c : SpeedOfLight)\n    (f : SpaceTime d → M) :\n    ∫ x : SpaceTime d, f x ∂(volume) =\n    c.val • ∫ tx : Time × Space d, f ((toTimeAnd…"
             },
@@ -24036,7 +24036,7 @@
               "text": "spaceTime_integral_eq_time_integral_space_integral",
               "fullName": "SpaceTime.spaceTime_integral_eq_time_integral_space_integral",
               "kind": "lemma",
-              "line": 603,
+              "line": 604,
               "doc": null,
               "signature": "lemma spaceTime_integral_eq_time_integral_space_integral {M} [NormedAddCommGroup M]\n    [NormedSpace ℝ M] {d : ℕ} (c : SpeedOfLight)\n    (f : SpaceTime d → M)\n    (h : Integrable f volume) :\n    ∫ x : SpaceTime d, f x =\n    c.val • ∫ t : T…"
             },
@@ -24044,7 +24044,7 @@
               "text": "spaceTime_integral_eq_space_integral_time_integral",
               "fullName": "SpaceTime.spaceTime_integral_eq_space_integral_time_integral",
               "kind": "lemma",
-              "line": 612,
+              "line": 613,
               "doc": null,
               "signature": "lemma spaceTime_integral_eq_space_integral_time_integral {M} [NormedAddCommGroup M]\n    [NormedSpace ℝ M] {d : ℕ} (c : SpeedOfLight)\n    (f : SpaceTime d → M)\n    (h : Integrable f volume) :\n    ∫ x : SpaceTime d, f x =\n    c.val • ∫ x : S…"
             }
@@ -25130,7 +25130,7 @@
             },
             {
               "title": "Fourier transforms",
-              "body": "The Fourier transform (FT) takes a suitably nice function of space to a function of wavevector,\nresolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT)\nreconstructs the spatial function from those components. [8]\nUnder suitable regularity and integrability assumptions,\nthe FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [9],\nthe FT and IFT are in fact left and right inverses with a consistent choice of normalization [10],\nand the FT and IFT are continuously differentiable [11].\n\nBoth FT and IFT preserve inner products up to a constant normalization factor. [TODO]"
+              "body": "The Fourier transform (FT) takes a suitably nice function of space to a function of wavevector,\nresolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT)\nreconstructs the spatial function from those components. [8]\nUnder suitable regularity and integrability assumptions,\nthe FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [9],\nthe FT and IFT are in fact left and right inverses with a consistent choice of normalization [10],\nand the FT and IFT are continuously differentiable [11].\nThe FT and IFT between Schwartz spaces are continuous linear maps, and together comprise\na continuous linear equivalence when the target space is complete. [12]\n\nThe FT and IFT between $L^2$ spaces are continuous linear maps and preserve inner products up\nto a multiplicative constant. [TODO]\nFor a certain choice of parameter the transforms are linear isometries. [TODO]"
             }
           ]
         }
@@ -25323,7 +25323,7 @@
         },
         {
           "index": 8,
-          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
           "declarations": [
             {
               "text": "fourierIntegral",
@@ -25337,7 +25337,7 @@
               "text": "fourierIntegralInv",
               "fullName": "WaveVectorSpace.fourierIntegralInv",
               "kind": "def",
-              "line": 158,
+              "line": 159,
               "doc": "The inverse Fourier integral over `WaveVectorSpace`,",
               "signature": "noncomputable def fourierIntegralInv (g : WaveVectorSpace d → E) (x : Space d) : E"
             }
@@ -25346,13 +25346,13 @@
         },
         {
           "index": 9,
-          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
           "declarations": [
             {
               "text": "fderiv_fourierIntegral",
               "fullName": "WaveVectorSpace.fderiv_fourierIntegral",
               "kind": "lemma",
-              "line": 284,
+              "line": 285,
               "doc": null,
               "signature": "lemma fderiv_fourierIntegral\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    fderiv ℝ (fourierIntegral a b f)\n      = fourierIntegral a b (fun x ↦ (b * I) • x.dual.smulRight (f x))"
             },
@@ -25360,7 +25360,7 @@
               "text": "fderiv_fourierIntegralInv",
               "fullName": "WaveVectorSpace.fderiv_fourierIntegralInv",
               "kind": "lemma",
-              "line": 295,
+              "line": 296,
               "doc": null,
               "signature": "lemma fderiv_fourierIntegralInv\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable (fun k ↦ ‖k‖ * ‖g k‖)) :\n    fderiv ℝ (fourierIntegralInv a b g)\n      = fourierIntegralInv a b (fun k ↦ -(b * I) • k.dual.smulRight (g k…"
             },
@@ -25368,7 +25368,7 @@
               "text": "deriv_fourierIntegral",
               "fullName": "WaveVectorSpace.deriv_fourierIntegral",
               "kind": "lemma",
-              "line": 330,
+              "line": 331,
               "doc": "The partial derivative of the Fourier transform of `f` along coordinate `i` is the Fourier transform of `x ↦ (b * I * x i) • f x`, provided both integrals exist.",
               "signature": "lemma deriv_fourierIntegral (i : Fin d)\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    ∂[i] (fourierIntegral a b f) = fourierIntegral a b fun x ↦ (b * I * x i) • f x"
             },
@@ -25376,7 +25376,7 @@
               "text": "deriv_fourierIntegralInv",
               "fullName": "WaveVectorSpace.deriv_fourierIntegralInv",
               "kind": "lemma",
-              "line": 341,
+              "line": 342,
               "doc": "The partial derivative of the inverse Fourier transform of `g` along coordinate `i` is the inverse Fourier transform of `k ↦ (-b * I * k i) • g k`, provided both integrals exist.",
               "signature": "lemma deriv_fourierIntegralInv (i : Fin d)\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable fun k ↦ ‖k‖ * ‖g k‖) :\n    ∂[i] (fourierIntegralInv a b g) = fourierIntegralInv a b fun k ↦ -(b * I * k i) • g k"
             },
@@ -25384,7 +25384,7 @@
               "text": "fourierIntegral_fderiv",
               "fullName": "WaveVectorSpace.fourierIntegral_fderiv",
               "kind": "lemma",
-              "line": 307,
+              "line": 308,
               "doc": null,
               "signature": "lemma fourierIntegral_fderiv {f : Space d → E} (hf : Integrable f) (hf' : Differentiable ℝ f)\n    (hf'' : Integrable (fderiv ℝ f)) (k : WaveVectorSpace d) :\n    fourierIntegral a b (fderiv ℝ f) k = -(b * I) • k.dual.smulRight (fourierInteg…"
             },
@@ -25392,7 +25392,7 @@
               "text": "fourierIntegralInv_fderiv",
               "fullName": "WaveVectorSpace.fourierIntegralInv_fderiv",
               "kind": "lemma",
-              "line": 315,
+              "line": 316,
               "doc": null,
               "signature": "lemma fourierIntegralInv_fderiv {g : WaveVectorSpace d → E}\n    (hg : Integrable g) (hg' : Differentiable ℝ g) (hg'' : Integrable (fderiv ℝ g)) (x : Space d) :\n    fourierIntegralInv a b (fderiv ℝ g) x\n      = (b * I) • x.dual.smulRight (f…"
             },
@@ -25400,7 +25400,7 @@
               "text": "fourierIntegral_deriv",
               "fullName": "WaveVectorSpace.fourierIntegral_deriv",
               "kind": "lemma",
-              "line": 354,
+              "line": 355,
               "doc": "The Fourier transform of the partial derivative of `f` along coordinate `i` is `-b * I * kᵢ` times the Fourier transform of `f`.",
               "signature": "lemma fourierIntegral_deriv (i : Fin d) {f : Space d → E}\n    (hf : Integrable f) (hf' : Differentiable ℝ f) (hf'' : Integrable (fderiv ℝ f)) :\n    fourierIntegral a b (∂[i] f) = -(b * I) • coord i • fourierIntegral a b f"
             },
@@ -25408,7 +25408,7 @@
               "text": "fourierIntegralInv_deriv",
               "fullName": "WaveVectorSpace.fourierIntegralInv_deriv",
               "kind": "lemma",
-              "line": 365,
+              "line": 366,
               "doc": "The inverse Fourier transform of the partial derivative of `g` along coordinate `i` is `b * I * xᵢ` times the inverse Fourier transform of `g`.",
               "signature": "lemma fourierIntegralInv_deriv (i : Fin d) {g : WaveVectorSpace d → E}\n    (hg : Integrable g) (hg' : Differentiable ℝ g) (hg'' : Integrable (fderiv ℝ g)) :\n    fourierIntegralInv a b (∂[i] g) = (b * I) • Space.coord i • fourierIntegralInv…"
             }
@@ -25417,36 +25417,36 @@
         },
         {
           "index": 10,
-          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
           "declarations": [
             {
               "text": "fourierIntegralInv_fourierIntegral_eq",
               "fullName": "WaveVectorSpace.fourierIntegralInv_fourierIntegral_eq",
               "kind": "lemma",
-              "line": 436,
+              "line": 437,
               "doc": "The Fourier inversion formula: `𝓕⁻ (𝓕 f) = f` for a suitably nice function `f : Space d → E`.",
-              "signature": "lemma fourierIntegralInv_fourierIntegral_eq (hb : b ≠ 0) [CompleteSpace E] {f : Space d → E}\n    (h : Continuous f) (hf : Integrable f) (hf' : Integrable (fourierIntegral a b f)) :\n    fourierIntegralInv a b (fourierIntegral a b f) = f"
+              "signature": "lemma fourierIntegralInv_fourierIntegral_eq [CompleteSpace E] {f : Space d → E}\n    (h : Continuous f) (hf : Integrable f) (hf' : Integrable (fourierIntegral a b f)) :\n    fourierIntegralInv a b (fourierIntegral a b f) = f"
             },
             {
               "text": "fourierIntegral_fourierIntegralInv_eq",
               "fullName": "WaveVectorSpace.fourierIntegral_fourierIntegralInv_eq",
               "kind": "lemma",
-              "line": 479,
+              "line": 480,
               "doc": "The Fourier inversion formula: `𝓕 (𝓕⁻ g) = g` for a suitably nice function `g : WaveVectorSpace d → E`.",
-              "signature": "lemma fourierIntegral_fourierIntegralInv_eq\n    (hb : b ≠ 0) [CompleteSpace E] {g : WaveVectorSpace d → E}\n    (h : Continuous g) (hg : Integrable g) (hg' : Integrable (fourierIntegralInv a b g)) :\n    fourierIntegral a b (fourierIntegralI…"
+              "signature": "lemma fourierIntegral_fourierIntegralInv_eq [CompleteSpace E] {g : WaveVectorSpace d → E}\n    (h : Continuous g) (hg : Integrable g) (hg' : Integrable (fourierIntegralInv a b g)) :\n    fourierIntegral a b (fourierIntegralInv a b g) = g"
             }
           ],
           "exists": true
         },
         {
           "index": 11,
-          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
           "declarations": [
             {
               "text": "differentiable_fourierIntegral",
               "fullName": "WaveVectorSpace.differentiable_fourierIntegral",
               "kind": "lemma",
-              "line": 379,
+              "line": 380,
               "doc": "If both `f` and `‖x‖ * ‖f x‖` are integrable, then the Fourier integral of `f` is differentiable.",
               "signature": "lemma differentiable_fourierIntegral\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    Differentiable ℝ (fourierIntegral a b f)"
             },
@@ -25454,7 +25454,7 @@
               "text": "differentiable_fourierIntegralInv",
               "fullName": "WaveVectorSpace.differentiable_fourierIntegralInv",
               "kind": "lemma",
-              "line": 386,
+              "line": 387,
               "doc": "If both `g` and `‖k‖ * ‖g k‖` are integrable, then the inverse Fourier integral of `g` is differentiable.",
               "signature": "lemma differentiable_fourierIntegralInv\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable fun k ↦ ‖k‖ * ‖g k‖) :\n    Differentiable ℝ (fourierIntegralInv a b g)"
             },
@@ -25462,7 +25462,7 @@
               "text": "contDiff_fourierIntegral",
               "fullName": "WaveVectorSpace.contDiff_fourierIntegral",
               "kind": "lemma",
-              "line": 392,
+              "line": 393,
               "doc": "If `‖x‖^n * ‖f x‖` is integrable for all `n ≤ N`, then the Fourier integral of `f` is `C^N`.",
               "signature": "lemma contDiff_fourierIntegral {f : Space d → E} {N : ℕ∞}\n    (hf : ∀ (n : ℕ), n ≤ N → Integrable (fun x ↦ ‖x‖ ^ n * ‖f x‖)) :\n    ContDiff ℝ N (fourierIntegral a b f)"
             },
@@ -25470,9 +25470,40 @@
               "text": "contDiff_fourierIntegralInv",
               "fullName": "WaveVectorSpace.contDiff_fourierIntegralInv",
               "kind": "lemma",
-              "line": 399,
+              "line": 400,
               "doc": "If `‖k‖^n * ‖g k‖` is integrable for all `n ≤ N`, then the inverse Fourier integral of `g` is `C^N`.",
               "signature": "lemma contDiff_fourierIntegralInv {g : WaveVectorSpace d → E} {N : ℕ∞}\n    (hg : ∀ (n : ℕ), n ≤ N → Integrable (fun k ↦ ‖k‖ ^ n * ‖g k‖)) :\n    ContDiff ℝ N (fourierIntegralInv a b g)"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 12,
+          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
+          "declarations": [
+            {
+              "text": "fourierSchwartz",
+              "fullName": "WaveVectorSpace.fourierSchwartz",
+              "kind": "def",
+              "line": 73,
+              "doc": "The Fourier transform between Schwartz spaces as a continuous linear map.",
+              "signature": "def fourierSchwartz : 𝓢(Space d, E) →L[𝕜] 𝓢(WaveVectorSpace d, E)"
+            },
+            {
+              "text": "fourierSchwartzInv",
+              "fullName": "WaveVectorSpace.fourierSchwartzInv",
+              "kind": "def",
+              "line": 88,
+              "doc": "The inverse Fourier transform between Schwartz spaces as a continuous linear map.",
+              "signature": "def fourierSchwartzInv : 𝓢(WaveVectorSpace d, E) →L[𝕜] 𝓢(Space d, E)"
+            },
+            {
+              "text": "fourierSchwartzEquiv",
+              "fullName": "WaveVectorSpace.fourierSchwartzEquiv",
+              "kind": "def",
+              "line": 186,
+              "doc": "The Fourier transform between Schwartz spaces as a continuous linear equivalence.",
+              "signature": "def fourierSchwartzEquiv : 𝓢(Space d, E) ≃L[𝕜] 𝓢(WaveVectorSpace d, E)"
             }
           ],
           "exists": true
@@ -25576,6 +25607,18 @@
           "citations": [
             11
           ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            12
+          ],
+          "alpha": true
+        },
+        {
+          "done": false,
+          "citations": [],
           "alpha": true
         },
         {
@@ -30342,7 +30385,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 720,
+      "leanFiles": 723,
       "hasApiMap": false
     },
     {
@@ -30942,7 +30985,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 42,
+      "leanFiles": 44,
       "hasApiMap": false
     },
     {
@@ -30952,7 +30995,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory/Classical",
-      "leanFiles": 2,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -31382,7 +31425,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime",
-      "leanFiles": 58,
+      "leanFiles": 59,
       "hasApiMap": false
     },
     {
@@ -31452,12 +31495,17 @@
     },
     {
       "path": "Physlib/SpaceAndTime/WaveVectorSpace",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": true
     },
     {
       "path": "Physlib/SpaceAndTime/WaveVectorSpace/Derivatives",
       "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier",
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
