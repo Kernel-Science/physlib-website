@@ -1,6 +1,6 @@
 # Project Priorities
 
-Physlib is the standard library for physics in Lean, a language in which a computer checks every mathematical statement for correctness and consistency. Today it holds over 10,000 reviewed theorems and lemmas, covering physics from Maxwell's equations to the Standard Model Lagrangian. Its long-term goal is to be the trusted corpus of knowledge for physics: readable, reviewed by people, and containing the best results possible in a connected and reusable way. Physlib is open source and its contributors guide its development. The priorities below describe where contributors can put their time and [what its funding priorities would cost](#priorities).
+**Executive summary.** Physlib is the standard library for physics in Lean, a language in which a computer checks every mathematical statement for correctness and consistency. It is open source, guided by its contributors, and holds over 10,000 theorems and lemmas reviewed by people, from Maxwell's equations to the Standard Model Lagrangian. AI is producing formal physics quickly, but most of it is one-off, unreviewed and not reusable. Physlib aims to be the shared foundation that makes such work trustworthy, reusable and readable. The library is growing fast, with contributors more than doubling since May 2026 to over 120, but it is still built in people's spare time, and the few who review, mentor and maintain cannot keep pace. Four kinds of work need sustained effort: building foundations for areas of physics not yet covered, onboarding new contributors, maintaining and reviewing the library, and the infrastructure people use to find and learn from it. We are seeking funding for people to take on this work, from summer students to a three-year programme. [Our funding priorities](#priorities), with estimated costs, are set out below.
 
 ## Why a standard library matters
 
@@ -63,9 +63,17 @@ Contributors work on Physlib in their own time or alongside other research and t
 - **Maintenance.** Keeping the library correct and current: reviewing contributions, keeping pace with Mathlib, and building automated checks and tests. Review gets done, but our capacity for it is limited, and the rest is often not done as well as it could be, because contributors come for the physics.
 - **Infrastructure.** Everything people use to find, explore and learn from the library: dedicated search engines, the website, and its maps of the library. With more time we would link formal results to the published literature and build better systems for people to explore and read the project.
 
+## Why traditional funding doesn't work
+
+The work Physlib most needs is hard to fund through research councils. Their grants are built around new research, judged by the papers and results it produces. Building foundations, reviewing contributions, onboarding newcomers and maintaining infrastructure are what make that research possible, but they produce few papers for the time they take, so they rarely fit what a research grant traditionally pays for.
+
+Physlib also has to stay open and clearly run by the community, since that is what lets people trust it and build on it. For the same reason it could not be run by a single company, because that would change the incentives behind it. Decisions about what goes in, and how it is written, would follow one company's interests rather than what is best for the library and the wider community.
+
+Thus, the work that keeps Physlib growing falls outside what research grants pay for, and is too important to the community to be owned by one company. It depends on support from those who want an open library of physics to exist.
+
 ## Funding priorities and estimated costs
 
-These are the kinds of support Physlib most needs, from summer students costing a few thousand dollars to a three-year programme. They are grouped into people, equipment and events, and one combined programme. Funding would normally go to a university or other host institution, usually through a grant.
+These are the kinds of support Physlib most needs, from summer students costing a few thousand dollars to a three-year programme. They are grouped into people, equipment and events, and one combined programme. Funding would normally go to a university or other host institution, usually as a grant from the funder.
 
 The costs below are estimates for positions at a UK university, in US dollars and without institutional overheads. Positions in the United States, or for more experienced people, would usually cost more. [How these costs were estimated](#how-these-costs-were-estimated) gives the details.
 
