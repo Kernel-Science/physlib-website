@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "12b62692d0c5024cca8f920490d58b48d9448000",
-  "generatedAt": "2026-12-01T05:41:52.007Z",
+  "commit": "fe7a41c44b9e461516eb1d1178870e192e9c1572",
+  "generatedAt": "2026-12-02T13:08:33.567Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -23,7 +23,7 @@
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Gauge fields are connections on\nprincipal bundles. [TODO] Progress on this API is tracked in a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Gauge fields are connections on\nprincipal bundles. [TODO] Progress on this API is tracked in a GitHub issue {5}."
             }
           ]
         }
@@ -469,6 +469,52 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 16,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup",
+              "fullName": "GlobalGaugeGroup",
+              "kind": "abbrev",
+              "line": 62,
+              "doc": "A global gauge group, a closed subgroup of the general linear group `GL(κ, ℂ)`.",
+              "signature": "abbrev GlobalGaugeGroup (κ : Type) [Fintype κ] [DecidableEq κ] : Type"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 17,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.ofSubmonoid",
+              "fullName": "GlobalGaugeGroup.ofSubmonoid",
+              "kind": "def",
+              "line": 80,
+              "doc": "The global gauge group of invertible matrices `g` with `g` and `g⁻¹` in a closed submonoid `S`.",
+              "signature": "def ofSubmonoid (S : Submonoid (Matrix κ κ ℂ)) (hS : IsClosed (S : Set (Matrix κ κ ℂ))) :\n    GlobalGaugeGroup κ where"
+            },
+            {
+              "text": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
+              "fullName": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
+              "kind": "lemma",
+              "line": 85,
+              "doc": null,
+              "signature": "lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S : Set (Matrix κ κ ℂ))}\n    {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S ∧ (↑g⁻¹ : Matrix κ κ ℂ) ∈ S"
+            },
+            {
+              "text": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
+              "fullName": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
+              "kind": "lemma",
+              "line": 91,
+              "doc": "For unitary `S` stable under `†`, `g` lies in the group exactly when `g ∈ S`.",
+              "signature": "lemma mem_ofSubmonoid_iff_of_star_mem {S : Submonoid (Matrix κ κ ℂ)}\n    {hS : IsClosed (S : Set (Matrix κ κ ℂ))} (hU : S ≤ unitaryGroup κ ℂ)\n    (hstar : ∀ A ∈ S, star A ∈ S) {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSub…"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -598,6 +644,20 @@
           "done": true,
           "citations": [
             8
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            16
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            17
           ],
           "alpha": true
         },
@@ -1528,7 +1588,7 @@
         {
           "heading": "Content (Alpha)",
           "alpha": true,
-          "intro": "A damped harmonic oscillator {1}{2} is specified by its mass, its spring constant and its damping\ncoefficient. [1] Its equation of motion, for a trajectory from time {3} into one-dimensional\nEuclidean space, is m ẍ + γ ẋ + k x = 0. [2] The force on the mass is −k x − γ ẋ, and the equation\nof motion is Newton's second law for that force. [3] With no damping the system is the undamped\nharmonic oscillator, and the two equations of motion agree. [6]\n\nThe kinetic energy is ½ m ‖ẋ‖², that of the underlying undamped oscillator. [10] The potential\nenergy is ½ k ‖x‖². [11] Along a solution the mechanical energy dissipates at the rate −γ ‖ẋ‖², and\nstrictly decreases whenever the velocity is nonzero and the damping is positive. [4]\n\nThe discriminant γ² − 4 m k classifies the motion: it is underdamped when the discriminant is\nnegative, critically damped when it vanishes, and overdamped when it is positive, and each regime\nhas a decay rate γ/(2m) and an angular frequency. [5] The initial conditions of the oscillator are\nan initial position and an initial velocity. [7] The trajectory with those initial conditions has a\nclosed form appropriate to the damping regime — trigonometric, polynomial or hyperbolic, each\nmultiplied by an exponential decay. [8] That trajectory satisfies the equation of motion. [9] It is\nthe unique solution of the equation of motion with the given initial conditions. [14]\n\nThe Caldirola–Kanai Lagrangian is the undamped Lagrangian multiplied by the growing exponential\nexp(γ t / m). [12] Its variational gradient reduces to the Euler–Lagrange equations, and vanishes\nexactly on solutions of the equation of motion. [13] This Lagrangian goes back to Caldirola {4} and\nKanai {5}.",
+          "intro": "A damped harmonic oscillator {1}{2} is specified by its mass, its spring constant and its damping\ncoefficient. [1] Its equation of motion, for a trajectory from time {3} into one-dimensional\nEuclidean space, is m ẍ + γ ẋ + k x = 0. [2] The force on the mass is −k x − γ ẋ, and the equation\nof motion is Newton's second law for that force. [3] With no damping the system is the undamped\nharmonic oscillator, and the two equations of motion agree. [6]\n\nThe kinetic energy is ½ m ‖ẋ‖², that of the underlying undamped oscillator. [10] The potential\nenergy is ½ k ‖x‖². [11] Along a smooth solution the energy changes at the rate −γ ‖ẋ‖², which is\nstrictly negative when the velocity is nonzero and the damping is positive. Between two times the\nenergy change equals the integral of this rate. Consequently the energy is nonincreasing and, at\nnonnegative times, is bounded above by its initial value. [4]\n\nThe discriminant γ² − 4 m k classifies the motion: it is underdamped when the discriminant is\nnegative, critically damped when it vanishes, and overdamped when it is positive, and each regime\nhas a decay rate γ/(2m) and an angular frequency. [5] The initial conditions of the oscillator are\nan initial position and an initial velocity. [7] The trajectory with those initial conditions has a\nclosed form appropriate to the damping regime — trigonometric, polynomial or hyperbolic, each\nmultiplied by an exponential decay. [8] That trajectory satisfies the equation of motion. [9] It is\nthe unique solution of the equation of motion with the given initial conditions. [14]\n\nThe Caldirola–Kanai Lagrangian is the undamped Lagrangian multiplied by the growing exponential\nexp(γ t / m). [12] Its variational gradient reduces to the Euler–Lagrange equations, and vanishes\nexactly on solutions of the equation of motion. [13] This Lagrangian goes back to Caldirola {4} and\nKanai {5}.",
           "subsections": []
         }
       ],
@@ -1605,6 +1665,30 @@
               "line": 200,
               "doc": "If `0 < γ` and the velocity is nonzero at a time, the mechanical energy is strictly decreasing at that time.",
               "signature": "lemma energy_not_conserved (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (t : Time)\n    (h1 : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) (hdx : ∂ₜ xₜ t ≠ 0) (hγ : 0 < S.γ) :\n    ∂ₜ (S.energy xₜ) t < 0"
+            },
+            {
+              "text": "energy_balance",
+              "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_balance",
+              "kind": "lemma",
+              "line": 208,
+              "doc": "The mechanical energy change between two times equals the work done by damping. The interval integral is oriented, so the identity holds in either time order.",
+              "signature": "lemma energy_balance (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hEOM : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) (a b : ℝ) :\n    S.energy xₜ ⟨b⟩ - S.energy xₜ ⟨a⟩ =\n      -S.γ * ∫ t in a..b, ‖∂ₜ xₜ ⟨t⟩‖ ^ 2"
+            },
+            {
+              "text": "energy_antitone",
+              "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_antitone",
+              "kind": "lemma",
+              "line": 225,
+              "doc": "Mechanical energy is nonincreasing along every smooth solution, including zero damping.",
+              "signature": "lemma energy_antitone (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hEOM : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) :\n    Antitone (fun t : ℝ => S.energy xₜ ⟨t⟩)"
+            },
+            {
+              "text": "energy_le_initial",
+              "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_le_initial",
+              "kind": "lemma",
+              "line": 238,
+              "doc": "At nonnegative times the mechanical energy is bounded by its initial value.",
+              "signature": "lemma energy_le_initial (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hEOM : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) (t : Time) (ht : 0 ≤ t.val) :\n    S.energy xₜ t ≤ S.energy xₜ 0"
             }
           ],
           "exists": true
@@ -1990,7 +2074,7 @@
             },
             {
               "title": "Poisson brackets and observable evolution",
-              "body": "The coordinate Poisson bracket is {f, g} = ⟨∇qf, ∇ₚg⟩ − ⟨∇ₚf, ∇qg⟩. [2] It is antisymmetric,\nbilinear and satisfies the Leibniz rule, with the differentiability assumptions needed for the\ngradient rules. [5] Along a differentiable solution of Hamilton's equations, a time-independent\nobservable differentiable at the current state satisfies d f(p(t), q(t))/dt = {f, H(t)}(p(t), q(t)).\n[6] The canonical coordinate relations are {qᵢ, pⱼ} = δᵢⱼ, {qᵢ, qⱼ} = {pᵢ, pⱼ} = 0, and smooth\nobservables satisfy the Jacobi identity. [TODO]"
+              "body": "The coordinate Poisson bracket is {f, g} = ⟨∇qf, ∇ₚg⟩ − ⟨∇ₚf, ∇qg⟩. [2] It is antisymmetric,\nbilinear and satisfies the Leibniz rule, with the differentiability assumptions needed for the\ngradient rules. [5] Along a differentiable solution of Hamilton's equations, a time-independent\nobservable differentiable at the current state satisfies d f(p(t), q(t))/dt = {f, H(t)}(p(t), q(t)).\n[6] For a Euclidean phase space indexed by finitely many coordinates with decidable equality,\nthe canonical relations {qᵢ, pⱼ} = δᵢⱼ and {qᵢ, qⱼ} = {pᵢ, pⱼ} = 0 hold at every point,\nwith momentum as the first phase-space argument and position second. [21] For sufficiently smooth\nobservables, the Jacobi identity holds. [TODO]"
             },
             {
               "title": "Symmetries and conserved quantities",
@@ -2555,6 +2639,37 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 21,
+          "file": "Physlib/ClassicalMechanics/HamiltonianMechanics/PoissonBracket.lean",
+          "declarations": [
+            {
+              "text": "poissonBracket_position_momentum",
+              "fullName": "ClassicalMechanics.poissonBracket_position_momentum",
+              "kind": "lemma",
+              "line": 301,
+              "doc": "The Poisson bracket of a position coordinate with a momentum coordinate is the Kronecker delta.",
+              "signature": "lemma poissonBracket_position_momentum {ι : Type*} [Fintype ι] [DecidableEq ι] (i j : ι)\n    (p q : EuclideanSpace ℝ ι) :\n    poissonBracket (fun _ q => q i) (fun p _ => p j) p q = δ[i,j]"
+            },
+            {
+              "text": "poissonBracket_position_position",
+              "fullName": "ClassicalMechanics.poissonBracket_position_position",
+              "kind": "lemma",
+              "line": 309,
+              "doc": "The Poisson bracket of two position coordinates vanishes.",
+              "signature": "lemma poissonBracket_position_position {ι : Type*} [Fintype ι] (i j : ι)\n    (p q : EuclideanSpace ℝ ι) :\n    poissonBracket (fun _ q => q i) (fun _ q => q j) p q = 0"
+            },
+            {
+              "text": "poissonBracket_momentum_momentum",
+              "fullName": "ClassicalMechanics.poissonBracket_momentum_momentum",
+              "kind": "lemma",
+              "line": 316,
+              "doc": "The Poisson bracket of two momentum coordinates vanishes.",
+              "signature": "lemma poissonBracket_momentum_momentum {ι : Type*} [Fintype ι] (i j : ι)\n    (p q : EuclideanSpace ℝ ι) :\n    poissonBracket (fun p _ => p i) (fun p _ => p j) p q = 0"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -2701,6 +2816,13 @@
           "done": true,
           "citations": [
             6
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            21
           ],
           "alpha": true
         },
@@ -5025,7 +5147,7 @@
             },
             {
               "title": "Total quantities and the center of mass",
-              "body": "Summing the particle masses gives the total mass M. Summing their momenta gives the total\nmomentum P(t), and summing their individual kinetic energies gives the total kinetic energy.\nThe net external force sums just the forces applied from outside the system. [5]\n\nFor positive M, the center of mass R(t) is the mass-weighted average of the particle positions\nand its velocity is R′(t) = P(t) / M. [6] If the collection of external forces is empty, the\ncenter of mass moves at constant velocity. Its position at any time t is\nR(t) = R(t₀) + (t − t₀) P(t₀) / M for any reference time t₀ {1}. [7]"
+              "body": "Summing the particle masses gives the total mass M. Summing their momenta gives the total\nmomentum P(t). The net external force sums the forces applied from outside the system. [5]\n\nThe total kinetic energy is the sum of the individual particle kinetic energies. It splits into\nthe translational kinetic energy of the center of mass and the kinetic energy of the particles\nrelative to it. [13]\n\nFor positive M, the center of mass R(t) is the mass-weighted average of the particle positions\nand its velocity is R′(t) = P(t) / M. [6] If the collection of external forces is empty, the\ncenter of mass moves at constant velocity. Its position at any time t is\nR(t) = R(t₀) + (t − t₀) P(t₀) / M for any reference time t₀ {1}. [7]"
             },
             {
               "title": "Instantaneous virial identity",
@@ -5086,7 +5208,7 @@
               "text": "reverse_count_eq",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.reverse_count_eq",
               "kind": "lemma",
-              "line": 184,
+              "line": 181,
               "doc": "A force and its reverse have the same multiplicity.",
               "signature": "lemma reverse_count_eq :\n    system.internalForces.count force.1.reverse = system.internalForces.count force.1"
             },
@@ -5094,7 +5216,7 @@
               "text": "internalForce_sum_zero",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.internalForce_sum_zero",
               "kind": "lemma",
-              "line": 203,
+              "line": 200,
               "doc": "The internal forces cancel in pairs by Newton's third law.",
               "signature": "lemma internalForce_sum_zero (t : ℝ) :\n    (system.internalForces.map (fun f => f.value t)).sum = 0"
             }
@@ -5155,7 +5277,7 @@
               "text": "mass",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.mass",
               "kind": "def",
-              "line": 224,
+              "line": 221,
               "doc": "Total mass.",
               "signature": "def mass : ℝ"
             },
@@ -5163,23 +5285,15 @@
               "text": "momentum",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.momentum",
               "kind": "def",
-              "line": 228,
+              "line": 225,
               "doc": "Total momentum at `t`.",
               "signature": "def momentum : system.Vector"
-            },
-            {
-              "text": "kineticEnergy",
-              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
-              "kind": "def",
-              "line": 232,
-              "doc": "Total kinetic energy at `t`.",
-              "signature": "def kineticEnergy : ℝ"
             },
             {
               "text": "netExternalForce",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.netExternalForce",
               "kind": "def",
-              "line": 240,
+              "line": 233,
               "doc": "Net external force at `t`.",
               "signature": "def netExternalForce : system.Vector"
             }
@@ -5354,6 +5468,37 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 13,
+          "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/KineticEnergy.lean",
+          "declarations": [
+            {
+              "text": "Particle.kineticEnergy",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.kineticEnergy",
+              "kind": "def",
+              "line": 50,
+              "doc": "The kinetic energy of a particle at time `t`.",
+              "signature": "def Particle.kineticEnergy {system : NewtonianSystem d} (particle : system.Particle) (t : ℝ) : ℝ"
+            },
+            {
+              "text": "kineticEnergy",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
+              "kind": "def",
+              "line": 54,
+              "doc": "The total kinetic energy of a Newtonian system at time `t`.",
+              "signature": "def kineticEnergy (system : NewtonianSystem d) (t : ℝ) : ℝ"
+            },
+            {
+              "text": "kineticEnergy_eq_centerOfMass_add_relative",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_eq_centerOfMass_add_relative",
+              "kind": "lemma",
+              "line": 63,
+              "doc": "The total kinetic energy is the sum of the translational kinetic energy of the center of mass and the kinetic energy of the particles relative to it.",
+              "signature": "lemma kineticEnergy_eq_centerOfMass_add_relative (S : NewtonianSystem d) (t : ℝ) :\n    let v"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -5391,6 +5536,13 @@
           "done": true,
           "citations": [
             5
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            13
           ],
           "alpha": true
         },
@@ -6063,7 +6215,7 @@
               "text": "FLRW.milne",
               "fullName": "Cosmology.FLRW.milne",
               "kind": "def",
-              "line": 364,
+              "line": 371,
               "doc": "The Milne model, defined on the interval `I = {t | 0 < t.val}` after the Big Bang at `t.val = 0`: the FLRW model with the scale factor `milneScaleFactor c` and the saddle geometry `Saddle 1` of curvature parameter `-1`.",
               "signature": "noncomputable def _root_.Cosmology.FLRW.milne (c : SpeedOfLight) : FLRW where"
             },
@@ -6071,7 +6223,7 @@
               "text": "FLRW.friedmannSolution_milne",
               "fullName": "Cosmology.FLRW.friedmannSolution_milne",
               "kind": "lemma",
-              "line": 381,
+              "line": 388,
               "doc": "The Milne model filled with the empty cosmic fluid solves the Friedmann equations with `Λ = 0` on its interval `t > 0`.",
               "signature": "lemma _root_.Cosmology.FLRW.friedmannSolution_milne (G : ℝ) (c : SpeedOfLight) :\n    (FLRW.milne c).FriedmannSolution CosmicFluid.empty 0 G c"
             }
@@ -15220,6 +15372,123 @@
       "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Qubit/API-map.md"
     },
     {
+      "path": "Physlib/QuantumMechanics/RectangularBarrier",
+      "file": "Physlib/QuantumMechanics/RectangularBarrier/API-map.md",
+      "title": "Rectangular potential barrier",
+      "alpha": true,
+      "abstract": "A one-dimensional rectangular barrier has a constant potential between two positions and zero\npotential outside them. For stationary waves incident from the left, conservation of probability\ncurrent relates the incident, reflected and transmitted waves.",
+      "abstractHeading": "Abstract (Alpha)",
+      "content": [
+        {
+          "heading": "Content (Alpha)",
+          "alpha": true,
+          "intro": "",
+          "subsections": [
+            {
+              "title": "Barrier and stationary current",
+              "body": "A rectangular barrier has positive particle mass, ordered interfaces, and a potential equal to its\nheight between the interfaces and zero outside. [1] The probability current of a stationary wave\nis the reduced Planck constant divided by the particle mass, multiplied by the imaginary part of\nthe conjugate wavefunction times its spatial derivative. [2] A stationary wave is continuously\ndifferentiable across the interfaces and satisfies the time-independent Schrödinger equation in\neach open region. [3] Its current is equal at any two positions, including positions on opposite\nsides of the barrier. [4]"
+            },
+            {
+              "title": "Reflection and transmission",
+              "body": "For a stationary wave incident from the left, the net current on the left is the incident current\nminus the reflected current; on the right, it is the transmitted current. [5][6] If the exterior\nwave number is positive, the wave has the stated plane-wave forms outside the barrier, and the\nincident amplitude is nonzero, current conservation gives the incident squared modulus as the\nsum of the reflected and transmitted squared moduli: $|A|^2=|B|^2+|C|^2$, where\n$|A|^2=A\\overline{A}$, and likewise for $B$ and $C$. Dividing by $|A|^2$ gives the reflection\nand transmission fractions summing to one. [7]"
+            }
+          ]
+        }
+      ],
+      "leanReferences": [
+        {
+          "index": 1,
+          "file": "Physlib/QuantumMechanics/RectangularBarrier/Basic.lean - `RectangularBarrier`, `RectangularBarrier.potentialFunction`",
+          "declarations": [],
+          "exists": false
+        },
+        {
+          "index": 2,
+          "file": "PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean - `RectangularBarrier.probabilityCurrent`",
+          "declarations": [],
+          "exists": false
+        },
+        {
+          "index": 3,
+          "file": "PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean - `RectangularBarrier.IsStationaryWave`",
+          "declarations": [],
+          "exists": false
+        },
+        {
+          "index": 4,
+          "file": "PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean - `RectangularBarrier.probabilityCurrent_eq`",
+          "declarations": [],
+          "exists": false
+        },
+        {
+          "index": 5,
+          "file": "PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean - `RectangularBarrier.planeWave`",
+          "declarations": [],
+          "exists": false
+        },
+        {
+          "index": 6,
+          "file": "PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean - `RectangularBarrier.probabilityCurrent_two_plane_waves`",
+          "declarations": [],
+          "exists": false
+        },
+        {
+          "index": 7,
+          "file": "PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean - `RectangularBarrier.incident_norm_sq_eq`, `RectangularBarrier.reflection_add_transmission_eq_one`",
+          "declarations": [],
+          "exists": false
+        }
+      ],
+      "references": [],
+      "requirements": [
+        {
+          "done": true,
+          "citations": [
+            1
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            2
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            3
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            4
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            5,
+            6
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            7
+          ],
+          "alpha": true
+        }
+      ],
+      "parents": [],
+      "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/RectangularBarrier/API-map.md"
+    },
+    {
       "path": "Physlib/Relativity/Fermions/Dirac",
       "file": "Physlib/Relativity/Fermions/Dirac/API-map.md",
       "title": "Dirac Fermions",
@@ -23570,7 +23839,7 @@
               "text": "Space.deriv",
               "fullName": "Space.deriv",
               "kind": "def",
-              "line": 69,
+              "line": 71,
               "doc": "Given a function `f : Space d → M` the derivative of `f` in direction `μ`.",
               "signature": "noncomputable def deriv {M d} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (μ : Fin d) (f : Space d → M) : Space d → M"
             },
@@ -23657,7 +23926,7 @@
               "text": "distDeriv",
               "fullName": "Space.distDeriv",
               "kind": "def",
-              "line": 453,
+              "line": 455,
               "doc": "Given a distribution (function) `f : Space d →d[ℝ] M` the derivative of `f` in direction `μ`.",
               "signature": "noncomputable def distDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin d) : ((Space d) →d[ℝ] M) →ₗ[ℝ] (Space d) →d[ℝ] M where"
             }
@@ -23672,7 +23941,7 @@
               "text": "distGrad",
               "fullName": "Space.distGrad",
               "kind": "def",
-              "line": 463,
+              "line": 472,
               "doc": "The gradient of a distribution `(Space d) →d[ℝ] ℝ` as a distribution `(Space d) →d[ℝ] (EuclideanSpace ℝ (Fin d))`.",
               "signature": "noncomputable def distGrad {d} :\n    ((Space d) →d[ℝ] ℝ) →ₗ[ℝ] (Space d) →d[ℝ] (EuclideanSpace ℝ (Fin d)) where"
             }
@@ -23702,7 +23971,7 @@
               "text": "distCurl",
               "fullName": "Space.distCurl",
               "kind": "def",
-              "line": 835,
+              "line": 838,
               "doc": "The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.",
               "signature": "noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →ₗ[ℝ]\n    (Space) →d[ℝ] (EuclideanSpace ℝ (Fin 3)) where"
             }
@@ -30385,18 +30654,23 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 723,
+      "leanFiles": 742,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": true
+    },
+    {
+      "path": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
+      "leanFiles": 1,
+      "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData",
@@ -30410,7 +30684,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics",
-      "leanFiles": 64,
+      "leanFiles": 65,
       "hasApiMap": false
     },
     {
@@ -30485,12 +30759,12 @@
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle",
-      "leanFiles": 6,
+      "leanFiles": 7,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": true
     },
     {
@@ -30670,7 +30944,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 68,
+      "leanFiles": 74,
       "hasApiMap": false
     },
     {
@@ -30684,13 +30958,18 @@
       "hasApiMap": false
     },
     {
+      "path": "Physlib/Mathematics/CStarAlgebra",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
       "path": "Physlib/Mathematics/Distribution",
       "leanFiles": 2,
       "hasApiMap": false
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 27,
+      "leanFiles": 31,
       "hasApiMap": false
     },
     {
@@ -30785,7 +31064,7 @@
     },
     {
       "path": "Physlib/Mathematics/Tensors",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -30985,7 +31264,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 44,
+      "leanFiles": 50,
       "hasApiMap": false
     },
     {
@@ -30995,12 +31274,12 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory/Classical",
-      "leanFiles": 4,
+      "leanFiles": 7,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ProbabilisticTheory/CStarAlgebra",
-      "leanFiles": 9,
+      "leanFiles": 12,
       "hasApiMap": false
     },
     {
@@ -31130,7 +31409,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics",
-      "leanFiles": 67,
+      "leanFiles": 72,
       "hasApiMap": false
     },
     {
@@ -31155,12 +31434,12 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces",
-      "leanFiles": 19,
+      "leanFiles": 24,
       "hasApiMap": false
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -31170,7 +31449,12 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces/Qubit",
-      "leanFiles": 1,
+      "leanFiles": 4,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates",
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -31236,7 +31520,7 @@
     {
       "path": "Physlib/QuantumMechanics/RectangularBarrier",
       "leanFiles": 1,
-      "hasApiMap": false
+      "hasApiMap": true
     },
     {
       "path": "Physlib/Relativity",
@@ -31585,17 +31869,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 852,
+      "leanFiles": 856,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 149,
+      "leanFiles": 148,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 82,
+      "leanFiles": 81,
       "hasApiMap": false
     },
     {
@@ -31620,7 +31904,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 29,
+      "leanFiles": 28,
       "hasApiMap": false
     },
     {
@@ -31720,7 +32004,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics",
-      "leanFiles": 46,
+      "leanFiles": 47,
       "hasApiMap": false
     },
     {
@@ -31740,7 +32024,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -31855,12 +32139,12 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics",
-      "leanFiles": 156,
+      "leanFiles": 160,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Mathematics/Analysis",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -31870,7 +32154,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/Calculus",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
