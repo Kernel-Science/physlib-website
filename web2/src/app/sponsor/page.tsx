@@ -69,16 +69,6 @@ export default async function SponsorPage() {
         </Card.Header>
         <Card.Content className="flex flex-col gap-4 text-sm text-foreground/90">
           <p>
-            You can{" "}
-            <a href="/pr-tracker" className="text-accent hover:underline underline-offset-2">review a pull request</a>,
-            help a newcomer learn Lean, or{" "}
-            <a href={site.tasks} className="text-accent hover:underline underline-offset-2">find a task</a>{" "}
-            in an area of physics you know. If you use an AI agent, start with the{" "}
-            <a href={site.aiResources + "#ai-guidelines"} className="text-accent hover:underline underline-offset-2">
-              Physlib AI guidelines
-            </a>.
-          </p>
-          <p>
             If you come across a grant call that fits one of Physlib&apos;s funding priorities,
             share the link in the{" "}
             <a href={site.zulip} className="text-accent hover:underline underline-offset-2">
@@ -87,7 +77,8 @@ export default async function SponsorPage() {
             or{" "}
             <a href="mailto:js4814@bath.ac.uk" className="text-accent hover:underline underline-offset-2">
               email Joseph Tooby-Smith
-            </a>. Include the deadline if there is one.
+            </a>. Include the deadline if there is one. To discuss a specific funding opportunity, contact Joseph
+            Tooby-Smith directly.
           </p>
         </Card.Content>
       </Card>
