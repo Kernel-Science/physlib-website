@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "fe7a41c44b9e461516eb1d1178870e192e9c1572",
+  "revision": "1b49d81f276190985bdbfa272af364e2db43965d",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3391,7 +3391,6 @@
     "Physlib/ProbabilisticTheory/OrderUnit/Cone.lean",
     "Physlib/ProbabilisticTheory/OrderUnit/ConeExtension.lean",
     "Physlib/ProbabilisticTheory/State/Basic.lean",
-    "Physlib/ProbabilisticTheory/State/Convex.lean",
     "Physlib/ProbabilisticTheory/State/Discrimination.lean",
     "Physlib/ProbabilisticTheory/State/Local.lean",
     "Physlib/ProbabilisticTheory/State/Metric.lean",
@@ -3535,6 +3534,8 @@
     "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
     "Physlib/QuantumMechanics/Operators/SpaceD/Position.lean",
     "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+    "Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean",
+    "Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean",
     "Physlib/QuantumMechanics/Operators/SpectralTheory/Multiplication.lean",
     "Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean",
     "Physlib/QuantumMechanics/Operators/SpectralTheory/SpectralMeasure.lean",
@@ -3543,7 +3544,9 @@
     "Physlib/QuantumMechanics/Operators/StateObservables/IsEigenvector.lean",
     "Physlib/QuantumMechanics/Operators/StateObservables/Variance.lean",
     "Physlib/QuantumMechanics/Operators/Symmetric.lean",
+    "Physlib/QuantumMechanics/Operators/Unbounded.lean",
     "Physlib/QuantumMechanics/Operators/Uncertainty.lean",
+    "Physlib/QuantumMechanics/Operators/UnitaryConj.lean",
     "Physlib/QuantumMechanics/PlanckConstant.lean",
     "Physlib/QuantumMechanics/PoschlTeller/Basic.lean",
     "Physlib/QuantumMechanics/PoschlTeller/Scattering.lean",
