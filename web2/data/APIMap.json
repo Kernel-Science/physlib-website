@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "9b6005c032a186b22b5780cd4cc5685039c74d1d",
-  "generatedAt": "2026-12-04T14:29:39.464Z",
+  "commit": "5fc5dfb14bdeba5dd9862cced5dfc9c93832b061",
+  "generatedAt": "2026-12-04T22:43:14.424Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -31907,17 +31907,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 866,
+      "leanFiles": 870,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 148,
+      "leanFiles": 149,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 81,
+      "leanFiles": 82,
       "hasApiMap": false
     },
     {
@@ -31942,7 +31942,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 28,
+      "leanFiles": 29,
       "hasApiMap": false
     },
     {
@@ -32177,7 +32177,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics",
-      "leanFiles": 161,
+      "leanFiles": 164,
       "hasApiMap": false
     },
     {
@@ -32342,7 +32342,22 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/TauCeti",
-      "leanFiles": 40,
+      "leanFiles": 43,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Algebra",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Algebra/Group",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Algebra/Group/Action",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -32482,7 +32497,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/TauCeti/Topology",
-      "leanFiles": 2,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -32492,6 +32507,16 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/TauCeti/Topology/Algebra/ContinuousMonoidHom",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Topology/FiberBundle",
+      "leanFiles": 2,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Topology/FiberBundle/Principal",
       "leanFiles": 1,
       "hasApiMap": false
     },

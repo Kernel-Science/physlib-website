@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "9b6005c032a186b22b5780cd4cc5685039c74d1d",
+  "revision": "5fc5dfb14bdeba5dd9862cced5dfc9c93832b061",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -1095,6 +1095,27 @@
       "apiMaps": []
     },
     {
+      "path": "Mathematics.TauCeti.Algebra",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.TauCeti.Algebra.Group",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.TauCeti.Algebra.Group.Action",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Mathematics.TauCeti.Analysis",
       "libraries": [
         "PhyslibAlpha"
@@ -1299,6 +1320,20 @@
     },
     {
       "path": "Mathematics.TauCeti.Topology.Algebra.ContinuousMonoidHom",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.TauCeti.Topology.FiberBundle",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.TauCeti.Topology.FiberBundle.Principal",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -3837,6 +3872,7 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
@@ -4201,6 +4237,7 @@
     "PhyslibAlpha/Mathematics/SubalgebraRestriction.lean",
     "PhyslibAlpha/Mathematics/Sublinear.lean",
     "PhyslibAlpha/Mathematics/SymmetricAlgebra.lean",
+    "PhyslibAlpha/Mathematics/TauCeti/Algebra/Group/Action/TotalSpace.lean",
     "PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean",
     "PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/LocallyCompactGroup.lean",
     "PhyslibAlpha/Mathematics/TauCeti/Analysis/CStarAlgebra/CharacterSpaceMeasure.lean",
@@ -4241,6 +4278,8 @@
     "PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Unitary/Basic.lean",
     "PhyslibAlpha/Mathematics/TauCeti/Topology/Algebra/ContinuousMonoidHom/Polish.lean",
     "PhyslibAlpha/Mathematics/TauCeti/Topology/Algebra/PontryaginDual.lean",
+    "PhyslibAlpha/Mathematics/TauCeti/Topology/FiberBundle/Principal/Basic.lean",
+    "PhyslibAlpha/Mathematics/TauCeti/Topology/FiberBundle/Pullback.lean",
     "PhyslibAlpha/Mathematics/TensorProductComm.lean",
     "PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean",
     "PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM/ChargeBalance.lean",
