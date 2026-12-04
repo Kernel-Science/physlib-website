@@ -69,7 +69,7 @@ The work Physlib most needs is hard to fund through research councils. Their gra
 
 Physlib also has to stay open and clearly run by the community, since that is what lets people trust it and build on it. For the same reason it could not be run by a single company, because that would change the incentives behind it. Decisions about what goes in, and how it is written, would follow one company's interests rather than what is best for the library and the wider community.
 
-Thus, the work that keeps Physlib growing falls outside what research grants pay for, and is too important to the community to be owned by one company. It depends on support from those who want an open library of physics to exist.
+Thus, the work that keeps Physlib growing falls outside what research grants pay for, and is too important to the community to be owned by one company. It depends on philantropic support from those who want an open library of physics to exist.
 
 ## Funding priorities and estimated costs
 
