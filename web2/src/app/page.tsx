@@ -40,7 +40,7 @@ export default function HomePage() {
                 className="mt-5 text-base text-muted sm:text-lg"
                 style={{ letterSpacing: "-0.01em", lineHeight: 1.4 }}
               >
-                An open-source, community project to formalize theoretical physics.
+                An open-source, community project to formalize physics.
               </p>
 
               {/* CTAs */}
