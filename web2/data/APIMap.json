@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "5fc5dfb14bdeba5dd9862cced5dfc9c93832b061",
-  "generatedAt": "2026-12-04T22:43:14.424Z",
+  "commit": "22985cd1281c320ebf6a3dc30a2032c5b55ae83d",
+  "generatedAt": "2026-12-05T11:21:40.420Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -12007,7 +12007,7 @@
               "text": "unitaryConj",
               "fullName": "LinearIsometryEquiv.unitaryConj",
               "kind": "def",
-              "line": 53,
+              "line": 63,
               "doc": "For a unitary operator `u : H ≃ₗᵢ[ℂ] H'`, the map which sends a partially-defined operator `A : H →ₗ.[ℂ] H` to the conjugated operator `u A u⁻¹ : H' →ₗ.[ℂ] H'` that has domain `u (A.domain) = u⁻¹ ⁻¹' (A.domain)` and acts as `y ↦ u (A (u⁻¹ y)) `.",
               "signature": "def unitaryConj : H' →ₗ.[ℂ] H' where"
             },
@@ -12015,31 +12015,31 @@
               "text": "mem_unitaryConj_domain_iff",
               "fullName": "LinearIsometryEquiv.mem_unitaryConj_domain_iff",
               "kind": "lemma",
-              "line": 65,
+              "line": 84,
               "doc": "Membership in the conjugated domain: `x ∈ D(u A u⁻¹) ↔ u⁻¹ x ∈ D(A)`.",
-              "signature": "lemma mem_unitaryConj_domain_iff {x : H'} : x ∈ (unitaryConj u A).domain ↔ u.symm x ∈ A.domain"
+              "signature": "lemma mem_unitaryConj_domain_iff {x : H'} : x ∈ (u.unitaryConj A).domain ↔ u.symm x ∈ A.domain"
             },
             {
-              "text": "unitaryConj_apply",
-              "fullName": "LinearIsometryEquiv.unitaryConj_apply",
+              "text": "unitaryConj_map_apply",
+              "fullName": "LinearIsometryEquiv.unitaryConj_map_apply",
               "kind": "lemma",
-              "line": 78,
+              "line": 96,
               "doc": "The defining formula `(u A u⁻¹) x = u (A (u⁻¹ x))`.",
-              "signature": "lemma unitaryConj_apply (x : (u.unitaryConj A).domain) :\n    u.unitaryConj A x = u (A ⟨u.symm x, mem_unitaryConj_domain_iff.mp x.2⟩)"
+              "signature": "lemma unitaryConj_map_apply (x : (u.unitaryConj A).domain) :\n    u.unitaryConj A x = u (A ⟨u.symm x, mem_unitaryConj_domain_iff.mp x.2⟩)"
             },
             {
               "text": "IsFormalAdjoint.unitaryConj",
               "fullName": "LinearPMap.IsFormalAdjoint.unitaryConj",
               "kind": "lemma",
-              "line": 100,
+              "line": 201,
               "doc": "Unitary conjugation preserves formal adjointness. If `A` is a formal adjoint of `B`, then `u A u⁻¹` is a formal adjoint of `u B u⁻¹`. Unitary conjugation preserves symmetry when `A = B`.",
-              "signature": "lemma IsFormalAdjoint.unitaryConj {B : H →ₗ.[ℂ] H} (h : A.IsFormalAdjoint B) :\n    (u.unitaryConj A).IsFormalAdjoint (u.unitaryConj B)"
+              "signature": "lemma IsFormalAdjoint.unitaryConj (h : A.IsFormalAdjoint B) :\n    (u.unitaryConj A).IsFormalAdjoint (u.unitaryConj B)"
             },
             {
               "text": "HasDenseDomain.unitaryConj",
               "fullName": "LinearPMap.HasDenseDomain.unitaryConj",
               "kind": "lemma",
-              "line": 112,
+              "line": 213,
               "doc": "If `A` has dense domain, then so does `u A u⁻¹`: the domain `u⁻¹ ⁻¹' (A.domain)` is the preimage of a dense set under a homeomorphism.",
               "signature": "lemma HasDenseDomain.unitaryConj (hdense : A.HasDenseDomain) : (u.unitaryConj A).HasDenseDomain"
             },
@@ -12047,7 +12047,7 @@
               "text": "unitaryConj_sub_smul_surjective",
               "fullName": "LinearPMap.unitaryConj_sub_smul_surjective",
               "kind": "lemma",
-              "line": 116,
+              "line": 217,
               "doc": "If `A - z` is surjective for a scalar `z : ℂ`, then so is `u A u⁻¹ - z`.",
               "signature": "lemma unitaryConj_sub_smul_surjective {z : ℂ} (h : Function.Surjective (A - z • 1).toFun) :\n    Function.Surjective (u.unitaryConj A - z • 1).toFun"
             }
