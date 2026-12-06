@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "22985cd1281c320ebf6a3dc30a2032c5b55ae83d",
+  "revision": "1381c143267c0fbc541750aea316389c9ecb30bb",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3151,6 +3151,7 @@
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/KineticEnergy.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean",
+    "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean",
     "Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean",
     "Physlib/ClassicalMechanics/RigidBody/AngularVelocity.lean",
@@ -3259,7 +3260,9 @@
     "Physlib/Mathematics/Distribution/PowMul.lean",
     "Physlib/Mathematics/Distribution/TemperedDistribution.lean",
     "Physlib/Mathematics/ForMathlib/Analytic.lean",
+    "Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean",
     "Physlib/Mathematics/ForMathlib/ComplexLinear.lean",
+    "Physlib/Mathematics/ForMathlib/CountablySeparated.lean",
     "Physlib/Mathematics/ForMathlib/Cutoff.lean",
     "Physlib/Mathematics/ForMathlib/DataStructures/Matrix/LieTrace.lean",
     "Physlib/Mathematics/ForMathlib/Distribution.lean",
@@ -3447,6 +3450,7 @@
     "Physlib/ProbabilisticTheory/Classical/NormalState.lean",
     "Physlib/ProbabilisticTheory/Classical/PureState.lean",
     "Physlib/ProbabilisticTheory/Classical/Reversible.lean",
+    "Physlib/ProbabilisticTheory/Classical/Simplex.lean",
     "Physlib/ProbabilisticTheory/Effect/Basic.lean",
     "Physlib/ProbabilisticTheory/Effect/Complement.lean",
     "Physlib/ProbabilisticTheory/Effect/Convex.lean",

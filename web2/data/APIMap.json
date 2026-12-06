@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "22985cd1281c320ebf6a3dc30a2032c5b55ae83d",
-  "generatedAt": "2026-12-05T11:21:40.420Z",
+  "commit": "1381c143267c0fbc541750aea316389c9ecb30bb",
+  "generatedAt": "2026-12-06T22:28:49.636Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -5154,6 +5154,10 @@
               "body": "The scalar virial G(t) is the sum of each position paired with its momentum.\nIts time derivative is 2 T + W, where T is total kinetic energy and W is the sum of\npositions paired with the net forces on the particles. [11]\n\nThe mass-weighted squared radius I(t) is the sum of mᵢ ‖rᵢ(t)‖². It satisfies I′ = 2 G and the Lagrange-Jacobi identity\nI″ = 4 T + 2 W in arbitrary spatial dimension. [12]"
             },
             {
+              "title": "Work and kinetic energy",
+              "body": "The rate of change of total kinetic energy is the sum over particles of their net force dotted\nwith their velocity. The work done on the system is the integral of this total power over an\noriented time interval. When the total power is interval integrable, the work equals the change\nin total kinetic energy {1}. [13][14]"
+            },
+            {
               "title": "An isolated binary star",
               "body": "Consider two stars of masses m₀ and m₁ at positions x₀(t) and x₁(t), interacting only\nthrough gravity. The gravitational forces on the two stars are equal and opposite. [8]\nTheir center of mass R(t) = (m₀ x₀(t) + m₁ x₁(t)) / M, where M = m₀ + m₁, moves at\nconstant velocity because there are no external forces. [7][9] Let G be the gravitational constant and\nr(t) = x₁(t) − x₀(t) the relative displacement. Whenever r(t) ≠ 0, the relative motion\nsatisfies the inverse-square equation r″(t) = −G M r(t) / ‖r(t)‖³ {1}. [10]"
             }
@@ -5477,7 +5481,7 @@
               "text": "Particle.kineticEnergy",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.kineticEnergy",
               "kind": "def",
-              "line": 50,
+              "line": 52,
               "doc": "The kinetic energy of a particle at time `t`.",
               "signature": "def Particle.kineticEnergy {system : NewtonianSystem d} (particle : system.Particle) (t : ℝ) : ℝ"
             },
@@ -5485,17 +5489,72 @@
               "text": "kineticEnergy",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
               "kind": "def",
-              "line": 54,
+              "line": 56,
               "doc": "The total kinetic energy of a Newtonian system at time `t`.",
               "signature": "def kineticEnergy (system : NewtonianSystem d) (t : ℝ) : ℝ"
+            },
+            {
+              "text": "Particle.hasDerivAt_kineticEnergy",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_kineticEnergy",
+              "kind": "lemma",
+              "line": 69,
+              "doc": "The derivative of a particle's kinetic energy is its mass times the inner product of velocity and acceleration.",
+              "signature": "lemma Particle.hasDerivAt_kineticEnergy {system : NewtonianSystem d} (p : system.Particle) (t : ℝ) :\n    HasDerivAt p.kineticEnergy (p.mass.val * ⟪p.velocity t, p.acceleration t⟫_ℝ) t"
             },
             {
               "text": "kineticEnergy_eq_centerOfMass_add_relative",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_eq_centerOfMass_add_relative",
               "kind": "lemma",
-              "line": 63,
+              "line": 83,
               "doc": "The total kinetic energy is the sum of the translational kinetic energy of the center of mass and the kinetic energy of the particles relative to it.",
               "signature": "lemma kineticEnergy_eq_centerOfMass_add_relative (S : NewtonianSystem d) (t : ℝ) :\n    let v"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 14,
+          "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean",
+          "declarations": [
+            {
+              "text": "totalPower",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.totalPower",
+              "kind": "def",
+              "line": 56,
+              "doc": "The total power delivered by the internal and external forces at time `t`.",
+              "signature": "def totalPower (t : ℝ) : ℝ"
+            },
+            {
+              "text": "work",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.work",
+              "kind": "def",
+              "line": 67,
+              "doc": "The work done on the system by all forces over the oriented time interval from `a` to `b`.",
+              "signature": "def work (a b : ℝ) : ℝ"
+            },
+            {
+              "text": "hasDerivAt_kineticEnergy_totalPower",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_kineticEnergy_totalPower",
+              "kind": "lemma",
+              "line": 70,
+              "doc": "The time derivative of total kinetic energy is the total power delivered to the system.",
+              "signature": "lemma hasDerivAt_kineticEnergy_totalPower (t : ℝ) :\n    HasDerivAt system.kineticEnergy (system.totalPower t) t"
+            },
+            {
+              "text": "kineticEnergy_sub_eq_integral_totalPower",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_sub_eq_integral_totalPower",
+              "kind": "lemma",
+              "line": 83,
+              "doc": "The change in total kinetic energy equals the integral of the total power over the oriented time interval from `a` to `b`.",
+              "signature": "lemma kineticEnergy_sub_eq_integral_totalPower (a b : ℝ)\n    (h : IntervalIntegrable system.totalPower volume a b) :\n    system.kineticEnergy b - system.kineticEnergy a = ∫ t in a..b, system.totalPower t"
+            },
+            {
+              "text": "kineticEnergy_sub_eq_work",
+              "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_sub_eq_work",
+              "kind": "lemma",
+              "line": 90,
+              "doc": "The work–energy theorem for the work done on the particle system from `a` to `b`.",
+              "signature": "lemma kineticEnergy_sub_eq_work (a b : ℝ) (h : IntervalIntegrable system.totalPower volume a b) :\n    system.kineticEnergy b - system.kineticEnergy a = system.work a b"
             }
           ],
           "exists": true
@@ -5571,6 +5630,14 @@
           "done": true,
           "citations": [
             12
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            13,
+            14
           ],
           "alpha": true
         },
@@ -5971,7 +6038,7 @@
             },
             {
               "title": "Density parameters, the standard model and the age",
-              "body": "The critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)). [16]"
+              "body": "The critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. A further\nfluid, such as dark energy, whose density has diluted by a factor g between the two times adds\nthe term Ω_x g to E(x)². [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)). [16]"
             },
             {
               "title": "Energy conditions and acceleration",
@@ -6535,7 +6602,7 @@
               "text": "reducedHubble",
               "fullName": "Cosmology.FLRW.FriedmannEquation.reducedHubble",
               "kind": "def",
-              "line": 66,
+              "line": 68,
               "doc": "The reduced Hubble function `E(x) = √(Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` of the standard cosmological model: the Hubble parameter in units of its value `H₀` at the reference time, as a function of the scale factor `x = a / a₀` in units of its reference value. The four terms are the shares of the cosmological constant, matter, radiation and curvature at the reference time, each diluted by its o…",
               "signature": "noncomputable def reducedHubble (ΩΛ Ωm Ωr ΩK x : ℝ) : ℝ"
             },
@@ -6543,15 +6610,23 @@
               "text": "FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters",
               "fullName": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters",
               "kind": "lemma",
-              "line": 123,
+              "line": 161,
               "doc": "For a solution of the Friedmann equations whose density is that of matter plus that of radiation, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0` at which `ρ_m(t) = ρ_m(t₀) (a(t₀) / a(t))³` and `ρ_r(t) = ρ_r(t₀) (a(t₀) / a(t))⁴`. Then `H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` with `x = a(t) / a(t₀)` and the density parameters taken at `t₀`.",
               "signature": "lemma sq_hubbleConstant_eq_mul_densityParameters (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : hubbleConstant U.a t₀ ≠ 0)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.…"
+            },
+            {
+              "text": "FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add",
+              "fullName": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add",
+              "kind": "lemma",
+              "line": 127,
+              "doc": "For a solution of the Friedmann equations whose density is that of matter, radiation and one further fluid `F_x`, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0` at which `ρ_m(t) = ρ_m(t₀) (a(t₀) / a(t))³`, `ρ_r(t) = ρ_r(t₀) (a(t₀) / a(t))⁴` and `ρ_x(t) = ρ_x(t₀) g`, where `g` is the factor by which the further fluid has diluted (for example `g = x^(-3(1 + w))` for a c…",
+              "signature": "lemma sq_hubbleConstant_eq_mul_densityParameters_add {Fx : CosmicFluid} {g : ℝ}\n    (h : U.FriedmannSolution F Λ G c) (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s + Fx.ρ s)\n    {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I) (hH₀ : hubbleConstant U.a …"
             },
             {
               "text": "FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble",
               "fullName": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble",
               "kind": "lemma",
-              "line": 153,
+              "line": 175,
               "doc": "`H² = H₀² E(a / a₀)²`, under the hypotheses of `sq_hubbleConstant_eq_mul_densityParameters`.",
               "signature": "lemma sq_hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : hubbleConstant U.a t₀ ≠ 0)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.a t₀ / U…"
             },
@@ -6559,7 +6634,7 @@
               "text": "FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble",
               "fullName": "Cosmology.FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble",
               "kind": "lemma",
-              "line": 175,
+              "line": 197,
               "doc": "`H = H₀ E(a / a₀)` for `0 < H₀` and `0 ≤ H`, under the hypotheses of `sq_hubbleConstant_eq_reducedHubble`.",
               "signature": "lemma hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : 0 < hubbleConstant U.a t₀) (hH : 0 ≤ hubbleConstant U.a t)\n    (hm : F…"
             },
@@ -6567,7 +6642,7 @@
               "text": "equalityScaleFactorRadiationMatter",
               "fullName": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter",
               "kind": "def",
-              "line": 77,
+              "line": 79,
               "doc": "The radiation-matter equality scale factor `a_eq = Ω_r / Ω_m`: the value of `x = a / a₀` at which the matter and radiation terms of `E²` are equal; radiation dominates before it.",
               "signature": "noncomputable def equalityScaleFactorRadiationMatter (Ωr Ωm : ℝ) : ℝ"
             },
@@ -6575,7 +6650,7 @@
               "text": "equalityScaleFactorMatterLambda",
               "fullName": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda",
               "kind": "def",
-              "line": 82,
+              "line": 84,
               "doc": "The matter-Λ equality scale factor `a_Λ = (Ω_m / Ω_Λ)^(1/3)`: the value of `x = a / a₀` at which the matter term of `E²` equals `Ω_Λ`; the cosmological constant dominates after it.",
               "signature": "noncomputable def equalityScaleFactorMatterLambda (Ωm ΩΛ : ℝ) : ℝ"
             }
@@ -30682,7 +30757,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 753,
+      "leanFiles": 757,
       "hasApiMap": false
     },
     {
@@ -30712,7 +30787,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics",
-      "leanFiles": 65,
+      "leanFiles": 66,
       "hasApiMap": false
     },
     {
@@ -30787,12 +30862,12 @@
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle",
-      "leanFiles": 7,
+      "leanFiles": 8,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": true
     },
     {
@@ -30972,7 +31047,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 79,
+      "leanFiles": 81,
       "hasApiMap": false
     },
     {
@@ -30997,7 +31072,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 35,
+      "leanFiles": 37,
       "hasApiMap": false
     },
     {
@@ -31302,7 +31377,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 51,
+      "leanFiles": 52,
       "hasApiMap": false
     },
     {
@@ -31312,7 +31387,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory/Classical",
-      "leanFiles": 9,
+      "leanFiles": 10,
       "hasApiMap": false
     },
     {
