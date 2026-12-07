@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "1381c143267c0fbc541750aea316389c9ecb30bb",
-  "generatedAt": "2026-12-06T22:28:49.636Z",
+  "commit": "d0fd66544a9d230412656f15c2f90395c37bba67",
+  "generatedAt": "2026-12-07T12:17:24.617Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -30757,7 +30757,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 757,
+      "leanFiles": 758,
       "hasApiMap": false
     },
     {
@@ -31522,7 +31522,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics",
-      "leanFiles": 77,
+      "leanFiles": 78,
       "hasApiMap": false
     },
     {
@@ -31547,7 +31547,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces",
-      "leanFiles": 25,
+      "leanFiles": 26,
       "hasApiMap": false
     },
     {
@@ -31562,7 +31562,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces/Qubit",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
@@ -31982,7 +31982,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 870,
+      "leanFiles": 875,
       "hasApiMap": false
     },
     {
@@ -33027,7 +33027,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 44,
+      "leanFiles": 49,
       "hasApiMap": false
     },
     {
@@ -33062,12 +33062,17 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 8,
+      "leanFiles": 13,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Relativity/General/CoordinateMetric",
-      "leanFiles": 5,
+      "leanFiles": 7,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Ricci",
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {

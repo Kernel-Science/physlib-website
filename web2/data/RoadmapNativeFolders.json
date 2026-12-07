@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "1381c143267c0fbc541750aea316389c9ecb30bb",
+  "revision": "d0fd66544a9d230412656f15c2f90395c37bba67",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2552,6 +2552,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.General.Ricci",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.General.Riemann",
       "libraries": [
         "PhyslibAlpha"
@@ -3577,6 +3584,7 @@
     "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Hadamard.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Pauli.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean",
+    "Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/Basic.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean",
@@ -4676,8 +4684,13 @@
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
+    "PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean",
+    "PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
+    "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
+    "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
     "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
     "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
     "PhyslibAlpha/Relativity/General/Schwarzschild/IncompressibleSphere.lean",
