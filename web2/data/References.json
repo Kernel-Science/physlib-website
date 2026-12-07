@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-11-30T15:46:51.737Z",
+  "generatedAt": "2026-12-07T15:45:47.754Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -854,6 +854,40 @@
       "count": 1
     },
     {
+      "key": "Bekenstein2004",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "Jacob D. Bekenstein"
+      ],
+      "authorSortKey": "bekenstein",
+      "title": "Relativistic Gravitation Theory for the Modified Newtonian Dynamics Paradigm",
+      "year": "2004",
+      "venue": "Physical Review D 70 pp. 083509 (2004)",
+      "url": "https://arxiv.org/abs/astro-ph/0403694",
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Mathematics/GraphDivergence.lean",
+          "line": 29,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GraphDivergence.lean#L29"
+        },
+        {
+          "file": "PhyslibAlpha/Mathematics/GraphDivergence.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GraphDivergence.lean#L44"
+        }
+      ],
+      "count": 3
+    },
+    {
       "key": "berry1984",
       "inBib": true,
       "type": "article",
@@ -948,6 +982,26 @@
       "count": 6
     },
     {
+      "key": "bleecker_1981",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "bleecker_1981",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "line": 77,
+          "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean#L77"
+        }
+      ],
+      "count": 1
+    },
+    {
       "key": "bloch_1929",
       "inBib": false,
       "type": null,
@@ -1022,6 +1076,106 @@
       "count": 1
     },
     {
+      "key": "Carroll1997",
+      "inBib": true,
+      "type": "misc",
+      "authors": [
+        "Sean M. Carroll"
+      ],
+      "authorSortKey": "carroll",
+      "title": "Lecture Notes on General Relativity",
+      "year": "1997",
+      "venue": "1997",
+      "url": "https://arxiv.org/abs/gr-qc/9712019",
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
+          "line": 63,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
+          "line": 70,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L70"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
+          "line": 56,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L56"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean#L59"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
+          "line": 52,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L52"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L59"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean#L48"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Scalar.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
+          "line": 62,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/Basic.lean#L62"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
+          "line": 52,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L52"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean#L44"
+        }
+      ],
+      "count": 14
+    },
+    {
       "key": "chenciner_fejoz_2008",
       "inBib": true,
       "type": "article",
@@ -1068,17 +1222,14 @@
     },
     {
       "key": "cortes_haupt_2016",
-      "inBib": true,
-      "type": "article",
-      "authors": [
-        "Vicente Cortes",
-        "Alexander S. Haupt"
-      ],
-      "authorSortKey": "cortes",
-      "title": "Lecture Notes on Mathematical Methods of Classical Physics",
-      "year": "2016",
-      "venue": "2016",
-      "url": "https://arxiv.org/abs/1612.03100",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "cortes_haupt_2016",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/Local/Action.lean",
@@ -1283,6 +1434,28 @@
       "count": 7
     },
     {
+      "key": "eddington_1930",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "A. S. Eddington"
+      ],
+      "authorSortKey": "eddington",
+      "title": "On the Instability of Einstein's Spherical World",
+      "year": "1930",
+      "venue": "Monthly Notices of the Royal Astronomical Society 90 no. 7 pp. 668--678 (1930)",
+      "url": "https://doi.org/10.1093/mnras/90.7.668",
+      "citations": [
+        {
+          "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+          "line": 78,
+          "subfolder": "Physlib/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Cosmology/FLRW/Solutions.lean#L78"
+        }
+      ],
+      "count": 1
+    },
+    {
       "key": "Forgacs:2020sms",
       "inBib": true,
       "type": "article",
@@ -1297,6 +1470,29 @@
       "url": "https://arxiv.org/abs/2011.01634",
       "citations": [],
       "count": 0
+    },
+    {
+      "key": "fujiwara_algoet_1999",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "Akio Fujiwara",
+        "Paul Algoet"
+      ],
+      "authorSortKey": "fujiwara",
+      "title": "One-to-one parametrization of quantum channels",
+      "year": "1999",
+      "venue": "Phys. Rev. A 59 pp. 3290--3294 (1999)",
+      "url": "https://doi.org/10.1103/PhysRevA.59.3290",
+      "citations": [
+        {
+          "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean",
+          "line": 72,
+          "subfolder": "Physlib/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L72"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "github_leandojo_extractdata",
@@ -1483,10 +1679,22 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L35"
         },
         {
+          "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/KineticEnergy.lean",
+          "line": 36,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/KineticEnergy.lean#L36"
+        },
+        {
+          "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean",
+          "line": 38,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L38"
+        },
+        {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
-          "line": 45,
+          "line": 59,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L59"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean",
@@ -1495,7 +1703,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean#L42"
         }
       ],
-      "count": 6
+      "count": 8
     },
     {
       "key": "hall2013quantum",
@@ -1539,17 +1747,14 @@
     },
     {
       "key": "Harrigan:2007wfc",
-      "inBib": true,
-      "type": "article",
-      "authors": [
-        "Nicholas Harrigan",
-        "Robert W. Spekkens"
-      ],
-      "authorSortKey": "harrigan",
-      "title": "Einstein, Incompleteness, and the Epistemic View of~Quantum States",
-      "year": "2010",
-      "venue": "Found. Phys. 40 no. 2 pp. 125--157 (2010)",
-      "url": "https://arxiv.org/abs/0706.2661",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "harrigan:2007wfc",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
       "citations": [
         {
           "file": "PhyslibAlpha/QuantumMechanics/Foundations/OntologicalModel.lean",
@@ -1578,6 +1783,26 @@
           "line": 50,
           "subfolder": "Physlib/SpaceAndTime",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean#L50"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "heath_1977",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "heath_1977",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
+          "line": 76,
+          "subfolder": "PhyslibAlpha/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L76"
         }
       ],
       "count": 1
@@ -1814,17 +2039,14 @@
     },
     {
       "key": "hylleraas_undheim_1930",
-      "inBib": true,
-      "type": "article",
-      "authors": [
-        "Egil A. Hylleraas",
-        "Bjarne Undheim"
-      ],
-      "authorSortKey": "hylleraas",
-      "title": "Numerische Berechnung der 2S-Terme von Ortho- und Par-Helium",
-      "year": "1930",
-      "venue": "Z. Phys. 65 pp. 759--772 (1930)",
-      "url": "https://doi.org/10.1007/BF01397263",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "hylleraas_undheim_1930",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/TauCeti/Analysis/InnerProductSpace/CourantFischer.lean",
@@ -2000,6 +2222,21 @@
       "count": 1
     },
     {
+      "key": "Kaluza1921",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "Theodor Kaluza"
+      ],
+      "authorSortKey": "kaluza",
+      "title": "Zum Unit\"atsproblem der Physik",
+      "year": "1921",
+      "venue": "Sitzungsberichte der Preu\\ssischen Akademie der Wissenschaften zu Berlin, Mathematisch-Physikalische Klasse pp. 966--972 (1921)",
+      "url": null,
+      "citations": [],
+      "count": 0
+    },
+    {
       "key": "kanai_1948",
       "inBib": true,
       "type": "article",
@@ -2020,6 +2257,21 @@
         }
       ],
       "count": 1
+    },
+    {
+      "key": "Klein1926",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "Oskar Klein"
+      ],
+      "authorSortKey": "klein",
+      "title": "Quantentheorie und f\"unfdimensionale Relativit\"atstheorie",
+      "year": "1926",
+      "venue": "Zeitschrift f\"ur Physik 37 pp. 895--906 (1926)",
+      "url": "https://doi.org/10.1007/BF01397481",
+      "citations": [],
+      "count": 0
     },
     {
       "key": "kolar_michor_slovak_1993",
@@ -2088,6 +2340,28 @@
           "line": 141,
           "subfolder": "Physlib/Mathematics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/Calculus/Wirtinger/Basic.lean#L141"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "Lanczos1938",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "Cornelius Lanczos"
+      ],
+      "authorSortKey": "lanczos",
+      "title": "A Remarkable Property of the Riemann-Christoffel Tensor in Four Dimensions",
+      "year": "1938",
+      "venue": "Annals of Mathematics 39 no. 4 pp. 842--850 (1938)",
+      "url": "https://doi.org/10.2307/1968467",
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L53"
         }
       ],
       "count": 1
@@ -2420,16 +2694,14 @@
     },
     {
       "key": "Leifer:2014sza",
-      "inBib": true,
-      "type": "article",
-      "authors": [
-        "Matthew Saul Leifer"
-      ],
-      "authorSortKey": "leifer",
-      "title": "Is the Quantum State Real? An Extended Review of \\ensuremath\\psi-ontology Theorems",
-      "year": "2014",
-      "venue": "Quanta 3 no. 1 pp. 67--155 (2014)",
-      "url": "https://arxiv.org/abs/1409.1570",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "leifer:2014sza",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
       "citations": [
         {
           "file": "PhyslibAlpha/QuantumMechanics/Foundations/OntologicalModel.lean",
@@ -2476,23 +2748,85 @@
       "count": 3
     },
     {
-      "key": "macdonald_1933",
+      "key": "Lovelock1971",
       "inBib": true,
       "type": "article",
       "authors": [
-        "J. K. L. MacDonald"
+        "David Lovelock"
       ],
-      "authorSortKey": "macdonald",
-      "title": "Successive Approximations by the Rayleigh-Ritz Variation Method",
-      "year": "1933",
-      "venue": "Phys. Rev. 43 pp. 830--833 (1933)",
-      "url": "https://doi.org/10.1103/PhysRev.43.830",
+      "authorSortKey": "lovelock",
+      "title": "The Einstein Tensor and Its Generalizations",
+      "year": "1971",
+      "venue": "Journal of Mathematical Physics 12 no. 3 pp. 498--501 (1971)",
+      "url": "https://doi.org/10.1063/1.1665613",
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L55"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "Lovelock1972",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "David Lovelock"
+      ],
+      "authorSortKey": "lovelock",
+      "title": "The Four-Dimensionality of Space and the Einstein Tensor",
+      "year": "1972",
+      "venue": "Journal of Mathematical Physics 13 pp. 874--876 (1972)",
+      "url": "https://doi.org/10.1063/1.1666069",
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L57"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "macdonald_1933",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "macdonald_1933",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/TauCeti/Analysis/InnerProductSpace/CourantFischer.lean",
           "line": 66,
           "subfolder": "PhyslibAlpha/Mathematics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/TauCeti/Analysis/InnerProductSpace/CourantFischer.lean#L66"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "magnus_neudecker_2019",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "magnus_neudecker_2019",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L42"
         }
       ],
       "count": 1
@@ -2511,10 +2845,10 @@
       "url": null,
       "citations": [
         {
-          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+          "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
           "line": 84,
           "subfolder": "Physlib/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean#L84"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L84"
         }
       ],
       "count": 1
@@ -2538,22 +2872,20 @@
     },
     {
       "key": "meszaros_1974",
-      "inBib": true,
-      "type": "article",
-      "authors": [
-        "P. M\\'esz\\'aros"
-      ],
-      "authorSortKey": "m\\'esz\\'aros",
-      "title": "The behaviour of point masses in an expanding cosmological substratum",
-      "year": "1974",
-      "venue": "Astronomy and Astrophysics 37 no. 2 pp. 225--228 (1974)",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "meszaros_1974",
+      "title": null,
+      "year": null,
+      "venue": "",
       "url": null,
       "citations": [
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
-          "line": 53,
+          "line": 72,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L72"
         }
       ],
       "count": 1
@@ -2603,6 +2935,102 @@
         }
       ],
       "count": 1
+    },
+    {
+      "key": "mtw_1973_gravitation",
+      "inBib": true,
+      "type": "book",
+      "authors": [
+        "Charles W. Misner",
+        "Kip S. Thorne",
+        "John Archibald Wheeler"
+      ],
+      "authorSortKey": "misner",
+      "title": "Gravitation",
+      "year": "1973",
+      "venue": "W. H. Freeman, (1973)",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
+          "line": 61,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L61"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
+          "line": 66,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L66"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
+          "line": 52,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L52"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L49"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L48"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
+          "line": 40,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L40"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
+          "line": 46,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean#L46"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Scalar.lean#L42"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
+          "line": 58,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/Basic.lean#L58"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L48"
+        }
+      ],
+      "count": 13
     },
     {
       "key": "nasa_ntrs_20140002333",
@@ -2672,13 +3100,19 @@
       "url": null,
       "citations": [
         {
+          "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean",
+          "line": 74,
+          "subfolder": "Physlib/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean#L74"
+        },
+        {
           "file": "QuantumInfo/States/Pure/Qubit.lean",
           "line": 55,
           "subfolder": "QuantumInfo/States",
           "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/States/Pure/Qubit.lean#L55"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "key": "nist_dlmf",
@@ -2767,8 +3201,57 @@
       "year": "1983",
       "venue": "Academic Press, (1983)",
       "url": null,
-      "citations": [],
-      "count": 0
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
+          "line": 68,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L68"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
+          "line": 54,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L54"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
+          "line": 50,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L50"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L42"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
+          "line": 60,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/Basic.lean#L60"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
+          "line": 50,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L50"
+        }
+      ],
+      "count": 8
     },
     {
       "key": "osforgff",
@@ -2807,6 +3290,29 @@
         }
       ],
       "count": 3
+    },
+    {
+      "key": "PadmanabhanKothawala2013",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "T. Padmanabhan",
+        "D. Kothawala"
+      ],
+      "authorSortKey": "padmanabhan",
+      "title": "Lanczos-Lovelock Models of Gravity",
+      "year": "2013",
+      "venue": "Physics Reports 531 no. 3 pp. 115--171 (2013)",
+      "url": "https://arxiv.org/abs/1302.2151",
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L59"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "pancharatnam1956",
@@ -2876,6 +3382,32 @@
           "line": 65,
           "subfolder": "Physlib/ClassicalMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
+          "line": 61,
+          "subfolder": "PhyslibAlpha/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L61"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "key": "perryman2014_astrometric_gaia",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "perryman2014_astrometric_gaia",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
+          "line": 64,
+          "subfolder": "PhyslibAlpha/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L64"
         }
       ],
       "count": 1
@@ -2902,27 +3434,43 @@
         },
         {
           "file": "Physlib/Relativity/LorentzAlgebra/Basis.lean",
-          "line": 56,
+          "line": 67,
           "subfolder": "Physlib/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/LorentzAlgebra/Basis.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/LorentzAlgebra/Basis.lean#L67"
         }
       ],
       "count": 2
     },
     {
-      "key": "Pusey:2011de",
-      "inBib": true,
-      "type": "article",
-      "authors": [
-        "Matthew F. Pusey",
-        "Jonathan Barrett",
-        "Terry Rudolph"
+      "key": "petersen_pedersen_2012",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "petersen_pedersen_2012",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
+          "line": 45,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L45"
+        }
       ],
-      "authorSortKey": "pusey",
-      "title": "On the reality of the quantum state",
-      "year": "2012",
-      "venue": "Nature Phys. 8 pp. 475--478 (2012)",
-      "url": "https://arxiv.org/abs/1111.3328",
+      "count": 1
+    },
+    {
+      "key": "Pusey:2011de",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "pusey:2011de",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/SpecialFunctions/Walsh.lean",
@@ -3019,13 +3567,25 @@
       "url": "https://doi.org/10.1016/B978-0-12-585001-8.X5001-6",
       "citations": [
         {
-          "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
-          "line": 78,
+          "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
+          "line": 43,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L43"
+        },
+        {
+          "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
+          "line": 32,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Basic.lean#L78"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean#L32"
+        },
+        {
+          "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+          "line": 56,
+          "subfolder": "Physlib/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Basic.lean#L56"
         }
       ],
-      "count": 1
+      "count": 3
     },
     {
       "key": "robertson1929uncertainty",
@@ -3041,10 +3601,38 @@
       "url": "https://doi.org/10.1103/PhysRev.34.163",
       "citations": [
         {
+          "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean",
+          "line": 44,
+          "subfolder": "Physlib/ProbabilisticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L44"
+        },
+        {
           "file": "Physlib/QuantumMechanics/Operators/Uncertainty.lean",
           "line": 48,
           "subfolder": "Physlib/QuantumMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Uncertainty.lean#L48"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "key": "robertson1934indeterminacy",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "H. P. Robertson"
+      ],
+      "authorSortKey": "robertson",
+      "title": "An Indeterminacy Relation for Several Observables and Its Classical Interpretation",
+      "year": "1934",
+      "venue": "Phys. Rev. 46 pp. 794-801 (1934)",
+      "url": "https://doi.org/10.1103/PhysRev.46.794",
+      "citations": [
+        {
+          "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean",
+          "line": 47,
+          "subfolder": "Physlib/ProbabilisticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L47"
         }
       ],
       "count": 1
@@ -3064,9 +3652,9 @@
       "citations": [
         {
           "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
-          "line": 79,
+          "line": 57,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Basic.lean#L79"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Basic.lean#L57"
         },
         {
           "file": "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
@@ -3103,13 +3691,19 @@
       "url": null,
       "citations": [
         {
+          "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean",
+          "line": 45,
+          "subfolder": "Physlib/ProbabilisticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L45"
+        },
+        {
           "file": "Physlib/QuantumMechanics/Operators/Uncertainty.lean",
           "line": 49,
           "subfolder": "Physlib/QuantumMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/Uncertainty.lean#L49"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "key": "schwartz1950",
@@ -3127,6 +3721,30 @@
           "line": 41,
           "subfolder": "Physlib/Electromagnetism",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Electromagnetism/Distributional/Basic.lean#L41"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "key": "simon1994quantum",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "R. Simon",
+        "N. Mukunda",
+        "Biswadeb Dutta"
+      ],
+      "authorSortKey": "simon",
+      "title": "Quantum-noise matrix for multimode systems: U(n) invariance, squeezing, and normal forms",
+      "year": "1994",
+      "venue": "Phys. Rev. A 49 pp. 1567-1583 (1994)",
+      "url": "https://doi.org/10.1103/PhysRevA.49.1567",
+      "citations": [
+        {
+          "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean",
+          "line": 49,
+          "subfolder": "Physlib/ProbabilisticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L49"
         }
       ],
       "count": 1
@@ -3156,15 +3774,13 @@
     },
     {
       "key": "Souriau1970",
-      "inBib": true,
-      "type": "book",
-      "authors": [
-        "Jean-Marie Souriau"
-      ],
-      "authorSortKey": "souriau",
-      "title": "Structure des syst\\`emes dynamiques",
-      "year": "1970",
-      "venue": "Dunod, Ma\\^itrises de math\\'ematiques, (1970)",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "souriau1970",
+      "title": null,
+      "year": null,
+      "venue": "",
       "url": null,
       "citations": [
         {
@@ -3355,19 +3971,25 @@
         "David Tong"
       ],
       "authorSortKey": "tong",
-      "title": "Lectures on Cosmology",
-      "year": null,
-      "venue": "",
+      "title": "Cosmology",
+      "year": "2019",
+      "venue": "2019",
       "url": null,
       "citations": [
         {
+          "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
+          "line": 84,
+          "subfolder": "Physlib/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Cosmology/FLRW/MatterContent.lean#L84"
+        },
+        {
           "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
-          "line": 51,
+          "line": 70,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L51"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L70"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "key": "tong_line_operators_sm",
@@ -3679,6 +4301,112 @@
       "count": 7
     },
     {
+      "key": "wald_1984_general_relativity",
+      "inBib": true,
+      "type": "book",
+      "authors": [
+        "Robert M. Wald"
+      ],
+      "authorSortKey": "wald",
+      "title": "General Relativity",
+      "year": "1984",
+      "venue": "University of Chicago Press, (1984)",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L59"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
+          "line": 64,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L64"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L49"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
+          "line": 50,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean#L50"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean",
+          "line": 47,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean#L47"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
+          "line": 46,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean#L46"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
+          "line": 38,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L38"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
+          "line": 40,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Scalar.lean#L40"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
+          "line": 56,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/Basic.lean#L56"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
+          "line": 46,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L46"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
+          "line": 39,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L39"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean#L42"
+        }
+      ],
+      "count": 15
+    },
+    {
       "key": "warwick_alpha_z_relative_entropies",
       "inBib": true,
       "type": "misc",
@@ -3741,9 +4469,9 @@
       "citations": [
         {
           "file": "Physlib/Relativity/LorentzAlgebra/Basis.lean",
-          "line": 55,
+          "line": 66,
           "subfolder": "Physlib/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/LorentzAlgebra/Basis.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/LorentzAlgebra/Basis.lean#L66"
         }
       ],
       "count": 1
@@ -3761,9 +4489,9 @@
       "citations": [
         {
           "file": "Physlib/Electromagnetism/Kinematics/Boosts.lean",
-          "line": 42,
+          "line": 47,
           "subfolder": "Physlib/Electromagnetism",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Electromagnetism/Kinematics/Boosts.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Electromagnetism/Kinematics/Boosts.lean#L47"
         }
       ],
       "count": 1
