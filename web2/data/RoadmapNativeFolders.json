@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "a710980296f52359659be8abd30a2b1b3b254713",
+  "revision": "7f5e6236f4c26b70d43dd6634fd6f104909884d5",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2542,7 +2542,9 @@
       "libraries": [
         "PhyslibAlpha"
       ],
-      "apiMaps": []
+      "apiMaps": [
+        "Physlib"
+      ]
     },
     {
       "path": "Relativity.General.CoordinateMetric",
@@ -2553,6 +2555,20 @@
     },
     {
       "path": "Relativity.General.Einstein",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.General.Metrics",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.General.Metrics.Spherical",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -3275,6 +3291,7 @@
     "Physlib/Mathematics/Distribution/PowMul.lean",
     "Physlib/Mathematics/Distribution/TemperedDistribution.lean",
     "Physlib/Mathematics/ForMathlib/Analytic.lean",
+    "Physlib/Mathematics/ForMathlib/CompactGroupHom.lean",
     "Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean",
     "Physlib/Mathematics/ForMathlib/ComplexLinear.lean",
     "Physlib/Mathematics/ForMathlib/CountablySeparated.lean",
@@ -3288,7 +3305,10 @@
     "Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean",
     "Physlib/Mathematics/ForMathlib/Hermitian.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
     "Physlib/Mathematics/ForMathlib/Integration/Basic.lean",
@@ -3454,6 +3474,7 @@
     "Physlib/ProbabilisticTheory/Channel/Basic.lean",
     "Physlib/ProbabilisticTheory/Channel/Convex.lean",
     "Physlib/ProbabilisticTheory/Channel/Covariant.lean",
+    "Physlib/ProbabilisticTheory/Channel/Effect.lean",
     "Physlib/ProbabilisticTheory/Channel/Norm.lean",
     "Physlib/ProbabilisticTheory/Channel/Reversible.lean",
     "Physlib/ProbabilisticTheory/Classical/Basic.lean",
@@ -3677,6 +3698,7 @@
     "Physlib/Relativity/LorentzGroup/Proper.lean",
     "Physlib/Relativity/LorentzGroup/Restricted/Basic.lean",
     "Physlib/Relativity/LorentzGroup/Restricted/FromBoostRotation.lean",
+    "Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean",
     "Physlib/Relativity/LorentzGroup/Rotations.lean",
     "Physlib/Relativity/LorentzGroup/ToVector.lean",
     "Physlib/Relativity/MinkowskiMatrix.lean",
@@ -4702,6 +4724,12 @@
     "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
     "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",

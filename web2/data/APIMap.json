@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "a710980296f52359659be8abd30a2b1b3b254713",
-  "generatedAt": "2026-12-09T01:24:47.719Z",
+  "commit": "7f5e6236f4c26b70d43dd6634fd6f104909884d5",
+  "generatedAt": "2026-12-09T15:36:46.725Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -18199,6 +18199,1823 @@
       "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Fermions/Weyl/API-map.md"
     },
     {
+      "path": "Physlib/Relativity/General",
+      "file": "Physlib/Relativity/General/API-map.md",
+      "title": "General Relativity",
+      "alpha": true,
+      "abstract": "General Relativity describes gravitation as the curvature of a four-dimensional Lorentzian\nspacetime whose metric is the fundamental dynamical field. This API formalises the coordinate form\nof that geometry for an explicit metric together with its inverse on a chart: the Levi-Civita\nChristoffel symbols, the Riemann curvature tensor with its algebraic symmetries, the Ricci tensor\nand scalar obtained by contracting it, the Einstein tensor with its metric trace and the resulting\nvacuum and Einstein-space conditions, and the Kretschmann curvature invariant, on top of the\ncoordinate differentiation and combinatorial lemmas those constructions rest on.",
+      "abstractHeading": "Abstract (Alpha)",
+      "content": [
+        {
+          "heading": "Content (Alpha)",
+          "alpha": true,
+          "intro": "",
+          "subsections": [
+            {
+              "title": "Coordinate differentiation and discrete foundations",
+              "body": "Curvature identities are proved by differentiating metric components along the coordinate\ndirections of a spacetime chart, and the map records the calculus this needs. One route is a\ncoordinate derivative of a function defined as the Fréchet derivative along the corresponding\nLorentz basis vector: it agrees with the ordinary one-variable derivative of the slice through the\npoint, is additive, commutes with constant scalars, obeys the product, quotient and sum rules,\nvanishes on functions constant in a neighbourhood of the point, respects pointwise and local\nequality of functions, commutes with the derivative in another coordinate direction, and inherits\ncontinuity and differentiability from the regularity of the slices [1]. The same rules are stated\npointwise for the spacetime partial derivative as it is used on a chart: it respects local equality\nof scalar fields, vanishes on a constant field, is additive and obeys the Leibniz rule, is linear\nover finite sums, differentiates the first partial derivatives of a twice continuously\ndifferentiable field, and its mixed second partial derivatives commute for such a field [2]. A second difference along a coordinate direction is also\nrecorded, together with the statement that its limit is the second derivative at the point whenever\nthe first difference has a limit [3]. Because the inverse metric is a pointwise matrix inverse, the\ndifferentiation rules for determinants, adjugates and inverses of matrices are part of the layer\n[4], as are the inverses of the two-index swap and the three-index cyclic reindexings of tensors,\nwhich undo index relabellings [5]. Two combinatorial devices complete the foundations: the\ngeneralized Kronecker delta as a signed sum over permutations of five indices [6], and the discrete\ndivergence of a function on a graph paired with its finite difference through a summation-by-parts\nidentity [7]."
+            },
+            {
+              "title": "Metric geometry",
+              "body": "A spacetime metric on a chart carries a covariant metric field, its contravariant inverse, and the\nopen set on which the two contract to the Kronecker delta, with symmetry of the metric stored as a\nfield of the structure so that index symmetry never has to be reproved [8]{4}. Evaluating both\nfields in the standard basis gives the components of the metric and of its inverse, the\ncorresponding matrices, and the componentwise contractions expressing the two-sided inverse; as a\nconsequence the inverse metric matrix is the matrix inverse of the metric matrix, the inverse metric\nis symmetric on the regular domain, and its components are differentiable wherever the metric\ncomponents are. Lowering the components of a vector with the metric and raising them again with the\ninverse metric returns the vector, and the full double contraction of the inverse metric against\nthe metric equals one plus the number of spatial dimensions. A constant metric, and the\nfour-dimensional Minkowski metric of signature (−, +, +, +), are built from a pair of mutually\ninverse component tensors and serve as the flat reference backgrounds [8]."
+            },
+            {
+              "title": "Christoffel symbols",
+              "body": "The Levi-Civita connection of a coordinate metric is described by Christoffel symbols of the second\nkind, the symmetric combination of first derivatives of the metric contracted against the inverse\nmetric [9]. The defining formula is recorded, the symbols are symmetric in their lower indices,\nreduce to a single term when a row of the inverse metric is diagonal at the point, depend only on\nthe metric in a neighbourhood of the point, are differentiable at interior points of the regular\ndomain, and vanish identically for a locally constant metric. Contracting the symbols against the\nmetric reproduces half of the combination of metric derivatives that defines them, and metric\ncompatibility — the covariant derivative of the metric vanishing in components — is proved from\nthat identity, which singles out the Levi-Civita connection among the metric connections [9]{3}."
+            },
+            {
+              "title": "Riemann curvature",
+              "body": "The curvature of the coordinate metric is first defined in mixed components by the standard\ncombination of derivatives of the Christoffel symbols and products of two of them, and then packaged\nas a tensor [10]. It agrees with the curvature of the same connection read as a general torsion-free\nconnection, is antisymmetric in its last pair of indices, satisfies the first Bianchi identity, and\nvanishes for a locally constant metric. Lowering the upper index with the metric gives the\nall-covariant curvature, and contracting that with the inverse metric recovers the mixed\ncurvature; the covariant form is antisymmetric in its last pair, antisymmetric in its first pair,\nsymmetric under exchange of the two pairs, obeys the first Bianchi identity, and again vanishes for\na locally constant metric [11]. A regular twice-differentiable metric is then packaged as an\nalgebraic Riemann tensor, with a version valid for a merely continuous metric that returns the flat\ntensor for a constant metric, and the Minkowski metric is checked to be flat [12]. The algebraic\ntensor itself carries antisymmetry in its last pair, symmetry under exchange of the index pairs, and\nthe first Bianchi identity as fields; antisymmetry in the first pair, vanishing on a repeated\nindex, the mixed-index swap, and the interdependence of these symmetry conditions are derived from\nthem, and a tensor with antisymmetric components is built back from those components [13]{1}. The\nsame construction is carried out for an arbitrary torsion-free connection, with its component\nformula, its antisymmetry and Bianchi identity, its insensitivity to the connection away from the\npoint, and the vanishing of the curvature of the zero connection [14]."
+            },
+            {
+              "title": "Ricci curvature and Ricci scalar",
+              "body": "The Ricci tensor is the trace of the curvature over one index of each pair, packaged as a symmetric\ncovariant two-tensor with its component API, its symmetry as a field, and its flat instance [15].\nContracting a Riemann tensor against an inverse metric gives the Ricci components, which are\nsymmetric when the inverse metric is and which collapse to the diagonal for a diagonal inverse\nmetric; the contraction is packaged both directly from a Riemann tensor and from a metric together\nwith its inverse, and it vanishes on the flat Riemann tensor [16]. The Ricci scalar is the trace of\nthe Ricci tensor against the inverse metric. It is defined from a Riemann tensor with an inverse\nmetric, with its component formula, its invariance under swapping the contracted pair, its diagonal\nform and its vanishing on flat curvature [17]. At the level of a coordinate metric the same objects\ncome from the Christoffel symbols: the Ricci components are the contraction of the mixed curvature,\nare symmetric on the regular domain, agree with the contraction of the covariant curvature, have an\nexplicit formula in the metric, and vanish for a locally constant metric; they are packaged as a\nsymmetric Ricci tensor together with both directions of the bridge between the two presentations\n[18]. The coordinate Ricci scalar is the double contraction of the inverse metric with the Ricci\ncomponents, agrees with the scalar built from a Riemann tensor and an inverse metric, equals the\ndouble contraction against the symmetric Ricci tensor, reduces to a single sum for a diagonal\ninverse metric, and vanishes for a locally constant metric [19]."
+            },
+            {
+              "title": "Einstein tensor and the vacuum equations",
+              "body": "The Einstein tensor is the trace reversal of the Ricci tensor, packaged as a symmetric covariant\ntwo-tensor with its component API, its symmetry as a field, and its flat instance [20]. From a\nRiemann tensor together with a metric and its inverse it is built as the Ricci tensor minus one\nhalf the Ricci scalar times the metric, with the expected symmetry, a basis representation, a\nbridge to the packaged tensor, and vanishing on flat curvature [21]. At the level of a coordinate\nmetric the Einstein components come from the Ricci components and the Ricci scalar, with the same\nsymmetry, a component bridge to the Riemann construction, and vanishing for a locally constant\nmetric; contracting two copies of a vector that is null for the metric against the Einstein tensor\nreproduces the same contraction against the Ricci tensor, which is the form in which the weak\nenergy condition implies the null convergence condition [24]. Contracting the Einstein components\nagainst the inverse metric gives one minus half of one plus the number of spatial dimensions, times\nthe Ricci scalar, and the same contraction for the Einstein tensor shifted by a cosmological\nconstant term adds the constant times one plus the number of spatial dimensions [22]. In three\nspatial dimensions the contraction of the Einstein tensor is minus the Ricci scalar, so the vacuum\nEinstein equation is equivalent to Ricci flatness, and the equation with a cosmological constant is\nequivalent to the Einstein-space condition that the Ricci tensor be the constant times the metric,\nwith scalar curvature four times the constant [23]{2}."
+            },
+            {
+              "title": "Kretschmann scalar",
+              "body": "The Kretschmann scalar is the full contraction of the curvature with itself, a quadratic invariant\nof the curvature that is unchanged by a change of coordinates. It is defined from a Riemann tensor\nwith an inverse metric, has the expected component formula, and vanishes on flat curvature [25]. For\na coordinate metric it is defined from the mixed curvature components and the inverse metric,\nagrees with the value computed from the Riemann tensor packaged from the metric, and vanishes for a\nlocally constant metric [26]."
+            },
+            {
+              "title": "Roadmap",
+              "body": "A general static spherically symmetric metric with an arbitrary radial metric function, together\nwith its coordinate Christoffel symbols and its closed-form Riemann, Ricci and Einstein curvature,\nis a planned extension of this API. [TODO]\n\nThe maximal development of initial data — the globally hyperbolic development of a solution of the\nEinstein constraint equations — is a planned extension of this API. [TODO]"
+            }
+          ]
+        }
+      ],
+      "leanReferences": [
+        {
+          "index": 1,
+          "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
+          "declarations": [
+            {
+              "text": "coordDeriv",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv",
+              "kind": "def",
+              "line": 82,
+              "doc": "The partial derivative of a scalar field along a coordinate axis: Mathlib's line derivative along the coordinate direction `Pi.single μ 1`, i.e. the derivative of the single-variable slice `s ↦ f (Function.update x μ s)` at `x μ`.",
+              "signature": "noncomputable def coordDeriv {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) : ℝ"
+            },
+            {
+              "text": "coordDeriv_eq_deriv_update",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_eq_deriv_update",
+              "kind": "lemma",
+              "line": 87,
+              "doc": "The coordinate derivative is the derivative of the single-variable slice `s ↦ f (Function.update x μ s)` at `x μ`.",
+              "signature": "lemma coordDeriv_eq_deriv_update {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) :\n    coordDeriv μ f x = deriv (fun s : ℝ => f (Function.update x μ s)) (x μ)"
+            },
+            {
+              "text": "coordDeriv_of_hasDerivAt",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_of_hasDerivAt",
+              "kind": "lemma",
+              "line": 101,
+              "doc": "If the coordinate slice `s ↦ f (Function.update x μ s)` has derivative `d` at `x μ`, then `coordDeriv μ f x = d`.",
+              "signature": "lemma coordDeriv_of_hasDerivAt {n : ℕ} (μ : Fin n) {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} {d : ℝ}\n    (h : HasDerivAt (fun s => f (Function.update x μ s)) d (x μ)) :\n    coordDeriv μ f x = d"
+            },
+            {
+              "text": "coordDeriv_const",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_const",
+              "kind": "lemma",
+              "line": 115,
+              "doc": "The coordinate partial derivative of a constant field vanishes.",
+              "signature": "lemma coordDeriv_const {n : ℕ} (μ : Fin n) (c : ℝ) (x : Fin n → ℝ) :\n    coordDeriv μ (fun _ => c) x = 0"
+            },
+            {
+              "text": "coordDeriv_congr",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_congr",
+              "kind": "lemma",
+              "line": 121,
+              "doc": "`coordDeriv` depends only on the pointwise values of the field.",
+              "signature": "lemma coordDeriv_congr {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (h : ∀ y, f y = g y) : coordDeriv μ f x = coordDeriv μ g x"
+            },
+            {
+              "text": "coordDeriv_congr_nhds",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_congr_nhds",
+              "kind": "lemma",
+              "line": 134,
+              "doc": "Agreement of partial derivatives for locally equal functions on a neighborhood of `x`.",
+              "signature": "lemma coordDeriv_congr_nhds {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hfg : f =ᶠ[nhds x] g) : coordDeriv μ f x = coordDeriv μ g x"
+            },
+            {
+              "text": "coordDeriv_eq_fderiv",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_eq_fderiv",
+              "kind": "lemma",
+              "line": 140,
+              "doc": "Partial derivative along axis `μ` equals directional Fréchet derivative along `Pi.single μ 1`.",
+              "signature": "lemma coordDeriv_eq_fderiv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} {μ : Fin n}\n    (hf : DifferentiableAt ℝ f x) :\n    coordDeriv μ f x = fderiv ℝ f x (Pi.single μ 1)"
+            },
+            {
+              "text": "coordDeriv_comm",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_comm",
+              "kind": "lemma",
+              "line": 147,
+              "doc": "Schwarz symmetry of mixed second coordinate partial derivatives for `ContDiffAt ℝ 2` fields.",
+              "signature": "lemma coordDeriv_comm {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ ν : Fin n)\n    (hf : ContDiffAt ℝ 2 f x) :\n    coordDeriv μ (coordDeriv ν f) x = coordDeriv ν (coordDeriv μ f) x"
+            },
+            {
+              "text": "coordDeriv_add",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_add",
+              "kind": "lemma",
+              "line": 177,
+              "doc": "Linearity of `coordDeriv` under pointwise addition of differentiable coordinate slices.",
+              "signature": "lemma coordDeriv_add {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordD…"
+            },
+            {
+              "text": "coordDeriv_sub",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_sub",
+              "kind": "lemma",
+              "line": 185,
+              "doc": "Linearity of `coordDeriv` under pointwise subtraction of differentiable coordinate slices.",
+              "signature": "lemma coordDeriv_sub {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordD…"
+            },
+            {
+              "text": "coordDeriv_const_mul",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_const_mul",
+              "kind": "lemma",
+              "line": 193,
+              "doc": "Linearity of `coordDeriv` under constant scalar multiplication.",
+              "signature": "lemma coordDeriv_const_mul {n : ℕ} (μ : Fin n) (c : ℝ) {f : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ) :\n    coordDeriv μ (fun y => c * f y) x = c * coordDeriv μ f x"
+            },
+            {
+              "text": "coordDeriv_sum",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_sum",
+              "kind": "lemma",
+              "line": 199,
+              "doc": "Linearity of `coordDeriv` over finite `Fin m` sums of differentiable slices.",
+              "signature": "lemma coordDeriv_sum {n m : ℕ} (μ : Fin n) (F : Fin m → (Fin n → ℝ) → ℝ) (x : Fin n → ℝ)\n    (hF : ∀ k, DifferentiableAt ℝ (fun s => F k (Function.update x μ s)) (x μ)) :\n    coordDeriv μ (fun y => ∑ k : Fin m, F k y) x = ∑ k : Fin m, coor…"
+            },
+            {
+              "text": "coordDeriv_mul",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_mul",
+              "kind": "lemma",
+              "line": 240,
+              "doc": "Leibniz rule for `coordDeriv` under pointwise multiplication of differentiable slices.",
+              "signature": "lemma coordDeriv_mul {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordD…"
+            },
+            {
+              "text": "coordDeriv_div",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_div",
+              "kind": "lemma",
+              "line": 249,
+              "doc": "Quotient rule for `coordDeriv` under pointwise division of differentiable slices.",
+              "signature": "lemma coordDeriv_div {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) (hg0 : g x ≠…"
+            },
+            {
+              "text": "contDiffAt_coordDeriv",
+              "fullName": "GeneralRelativity.CoordinateCurvature.contDiffAt_coordDeriv",
+              "kind": "lemma",
+              "line": 209,
+              "doc": "A `C³` scalar field has `C²` coordinate partial derivatives.",
+              "signature": "lemma contDiffAt_coordDeriv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : ContDiffAt ℝ 3 f x) : ContDiffAt ℝ 2 (coordDeriv μ f) x"
+            },
+            {
+              "text": "coordDeriv_differentiableAt",
+              "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_differentiableAt",
+              "kind": "lemma",
+              "line": 221,
+              "doc": "A `C²` scalar field has differentiable coordinate partial derivatives.",
+              "signature": "lemma coordDeriv_differentiableAt {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (fun y => coordDeriv μ f y) x"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 2,
+          "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
+          "declarations": [
+            {
+              "text": "SpaceTime.deriv_congr_nhds",
+              "fullName": "SpaceTime.deriv_congr_nhds",
+              "kind": "lemma",
+              "line": 65,
+              "doc": "Two scalar fields that agree in a neighborhood of a spacetime point have equal partial derivatives there.",
+              "signature": "lemma deriv_congr_nhds {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hfg : f =ᶠ[nhds x] g) :\n    ∂_ μ f x = ∂_ μ g x"
+            },
+            {
+              "text": "SpaceTime.deriv_const_at",
+              "fullName": "SpaceTime.deriv_const_at",
+              "kind": "lemma",
+              "line": 71,
+              "doc": "The spacetime partial derivative of a constant scalar field vanishes at every point.",
+              "signature": "lemma deriv_const_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (c : ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun _ : SpaceTime d => c) x = 0"
+            },
+            {
+              "text": "SpaceTime.deriv_add_at",
+              "fullName": "SpaceTime.deriv_add_at",
+              "kind": "lemma",
+              "line": 76,
+              "doc": "Pointwise additivity of `SpaceTime.deriv` for differentiable scalar fields.",
+              "signature": "lemma deriv_add_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y + g y) x = ∂_ μ f x + ∂_ μ g x"
+            },
+            {
+              "text": "SpaceTime.deriv_mul_at",
+              "fullName": "SpaceTime.deriv_mul_at",
+              "kind": "lemma",
+              "line": 82,
+              "doc": "Pointwise Leibniz product rule for `SpaceTime.deriv` on differentiable scalar fields.",
+              "signature": "lemma deriv_mul_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y * g y) x = ∂_ μ f x * g x + f x * ∂_ μ g x"
+            },
+            {
+              "text": "SpaceTime.deriv_sum_at",
+              "fullName": "SpaceTime.deriv_sum_at",
+              "kind": "lemma",
+              "line": 97,
+              "doc": "Pointwise linearity of `SpaceTime.deriv` over finite sums of differentiable scalar fields.",
+              "signature": "lemma deriv_sum_at {d : ℕ} {ι : Type*} [Fintype ι] (μ : Fin 1 ⊕ Fin d)\n    (F : ι → SpaceTime d → ℝ) {x : SpaceTime d}\n    (hF : ∀ i, DifferentiableAt ℝ (F i) x) :\n    ∂_ μ (fun y => ∑ i, F i y) x = ∑ i, ∂_ μ (F i) x"
+            },
+            {
+              "text": "SpaceTime.deriv_differentiableAt",
+              "fullName": "SpaceTime.deriv_differentiableAt",
+              "kind": "lemma",
+              "line": 128,
+              "doc": "A scalar field that is `C²` at a spacetime point has differentiable first partial derivatives there.",
+              "signature": "lemma deriv_differentiableAt {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (∂_ μ f) x"
+            },
+            {
+              "text": "SpaceTime.deriv_comm_at",
+              "fullName": "SpaceTime.deriv_comm_at",
+              "kind": "lemma",
+              "line": 136,
+              "doc": "Local Schwarz symmetry of mixed second spacetime partial derivatives for a locally `C²` scalar field: `∂_μ ∂_ν f = ∂_ν ∂_μ f`.",
+              "signature": "lemma deriv_comm_at {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    ∂_ μ (∂_ ν f) x = ∂_ ν (∂_ μ f) x"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 3,
+          "file": "PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.secondDifference",
+              "fullName": "GeneralRelativity.secondDifference",
+              "kind": "def",
+              "line": 62,
+              "doc": "The symmetric second difference of a profile.",
+              "signature": "noncomputable def secondDifference (φ : ℝ → ℝ) (x h : ℝ) : ℝ"
+            },
+            {
+              "text": "GeneralRelativity.secondDifference_tendsto",
+              "fullName": "GeneralRelativity.secondDifference_tendsto",
+              "kind": "lemma",
+              "line": 184,
+              "doc": "The symmetric second difference of a `C^2` profile tends to the second derivative at the centre. This is Taylor's theorem at order two.",
+              "signature": "lemma secondDifference_tendsto (φ : ℝ → ℝ) (hφ : ContDiff ℝ 2 φ) (x : ℝ) :\n    Filter.Tendsto (fun h : ℝ => secondDifference φ x h)\n      (nhdsWithin (0 : ℝ) ({0}ᶜ)) (nhds (deriv (deriv φ) x))"
+            },
+            {
+              "text": "GeneralRelativity.secondDifference_tendsto_of_tendsto_site",
+              "fullName": "GeneralRelativity.secondDifference_tendsto_of_tendsto_site",
+              "kind": "lemma",
+              "line": 116,
+              "doc": "The symmetric second difference of a `C^2` profile tends to the second derivative at the centre, along any family of centres `xk` tending to `x` and any steps `h` tending to zero. The proof uses Taylor's theorem with the Lagrange remainder at each moving centre, so no relation between the rate of the centre and the spacing is needed.",
+              "signature": "lemma secondDifference_tendsto_of_tendsto_site (φ : ℝ → ℝ) (hφ : ContDiff ℝ 2 φ)\n    {ι : Type*} {l : Filter ι} {x : ℝ} (xk h : ι → ℝ)\n    (hh : Filter.Tendsto h l (nhdsWithin (0 : ℝ) ({0}ᶜ)))\n    (hx : Filter.Tendsto xk l (nhds x)) :\n    …"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 4,
+          "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
+          "declarations": [
+            {
+              "text": "DifferentiableAt.matrix_det",
+              "fullName": "DifferentiableAt.matrix_det",
+              "kind": "lemma",
+              "line": 63,
+              "doc": "If every entry of a matrix-valued map is differentiable at a point, then its determinant is differentiable at that point.",
+              "signature": "lemma matrix_det {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x) :\n    DifferentiableAt ℝ (fun y …"
+            },
+            {
+              "text": "DifferentiableAt.matrix_adjugate",
+              "fullName": "DifferentiableAt.matrix_adjugate",
+              "kind": "lemma",
+              "line": 75,
+              "doc": "If every entry of a matrix-valued map is differentiable at a point, then every entry of its adjugate is differentiable at that point.",
+              "signature": "lemma matrix_adjugate {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x) (a b : ι) :\n    Differentia…"
+            },
+            {
+              "text": "DifferentiableAt.matrix_inv",
+              "fullName": "DifferentiableAt.matrix_inv",
+              "kind": "lemma",
+              "line": 91,
+              "doc": "If every entry of a matrix-valued map is differentiable at a nonsingular point, then every entry of its matrix inverse is differentiable at that point.",
+              "signature": "lemma matrix_inv {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x)\n    (hdet_ne : (M x).det ≠ 0) (a…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 5,
+          "file": "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
+          "declarations": [
+            {
+              "text": "IsReindexing.inv_eq_of_rightInverse",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_eq_of_rightInverse",
+              "kind": "lemma",
+              "line": 56,
+              "doc": "Evaluate `IsReindexing.inv` from an explicit injective permutation and its right inverse.",
+              "signature": "lemma inv_eq_of_rightInverse {C : Type} {n : ℕ} {c₁ c₂ : Fin n → C} (f g : Fin n → Fin n)\n    (hinj : ∀ a b : Fin n, f a = f b → a = b)\n    (hfg : ∀ i : Fin n, f (g i) = i) {hf : IsReindexing c₁ c₂ f} (i : Fin n) :\n    IsReindexing.inv f h…"
+            },
+            {
+              "text": "IsReindexing.inv_swap",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_swap",
+              "kind": "lemma",
+              "line": 63,
+              "doc": "The inverse of the rank-two swap `![1, 0]` is the swap itself.",
+              "signature": "lemma inv_swap {C : Type} {c₁ c₂ : Fin 2 → C} {hf : IsReindexing c₁ c₂ ![1, 0]} (i : Fin 2) :\n    IsReindexing.inv ![1, 0] hf i = ![1, 0] i"
+            },
+            {
+              "text": "IsReindexing.inv_cycle3",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_cycle3",
+              "kind": "lemma",
+              "line": 68,
+              "doc": "The inverse of the cyclic last-three-slot permutation `![0, 3, 1, 2]` is `![0, 2, 3, 1]`.",
+              "signature": "lemma inv_cycle3 {C : Type} {c₁ c₂ : Fin 4 → C} {hf : IsReindexing c₁ c₂ ![0, 3, 1, 2]}\n    (i : Fin 4) : IsReindexing.inv ![0, 3, 1, 2] hf i = ![0, 2, 3, 1] i"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 6,
+          "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
+          "declarations": [
+            {
+              "text": "GeneralizedKronecker.generalizedKroneckerDelta_eq_zero_of_lt",
+              "fullName": "GeneralizedKronecker.generalizedKroneckerDelta_eq_zero_of_lt",
+              "kind": "lemma",
+              "line": 91,
+              "doc": "Pigeonhole vanishing of the generalized Kronecker delta: in dimension `n < k`, any `k`-index generalized Kronecker delta vanishes identically.",
+              "signature": "lemma generalizedKroneckerDelta_eq_zero_of_lt {n k : ℕ} (h : n < k) (a b : Fin k → Fin n) :\n    KroneckerDelta.generalizedKroneckerDelta a b = 0"
+            },
+            {
+              "text": "GeneralizedKronecker.generalizedKroneckerDelta_five_eq_sum_perm",
+              "fullName": "GeneralizedKronecker.generalizedKroneckerDelta_five_eq_sum_perm",
+              "kind": "lemma",
+              "line": 99,
+              "doc": "Reindexing a 5-index generalized Kronecker delta `δ^{i a b c d}_{j e f g h}` by permutation inversion isolates the fiber condition `p 0 ↦ j` from the four tensor contraction indices.",
+              "signature": "lemma generalizedKroneckerDelta_five_eq_sum_perm {n : ℕ} (i j a b c d e f g h : Fin n) :\n    KroneckerDelta.generalizedKroneckerDelta ![i, a, b, c, d] ![j, e, f, g, h] =\n      ∑ p : Perm (Fin 5), (Perm.sign p : ℤ) *\n        (if ![i, a, b, …"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 7,
+          "file": "PhyslibAlpha/Mathematics/GraphDivergence.lean",
+          "declarations": [
+            {
+              "text": "GraphDivergence.discreteDivergence",
+              "fullName": "GraphDivergence.discreteDivergence",
+              "kind": "def",
+              "line": 58,
+              "doc": "The divergence of a link field: the sum of the incoming links minus the sum of the outgoing links at a site.",
+              "signature": "noncomputable def discreteDivergence (a b : E → V) (d : E → ℝ) (x : V) : ℝ"
+            },
+            {
+              "text": "GraphDivergence.sum_link_mul_difference",
+              "fullName": "GraphDivergence.sum_link_mul_difference",
+              "kind": "lemma",
+              "line": 63,
+              "doc": "Summation by parts on a finite graph: the link pairing of a difference with a link field equals the site pairing of the field with the divergence.",
+              "signature": "lemma sum_link_mul_difference (a b : E → V) (d : E → ℝ) (v : V → ℝ) :\n    (∑ e : E, d e * (v (b e) - v (a e)))\n      = ∑ x : V, v x * discreteDivergence a b d x"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 8,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric",
+              "fullName": "GeneralRelativity.CoordinateMetric",
+              "kind": "structure",
+              "line": 100,
+              "doc": "A spacetime metric tensor field `g_{μν}` and its inverse `g^{μν}` on a coordinate chart `SpaceTime d` that are symmetric and mutual inverses on the regular coordinate patch `domain`. Carrying `ginv` explicitly alongside `domain` allows closed-form inverse metrics (such as diagonal or constant metrics) to be used directly on open chart domains where the metric is nondegenerate, without inverting…",
+              "signature": "structure CoordinateMetric (d : ℕ := 3) where\n  g : SpaceTime d → ℝT[d, .down, .down]\n  ginv : SpaceTime d → ℝT[d, .up, .up]\n  domain : Set (SpaceTime d)\n  symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ\n  inv_left : ∀ x ∈ domain,\n    permT id (IsRei…"
+            },
+            {
+              "text": "CoordinateMetric.gComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.gComp",
+              "kind": "def",
+              "line": 130,
+              "doc": "Standard-basis covariant metric component `g_{μν}` at a spacetime point.",
+              "signature": "noncomputable def gComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.ginvComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.ginvComp",
+              "kind": "def",
+              "line": 135,
+              "doc": "Standard-basis contravariant inverse metric component `g^{μν}` at a spacetime point.",
+              "signature": "noncomputable def ginvComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.gMatrix",
+              "fullName": "GeneralRelativity.CoordinateMetric.gMatrix",
+              "kind": "def",
+              "line": 154,
+              "doc": "Matrix of covariant metric components `g_{μν}` at a spacetime point.",
+              "signature": "noncomputable def gMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
+            },
+            {
+              "text": "CoordinateMetric.ginvMatrix",
+              "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix",
+              "kind": "def",
+              "line": 159,
+              "doc": "Matrix of contravariant inverse metric components `g^{μν}` at a spacetime point.",
+              "signature": "noncomputable def ginvMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
+            },
+            {
+              "text": "CoordinateMetric.gComp_symm",
+              "fullName": "GeneralRelativity.CoordinateMetric.gComp_symm",
+              "kind": "lemma",
+              "line": 164,
+              "doc": "Symmetry of covariant metric components: `g_{μν} = g_{νμ}`.",
+              "signature": "lemma gComp_symm {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d) :\n    C.gComp x μ ν = C.gComp x ν μ"
+            },
+            {
+              "text": "CoordinateMetric.ofInvLeft",
+              "fullName": "GeneralRelativity.CoordinateMetric.ofInvLeft",
+              "kind": "def",
+              "line": 217,
+              "doc": "Construct a coordinate metric from the covariant metric, its inverse, symmetry, and the left-inverse contraction `g_{μρ} g^{ρν} = δ_μ^ν` on `domain`, which also determines the right-inverse contraction `g^{μρ} g_{ρν} = δ^μ_ν`.",
+              "signature": "noncomputable def ofInvLeft {d : ℕ}\n    (g : SpaceTime d → ℝT[d, .down, .down])\n    (ginv : SpaceTime d → ℝT[d, .up, .up])\n    (domain : Set (SpaceTime d))\n    (symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ)\n    (inv_left : ∀ x ∈ domain,\n      perm…"
+            },
+            {
+              "text": "CoordinateMetric.const",
+              "fullName": "GeneralRelativity.CoordinateMetric.const",
+              "kind": "def",
+              "line": 250,
+              "doc": "Constant symmetric invertible metric field defined everywhere on `SpaceTime d`.",
+              "signature": "noncomputable def const {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT[d, .up, .up])\n    (hsymm : {G | μ ν = G | ν μ}ᵀ)\n    (hinv : permT id (IsReindexing.auto) {G | μ ρ ⊗ Ginv | ρ ν}ᵀ =\n      unitTensor (S := realLorentzTensor d) .up) : Coo…"
+            },
+            {
+              "text": "CoordinateMetric.minkowski",
+              "fullName": "GeneralRelativity.CoordinateMetric.minkowski",
+              "kind": "def",
+              "line": 259,
+              "doc": "The `(1 + d)`-dimensional flat Minkowski spacetime metric field built directly from `realLorentzTensor.coMetric d` (`η' d`) and `realLorentzTensor.contrMetric d` (`η d`) on `SpaceTime d` with global regular domain `Set.univ`.",
+              "signature": "noncomputable def minkowski (d : ℕ := 3) : CoordinateMetric d"
+            },
+            {
+              "text": "CoordinateMetric.sum_g_mul_ginv",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_g_mul_ginv",
+              "kind": "lemma",
+              "line": 289,
+              "doc": "Componentwise metric-inverse contraction on the regular domain: `∑ ρ, g_{μρ} g^{ρν} = δ_μ^ν`.",
+              "signature": "lemma sum_g_mul_ginv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.gComp x μ ρ * C.ginvComp x ρ ν) = if μ = ν then 1 else 0"
+            },
+            {
+              "text": "CoordinateMetric.sum_ginv_mul_g",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_ginv_mul_g",
+              "kind": "lemma",
+              "line": 300,
+              "doc": "Componentwise inverse-metric contraction on the regular domain: `∑ ρ, g^{μρ} g_{ρν} = δ^μ_ν`.",
+              "signature": "lemma sum_ginv_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.ginvComp x μ ρ * C.gComp x ρ ν) = if μ = ν then 1 else 0"
+            },
+            {
+              "text": "CoordinateMetric.sum_ginvComp_mul_gComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp",
+              "kind": "lemma",
+              "line": 311,
+              "doc": "The inverse-metric contraction of the metric components is the spacetime dimension: `∑ μ ν, g^{μν} g_{μν} = 1 + d`, the trace of the metric.",
+              "signature": "lemma sum_ginvComp_mul_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) :\n    (∑ μ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.ginvComp x μ ν * C.gComp x μ ν) = (d : ℝ) + 1"
+            },
+            {
+              "text": "CoordinateMetric.ginvMatrix_eq_inv",
+              "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix_eq_inv",
+              "kind": "lemma",
+              "line": 381,
+              "doc": "On the regular domain, the inverse metric matrix equals the matrix inverse of `gMatrix`.",
+              "signature": "lemma ginvMatrix_eq_inv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    C.ginvMatrix x = (C.gMatrix x)⁻¹"
+            },
+            {
+              "text": "CoordinateMetric.ginv_symm",
+              "fullName": "GeneralRelativity.CoordinateMetric.ginv_symm",
+              "kind": "lemma",
+              "line": 392,
+              "doc": "Symmetry of the inverse metric tensor on the regular domain: `g^{μν} = g^{νμ}`.",
+              "signature": "lemma ginv_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    {C.ginv x | μ ν = C.ginv x | ν μ}ᵀ"
+            },
+            {
+              "text": "CoordinateMetric.ginvComp_differentiableAt",
+              "fullName": "GeneralRelativity.CoordinateMetric.ginvComp_differentiableAt",
+              "kind": "lemma",
+              "line": 402,
+              "doc": "For a coordinate metric whose components are differentiable at an interior point of its regular domain, the inverse metric components are also differentiable at that point.",
+              "signature": "lemma ginvComp_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgD : ∀ a b, DifferentiableAt ℝ (fun y => C.gComp y a b) x)\n    (a b : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y =>…"
+            },
+            {
+              "text": "CoordinateMetric.contract_ginvComp_gComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.contract_ginvComp_gComp",
+              "kind": "lemma",
+              "line": 374,
+              "doc": "Lowering the components of `v` with the metric and raising them again with the inverse metric returns `v`: `∑ l, g^{ρl} (∑ a, g_{la} v^a) = v^ρ`. This is the component form of `g^{ρl} g_{la} = δ^ρ_a`.",
+              "signature": "lemma contract_ginvComp_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (ρ : Fin 1 ⊕ Fin d) (v : Fin 1 ⊕ Fin d → ℝ) :\n    (∑ l, C.ginvComp x ρ l * (∑ a, C.gComp x l a * v a)) = v ρ"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 9,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.christoffel",
+              "fullName": "GeneralRelativity.CoordinateMetric.christoffel",
+              "kind": "def",
+              "line": 77,
+              "doc": "Levi-Civita Christoffel symbols of the second kind for a coordinate metric on `SpaceTime d`: `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.",
+              "signature": "noncomputable def christoffel {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.christoffel_formula",
+              "fullName": "GeneralRelativity.CoordinateMetric.christoffel_formula",
+              "kind": "lemma",
+              "line": 85,
+              "doc": "Explicit formula for the Christoffel symbols of a coordinate metric: `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.",
+              "signature": "lemma christoffel_formula {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j =\n      (1 / 2) * ∑ l, C.ginvComp x k l *\n        (∂_ i (fun y => C.gComp y j l) x + ∂_ j (fun y => C.gCom…"
+            },
+            {
+              "text": "CoordinateMetric.christoffel_symm",
+              "fullName": "GeneralRelativity.CoordinateMetric.christoffel_symm",
+              "kind": "lemma",
+              "line": 95,
+              "doc": "Symmetry of the Christoffel symbols in the lower indices (`Γ^k_{ij} = Γ^k_{ji}`), following from metric symmetry `g_{ij} = g_{ji}`.",
+              "signature": "lemma christoffel_symm {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j = C.christoffel x k j i"
+            },
+            {
+              "text": "CoordinateMetric.christoffel_diag",
+              "fullName": "GeneralRelativity.CoordinateMetric.christoffel_diag",
+              "kind": "lemma",
+              "line": 108,
+              "doc": "When the `k`-th row of the inverse metric has only a diagonal entry at a spacetime point, the contraction sum reduces to the single term `l = k`.",
+              "signature": "lemma christoffel_diag {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (k i j : Fin 1 ⊕ Fin d) (hdiag : ∀ l : Fin 1 ⊕ Fin d, l ≠ k → C.ginvComp x k l = 0) :\n    C.christoffel x k i j =\n      (1 / 2) * (C.ginvComp x k k *\n        (∂_…"
+            },
+            {
+              "text": "CoordinateMetric.christoffel_differentiableAt",
+              "fullName": "GeneralRelativity.CoordinateMetric.christoffel_differentiableAt",
+              "kind": "lemma",
+              "line": 119,
+              "doc": "The Christoffel symbols of a `C²` coordinate metric are differentiable at every interior point of its regular domain.",
+              "signature": "lemma christoffel_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ a b, ContDiffAt ℝ 2 (fun y => C.gComp y a b) x)\n    (k i j : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y …"
+            },
+            {
+              "text": "CoordinateMetric.christoffel_congr_nhds",
+              "fullName": "GeneralRelativity.CoordinateMetric.christoffel_congr_nhds",
+              "kind": "lemma",
+              "line": 135,
+              "doc": "Christoffel symbols at a spacetime point depend only on the covariant metric in a neighborhood of that point and the inverse metric there.",
+              "signature": "lemma christoffel_congr_nhds {d : ℕ} {C₁ C₂ : CoordinateMetric d} (x : SpaceTime d)\n    (k i j : Fin 1 ⊕ Fin d) (hg : ∀ᶠ y in nhds x, C₁.g y = C₂.g y)\n    (hginv : C₁.ginv x = C₂.ginv x) :\n    C₁.christoffel x k i j = C₂.christoffel x k i j"
+            },
+            {
+              "text": "CoordinateMetric.christoffel_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.christoffel_const",
+              "kind": "lemma",
+              "line": 153,
+              "doc": "If the metric is constant in a neighborhood of a spacetime point, its Christoffel symbols vanish there.",
+              "signature": "lemma christoffel_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j = 0"
+            },
+            {
+              "text": "CoordinateMetric.sum_christoffel_mul_g",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_christoffel_mul_g",
+              "kind": "lemma",
+              "line": 176,
+              "doc": "Contraction of a Christoffel symbol with the covariant metric on the regular domain: `∑ a, Γ^a_{lp} g_{aq} = (1/2) (∂_l g_{pq} + ∂_p g_{lq} - ∂_q g_{lp})`.",
+              "signature": "lemma sum_christoffel_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (l p q : Fin 1 ⊕ Fin d) :\n    (∑ a, C.christoffel x a l p * C.gComp x a q) =\n      (1 / 2) * (∂_ l (fun y => C.gComp y p q) x +\n        …"
+            },
+            {
+              "text": "CoordinateMetric.metric_compatibility",
+              "fullName": "GeneralRelativity.CoordinateMetric.metric_compatibility",
+              "kind": "lemma",
+              "line": 199,
+              "doc": "Metric compatibility (`∇_l g_{kj} = 0`) in component form on the regular domain: `∂_l g_{kj} = ∑ a, Γ^a_{lk} g_{aj} + ∑ a, Γ^a_{lj} g_{ka}`.",
+              "signature": "lemma metric_compatibility {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (l k j : Fin 1 ⊕ Fin d) :\n    ∂_ l (fun y => C.gComp y k j) x =\n      (∑ a, C.christoffel x a l k * C.gComp x a j) +\n        ∑ a, C.chris…"
+            },
+            {
+              "text": "CoordinateMetric.metric_compatibility_nhds",
+              "fullName": "GeneralRelativity.CoordinateMetric.metric_compatibility_nhds",
+              "kind": "lemma",
+              "line": 215,
+              "doc": "Metric compatibility holds in a neighborhood of any interior point of the regular domain.",
+              "signature": "lemma metric_compatibility_nhds {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x) (a b c : Fin 1 ⊕ Fin d) :\n    (fun y => ∂_ c (fun z => C.gComp z a b) y) =ᶠ[nhds x]\n      fun y => (∑ β, C.christoffel y β c …"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 10,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.riemannComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemannComp",
+              "kind": "def",
+              "line": 74,
+              "doc": "Mixed-index components of the coordinate Riemann curvature tensor of a metric on `SpaceTime d`: `R^ρ_{σμν} = ∂_μ Γ^ρ_{νσ} - ∂_ν Γ^ρ_{μσ} + Γ^ρ_{μλ} Γ^λ_{νσ} - Γ^ρ_{νλ} Γ^λ_{μσ}`.",
+              "signature": "noncomputable def riemannComp {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (ρ σ μ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.riemannComp_formula",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemannComp_formula",
+              "kind": "lemma",
+              "line": 88,
+              "doc": "Explicit spacetime-derivative formula for `riemannComp`.",
+              "signature": "lemma riemannComp_formula {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    C.riemannComp x ρ σ μ ν =\n      ∂_ μ (fun y => C.christoffel y ρ ν σ) x\n        - ∂_ ν (fun y => C.christoffel y ρ μ σ) x\n    …"
+            },
+            {
+              "text": "CoordinateMetric.riemann",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemann",
+              "kind": "def",
+              "line": 82,
+              "doc": "Mixed-index `(1, 3)` Riemann curvature tensor of a coordinate metric on `SpaceTime d`.",
+              "signature": "noncomputable def riemann {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    ℝT[d, .up, .down, .down, .down]"
+            },
+            {
+              "text": "CoordinateMetric.riemann_eq_riemannOfConnection",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemann_eq_riemannOfConnection",
+              "kind": "lemma",
+              "line": 106,
+              "doc": "The coordinate Riemann tensor equals `riemannOfConnection` evaluated at the metric's Christoffel symbols and their spacetime partial derivatives.",
+              "signature": "lemma riemann_eq_riemannOfConnection {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    C.riemann x =\n      riemannOfConnection (C.christoffel x)\n        (fun α a b c => ∂_ α (fun z => C.christoffel z a b c) x)"
+            },
+            {
+              "text": "CoordinateMetric.riemannComp_skew_last",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemannComp_skew_last",
+              "kind": "lemma",
+              "line": 114,
+              "doc": "Antisymmetry of `riemannComp` in its last two curvature indices, `R^ρ_{σμν} = -R^ρ_{σνμ}`.",
+              "signature": "lemma riemannComp_skew_last {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    C.riemannComp x ρ σ μ ν = -C.riemannComp x ρ σ ν μ"
+            },
+            {
+              "text": "CoordinateMetric.riemann_first_bianchi",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemann_first_bianchi",
+              "kind": "lemma",
+              "line": 141,
+              "doc": "Algebraic first Bianchi identity for the coordinate Riemann tensor, `R^ρ_{σμν} + R^ρ_{μνσ} + R^ρ_{νσμ} = 0`.",
+              "signature": "lemma riemann_first_bianchi {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    {C.riemann x | ρ σ μ ν + C.riemann x | ρ μ ν σ + C.riemann x | ρ ν σ μ}ᵀ = 0"
+            },
+            {
+              "text": "CoordinateMetric.riemann_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemann_const",
+              "kind": "lemma",
+              "line": 216,
+              "doc": "If the metric is constant in a neighborhood of a spacetime point, its coordinate Riemann curvature tensor vanishes there.",
+              "signature": "lemma riemann_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) :\n    C.riemann x = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 11,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.covariantRiemann",
+              "fullName": "GeneralRelativity.CoordinateMetric.covariantRiemann",
+              "kind": "def",
+              "line": 79,
+              "doc": "Covariant `(0, 4)` coordinate Riemann curvature tensor obtained by lowering the first index with the metric: `R_{ρσμν} = g_{ρα} R^α_{σμν}`.",
+              "signature": "noncomputable def covariantRiemann {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    ℝT[d, .down, .down, .down, .down]"
+            },
+            {
+              "text": "CoordinateMetric.covariantRiemannComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.covariantRiemannComp",
+              "kind": "def",
+              "line": 85,
+              "doc": "Standard-basis component formula for the covariant coordinate Riemann curvature: `R_{ρσμν} = ∑ a, g_{ρa} R^a_{σμν}`.",
+              "signature": "noncomputable def covariantRiemannComp {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (ρ σ μ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.riemannComp_eq_sum_ginvComp_covariantRiemannComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.riemannComp_eq_sum_ginvComp_covariantRiemannComp",
+              "kind": "lemma",
+              "line": 97,
+              "doc": "Raising the first index of the covariant curvature with the inverse metric recovers the mixed components: `R^ρ_{σμν} = ∑ λ, g^{ρλ} R_{λσμν}`.",
+              "signature": "lemma riemannComp_eq_sum_ginvComp_covariantRiemannComp {d : ℕ} (C : CoordinateMetric d)\n    {x : SpaceTime d} (hx : x ∈ C.domain) (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    C.riemannComp x ρ σ μ ν =\n      ∑ l, C.ginvComp x ρ l * C.covariantRiemannCom…"
+            },
+            {
+              "text": "CoordinateMetric.covariantRiemannComp_skew_last",
+              "fullName": "GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_last",
+              "kind": "lemma",
+              "line": 118,
+              "doc": "Antisymmetry of the covariant coordinate Riemann components in the last index pair, `R_{ρσμν} = -R_{ρσνμ}`.",
+              "signature": "lemma covariantRiemannComp_skew_last {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    C.covariantRiemannComp x ρ σ μ ν = -C.covariantRiemannComp x ρ σ ν μ"
+            },
+            {
+              "text": "CoordinateMetric.covariantRiemannComp_skew_first",
+              "fullName": "GeneralRelativity.CoordinateMetric.covariantRiemannComp_skew_first",
+              "kind": "lemma",
+              "line": 237,
+              "doc": "Antisymmetry of the covariant coordinate Riemann components in their first index pair (`R_{ασμν} = -R_{σαμν}`), derived from Schwarz mixed-derivative symmetry on a `C²` metric field in the interior of the regular domain.",
+              "signature": "lemma covariantRiemannComp_skew_first {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x)\n    (α σ μ ν : Fin 1 ⊕ Fin d) :\n    C.covariantRiemannCom…"
+            },
+            {
+              "text": "CoordinateMetric.covariantRiemannComp_pair_symm",
+              "fullName": "GeneralRelativity.CoordinateMetric.covariantRiemannComp_pair_symm",
+              "kind": "lemma",
+              "line": 274,
+              "doc": "Pair-exchange symmetry of the covariant curvature in components: `R_{ρσμν} = R_{μνρσ}` for a regular `C²` metric.",
+              "signature": "lemma covariantRiemannComp_pair_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    C.covariantRiemannComp x ρ…"
+            },
+            {
+              "text": "CoordinateMetric.covariantRiemann_first_bianchi",
+              "fullName": "GeneralRelativity.CoordinateMetric.covariantRiemann_first_bianchi",
+              "kind": "lemma",
+              "line": 150,
+              "doc": "Algebraic first Bianchi identity for the covariant coordinate Riemann tensor, `R_{ρσμν} + R_{ρμνσ} + R_{ρνσμ} = 0`.",
+              "signature": "lemma covariantRiemann_first_bianchi {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    {C.covariantRiemann x | ρ σ μ ν + C.covariantRiemann x | ρ μ ν σ +\n      C.covariantRiemann x | ρ ν σ μ}ᵀ = 0"
+            },
+            {
+              "text": "CoordinateMetric.covariantRiemannComp_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.covariantRiemannComp_const",
+              "kind": "lemma",
+              "line": 163,
+              "doc": "A locally constant metric has vanishing covariant curvature components.",
+              "signature": "lemma covariantRiemannComp_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    C.covariantRiemannComp x ρ σ μ ν = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 12,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.toRiemannTensor",
+              "fullName": "GeneralRelativity.CoordinateMetric.toRiemannTensor",
+              "kind": "def",
+              "line": 82,
+              "doc": "Covariant `RiemannTensor` of a coordinate metric at a spacetime point when pair symmetry and the first Bianchi identity hold.",
+              "signature": "noncomputable def toRiemannTensor {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hpair : {C.covariantRiemann x | ρ σ μ ν = C.covariantRiemann x | μ ν ρ σ}ᵀ)\n    (hbianchi : {C.covariantRiemann x | ρ σ μ ν + C.covariantRiemann x | …"
+            },
+            {
+              "text": "CoordinateMetric.toRiemannTensorOfC2",
+              "fullName": "GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2",
+              "kind": "def",
+              "line": 102,
+              "doc": "Covariant `RiemannTensor` of a `C²` coordinate metric in the interior of its regular domain, with pair symmetry established from Schwarz mixed-derivative symmetry.",
+              "signature": "noncomputable def toRiemannTensorOfC2 {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) :\n    RiemannTensor d"
+            },
+            {
+              "text": "CoordinateMetric.toRiemannTensorOfC2_eq_flat_of_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.toRiemannTensorOfC2_eq_flat_of_const",
+              "kind": "lemma",
+              "line": 120,
+              "doc": "The covariant Riemann tensor of a locally constant `C²` metric reduces to `RiemannTensor.flat`.",
+              "signature": "lemma toRiemannTensorOfC2_eq_flat_of_const {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) :\n    C.toR…"
+            },
+            {
+              "text": "CoordinateMetric.toRiemannTensorOfLocallyConst",
+              "fullName": "GeneralRelativity.CoordinateMetric.toRiemannTensorOfLocallyConst",
+              "kind": "def",
+              "line": 130,
+              "doc": "Covariant `RiemannTensor` of a locally constant metric, whose vanishing curvature agrees with `RiemannTensor.flat`.",
+              "signature": "noncomputable def toRiemannTensorOfLocallyConst {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) : RiemannTensor d"
+            },
+            {
+              "text": "CoordinateMetric.minkowski_toRiemannTensorOfC2_eq_flat",
+              "fullName": "GeneralRelativity.CoordinateMetric.minkowski_toRiemannTensorOfC2_eq_flat",
+              "kind": "lemma",
+              "line": 174,
+              "doc": "The `(1 + d)`-dimensional Minkowski coordinate metric has flat covariant Riemann curvature.",
+              "signature": "lemma minkowski_toRiemannTensorOfC2_eq_flat (d : ℕ) (x : SpaceTime d) :\n    (minkowski d).toRiemannTensorOfC2 (Filter.univ_mem : (minkowski d).domain ∈ nhds x)\n        (fun i j => (contDiffAt_const : ContDiffAt ℝ 2 (fun _ => (minkowski d).…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 13,
+          "file": "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
+          "declarations": [
+            {
+              "text": "RiemannTensor",
+              "fullName": "GeneralRelativity.RiemannTensor",
+              "kind": "structure",
+              "line": 84,
+              "doc": "All-covariant `(0, 4)` Riemann curvature tensor in `(1 + d)` spacetime dimensions, carrying last-pair antisymmetry, pair-exchange symmetry, and the first (algebraic) Bianchi identity.",
+              "signature": "structure RiemannTensor (d : ℕ := 3) where\n  tensor : ℝT[d, .down, .down, .down, .down]\n  skew_last : {tensor | ρ σ μ ν = -(tensor | ρ σ ν μ)}ᵀ\n  pair_symm : {tensor | ρ σ μ ν = tensor | μ ν ρ σ}ᵀ\n  first_bianchi : {tensor | ρ σ μ ν + tens…"
+            },
+            {
+              "text": "RiemannTensor.comp",
+              "fullName": "GeneralRelativity.RiemannTensor.comp",
+              "kind": "def",
+              "line": 101,
+              "doc": "Covariant component `R_{ρσμν}` in the standard basis.",
+              "signature": "noncomputable def comp {d : ℕ} (R : RiemannTensor d) (ρ σ μ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "RiemannTensor.comp_skew_last",
+              "fullName": "GeneralRelativity.RiemannTensor.comp_skew_last",
+              "kind": "lemma",
+              "line": 179,
+              "doc": "Component form of last-pair antisymmetry: `R_{ρσμν} = -R_{ρσνμ}`.",
+              "signature": "lemma comp_skew_last {d : ℕ} (R : RiemannTensor d) (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    R.comp ρ σ μ ν = -R.comp ρ σ ν μ"
+            },
+            {
+              "text": "RiemannTensor.comp_skew_first",
+              "fullName": "GeneralRelativity.RiemannTensor.comp_skew_first",
+              "kind": "lemma",
+              "line": 305,
+              "doc": "Component form of antisymmetry in the first index pair (`R_{ρσμν} = -R_{σρμν}`), following from pair symmetry and antisymmetry in the last pair.",
+              "signature": "lemma comp_skew_first (ρ σ μ ν : Fin 1 ⊕ Fin d) : R.comp ρ σ μ ν = -R.comp σ ρ μ ν"
+            },
+            {
+              "text": "RiemannTensor.comp_pair_symm",
+              "fullName": "GeneralRelativity.RiemannTensor.comp_pair_symm",
+              "kind": "lemma",
+              "line": 184,
+              "doc": "Component form of pair-exchange symmetry: `R_{ρσμν} = R_{μνρσ}`.",
+              "signature": "lemma comp_pair_symm {d : ℕ} (R : RiemannTensor d) (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    R.comp ρ σ μ ν = R.comp μ ν ρ σ"
+            },
+            {
+              "text": "RiemannTensor.comp_first_bianchi",
+              "fullName": "GeneralRelativity.RiemannTensor.comp_first_bianchi",
+              "kind": "lemma",
+              "line": 190,
+              "doc": "Component form of the first (algebraic) Bianchi identity: `R_{ρσμν} + R_{ρμνσ} + R_{ρνσμ} = 0`.",
+              "signature": "lemma comp_first_bianchi {d : ℕ} (R : RiemannTensor d) (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    R.comp ρ σ μ ν + R.comp ρ μ ν σ + R.comp ρ ν σ μ = 0"
+            },
+            {
+              "text": "RiemannTensor.zero_of_repeated_first",
+              "fullName": "GeneralRelativity.RiemannTensor.zero_of_repeated_first",
+              "kind": "lemma",
+              "line": 323,
+              "doc": "A component with repeated indices in the first pair vanishes (`R_{ρρμν} = 0`).",
+              "signature": "lemma zero_of_repeated_first (ρ μ ν : Fin 1 ⊕ Fin d) : R.comp ρ ρ μ ν = 0"
+            },
+            {
+              "text": "RiemannTensor.zero_of_repeated_last",
+              "fullName": "GeneralRelativity.RiemannTensor.zero_of_repeated_last",
+              "kind": "lemma",
+              "line": 328,
+              "doc": "A component with repeated indices in the last pair vanishes (`R_{ρσμμ} = 0`).",
+              "signature": "lemma zero_of_repeated_last (ρ σ μ : Fin 1 ⊕ Fin d) : R.comp ρ σ μ μ = 0"
+            },
+            {
+              "text": "RiemannTensor.swap_mixed",
+              "fullName": "GeneralRelativity.RiemannTensor.swap_mixed",
+              "kind": "lemma",
+              "line": 340,
+              "doc": "Simultaneously swapping the two indices within each pair preserves the covariant Riemann tensor, `R_{ρσμν} = R_{σρνμ}`.",
+              "signature": "lemma swap_mixed : {R.tensor | ρ σ μ ν = R.tensor | σ ρ ν μ}ᵀ"
+            },
+            {
+              "text": "RiemannTensor.pair_symm_of_skew",
+              "fullName": "GeneralRelativity.RiemannTensor.pair_symm_of_skew",
+              "kind": "lemma",
+              "line": 225,
+              "doc": "Pair-exchange symmetry `R_{ρσμν} = R_{μνρσ}` derived from antisymmetry in both index pairs and the first Bianchi identity.",
+              "signature": "lemma pair_symm_of_skew {d : ℕ} (T : ℝT[d, .down, .down, .down, .down])\n    (skew_first : {T | ρ σ μ ν = -(T | σ ρ μ ν)}ᵀ)\n    (skew_last : {T | ρ σ μ ν = -(T | ρ σ ν μ)}ᵀ)\n    (first_bianchi : {T | ρ σ μ ν + T | ρ μ ν σ + T | ρ ν σ μ}ᵀ = …"
+            },
+            {
+              "text": "RiemannTensor.ofSkew",
+              "fullName": "GeneralRelativity.RiemannTensor.ofSkew",
+              "kind": "def",
+              "line": 248,
+              "doc": "Construct a covariant Riemann tensor from antisymmetry in both index pairs and the first Bianchi identity, deriving pair symmetry `R_{ρσμν} = R_{μνρσ}` by cyclic summation.",
+              "signature": "def ofSkew {d : ℕ} (T : ℝT[d, .down, .down, .down, .down])\n    (skew_first : {T | ρ σ μ ν = -(T | σ ρ μ ν)}ᵀ)\n    (skew_last : {T | ρ σ μ ν = -(T | ρ σ ν μ)}ᵀ)\n    (first_bianchi : {T | ρ σ μ ν + T | ρ μ ν σ + T | ρ ν σ μ}ᵀ = 0) :\n    Riem…"
+            },
+            {
+              "text": "RiemannTensor.flat",
+              "fullName": "GeneralRelativity.RiemannTensor.flat",
+              "kind": "def",
+              "line": 259,
+              "doc": "The zero Riemann curvature tensor of flat spacetime.",
+              "signature": "def flat (d : ℕ := 3) : RiemannTensor d where"
+            },
+            {
+              "text": "RiemannTensor.ext",
+              "fullName": "GeneralRelativity.RiemannTensor.ext",
+              "kind": "lemma",
+              "line": 288,
+              "doc": "Two covariant Riemann tensors are equal when their underlying curvature tensors agree.",
+              "signature": "lemma ext {R S : RiemannTensor d} (h : R.tensor = S.tensor) : R = S"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 14,
+          "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.riemannOfConnection",
+              "fullName": "GeneralRelativity.riemannOfConnection",
+              "kind": "def",
+              "line": 83,
+              "doc": "The mixed-index `(1, 3)` Riemann curvature tensor of a general affine connection given its connection coefficients and their coordinate partial derivatives, without requiring a metric.",
+              "signature": "noncomputable def riemannOfConnection {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ) :\n    ℝT[d, .up, .down, .down, .down]"
+            },
+            {
+              "text": "GeneralRelativity.riemannOfConnectionComp",
+              "fullName": "GeneralRelativity.riemannOfConnectionComp",
+              "kind": "def",
+              "line": 74,
+              "doc": "Component formula for the mixed-index Riemann curvature tensor of an affine connection with coefficients `Γ^ρ_{νσ}` and coordinate partial derivatives `∂_α Γ^ρ_{νσ}`: `R^ρ_{σμν} = ∂_μ Γ^ρ_{νσ} - ∂_ν Γ^ρ_{μσ} + Γ^ρ_{μλ} Γ^λ_{νσ} - Γ^ρ_{νλ} Γ^λ_{μσ}`.",
+              "signature": "noncomputable def riemannOfConnectionComp {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "GeneralRelativity.riemannOfConnectionComp_formula",
+              "fullName": "GeneralRelativity.riemannOfConnectionComp_formula",
+              "kind": "lemma",
+              "line": 91,
+              "doc": "Explicit component formula for `riemannOfConnectionComp`.",
+              "signature": "lemma riemannOfConnectionComp_formula {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    rieman…"
+            },
+            {
+              "text": "GeneralRelativity.riemannOfConnectionComp_skew_last",
+              "fullName": "GeneralRelativity.riemannOfConnectionComp_skew_last",
+              "kind": "lemma",
+              "line": 126,
+              "doc": "Antisymmetry of `riemannOfConnectionComp` in its last two curvature indices, `R^ρ_{σμν} = -R^ρ_{σνμ}`.",
+              "signature": "lemma riemannOfConnectionComp_skew_last {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    riem…"
+            },
+            {
+              "text": "GeneralRelativity.riemannOfConnectionComp_first_bianchi",
+              "fullName": "GeneralRelativity.riemannOfConnectionComp_first_bianchi",
+              "kind": "lemma",
+              "line": 153,
+              "doc": "First (algebraic) Bianchi identity `R^ρ_{σμν} + R^ρ_{μνσ} + R^ρ_{νσμ} = 0` for any torsion-free connection whose coefficients and partial derivatives are symmetric in their lower two indices.",
+              "signature": "lemma riemannOfConnectionComp_first_bianchi {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d)\n    (h…"
+            },
+            {
+              "text": "GeneralRelativity.riemannOfConnectionComp_congr",
+              "fullName": "GeneralRelativity.riemannOfConnectionComp_congr",
+              "kind": "lemma",
+              "line": 112,
+              "doc": "`riemannOfConnectionComp` depends only on the connection coefficients and the two partial derivatives `∂_μ Γ^ρ_{νσ}` and `∂_ν Γ^ρ_{μσ}`.",
+              "signature": "lemma riemannOfConnectionComp_congr {d : ℕ}\n    {Γ Γ' : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ}\n    {dΓ dΓ' : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ}\n    (ρ σ μ ν : Fin 1 ⊕ Fin d)\n    (hΓ…"
+            },
+            {
+              "text": "GeneralRelativity.riemannOfConnectionComp_zero",
+              "fullName": "GeneralRelativity.riemannOfConnectionComp_zero",
+              "kind": "lemma",
+              "line": 195,
+              "doc": "Vanishing curvature components when both the connection coefficients and their partial derivatives vanish.",
+              "signature": "lemma riemannOfConnectionComp_zero {d : ℕ} (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    riemannOfConnectionComp (fun _ _ _ => 0) (fun _ _ _ _ => 0) ρ σ μ ν = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 15,
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
+          "declarations": [
+            {
+              "text": "RicciTensor",
+              "fullName": "GeneralRelativity.RicciTensor",
+              "kind": "structure",
+              "line": 64,
+              "doc": "All-covariant `(0, 2)` Ricci curvature tensor in `(1 + d)` spacetime dimensions, carrying symmetry in its two indices: `Ric_{σν} = Ric_{νσ}`.",
+              "signature": "structure RicciTensor (d : ℕ := 3) where\n  tensor : ℝT[d, .down, .down]\n  symm : {tensor | σ ν = tensor | ν σ}ᵀ"
+            },
+            {
+              "text": "RicciTensor.comp",
+              "fullName": "GeneralRelativity.RicciTensor.comp",
+              "kind": "def",
+              "line": 77,
+              "doc": "Covariant component `Ric_{σν}` in the standard basis.",
+              "signature": "noncomputable def comp {d : ℕ} (S : RicciTensor d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "RicciTensor.comp_symm",
+              "fullName": "GeneralRelativity.RicciTensor.comp_symm",
+              "kind": "lemma",
+              "line": 104,
+              "doc": "Component form of symmetry: `Ric_{σν} = Ric_{νσ}`.",
+              "signature": "lemma comp_symm {d : ℕ} (S : RicciTensor d) (σ ν : Fin 1 ⊕ Fin d) :\n    S.comp σ ν = S.comp ν σ"
+            },
+            {
+              "text": "RicciTensor.flat",
+              "fullName": "GeneralRelativity.RicciTensor.flat",
+              "kind": "def",
+              "line": 126,
+              "doc": "The zero Ricci curvature tensor of flat spacetime.",
+              "signature": "def flat (d : ℕ := 3) : RicciTensor d where"
+            },
+            {
+              "text": "RicciTensor.ext",
+              "fullName": "GeneralRelativity.RicciTensor.ext",
+              "kind": "lemma",
+              "line": 110,
+              "doc": "Two covariant Ricci tensors are equal when their underlying curvature tensors agree.",
+              "signature": "lemma ext {S T : RicciTensor d} (h : S.tensor = T.tensor) : S = T"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 16,
+          "file": "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.ricciOfRiemannComp",
+              "fullName": "GeneralRelativity.ricciOfRiemannComp",
+              "kind": "def",
+              "line": 68,
+              "doc": "Ricci components `Ric_{σν} = ∑ k l, g^{kl} R_{kσlν}` from the covariant Riemann tensor and the contravariant metric components.",
+              "signature": "noncomputable def ricciOfRiemannComp {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (R : RiemannTensor d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "GeneralRelativity.ricciOfRiemannComp_def",
+              "fullName": "GeneralRelativity.ricciOfRiemannComp_def",
+              "kind": "lemma",
+              "line": 73,
+              "doc": "The Ricci components as the double sum `∑ k l, g^{kl} R_{kσlν}` against the inverse metric.",
+              "signature": "lemma ricciOfRiemannComp_def {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (R : RiemannTensor d) (σ ν : Fin 1 ⊕ Fin d) :\n    ricciOfRiemannComp ginv R σ ν = ∑ k, ∑ l, ginv k l * R.comp k σ l ν"
+            },
+            {
+              "text": "GeneralRelativity.ricciOfRiemannComp_symm",
+              "fullName": "GeneralRelativity.ricciOfRiemannComp_symm",
+              "kind": "lemma",
+              "line": 79,
+              "doc": "The Riemann contraction is symmetric in its two free indices when the inverse metric is symmetric: `Ric_{σν} = Ric_{νσ}`.",
+              "signature": "lemma ricciOfRiemannComp_symm {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) (σ ν : Fin 1 ⊕ Fin d) :\n    ricciOfRiemannComp ginv R σ ν = ricciOfRiemannComp ginv R ν σ"
+            },
+            {
+              "text": "GeneralRelativity.ricciTensorOfRiemannTensor",
+              "fullName": "GeneralRelativity.ricciTensorOfRiemannTensor",
+              "kind": "def",
+              "line": 89,
+              "doc": "The all-covariant Ricci tensor of a Riemann tensor and an inverse metric, with components `Ric_{σν} = ∑ k l, g^{kl} R_{kσlν}`.",
+              "signature": "noncomputable def ricciTensorOfRiemannTensor {d : ℕ}\n    (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ) (R : RiemannTensor d) :\n    ℝT[d, .down, .down]"
+            },
+            {
+              "text": "GeneralRelativity.ricciTensorOfRiemannTensor_swap",
+              "fullName": "GeneralRelativity.ricciTensorOfRiemannTensor_swap",
+              "kind": "lemma",
+              "line": 108,
+              "doc": "The Ricci components are symmetric, `Ric_{σν} = Ric_{νσ}`: exchanging the two lower indices leaves the all-covariant Ricci tensor unchanged.",
+              "signature": "lemma ricciTensorOfRiemannTensor_swap {d : ℕ}\n    (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) :\n    ricciTensorOfRiemannTensor ginv R =\n      permT ![1, 0]\n        (IsReindexing…"
+            },
+            {
+              "text": "GeneralRelativity.ricciTensorOfRiemann",
+              "fullName": "GeneralRelativity.ricciTensorOfRiemann",
+              "kind": "def",
+              "line": 128,
+              "doc": "The Ricci tensor of a symmetric inverse metric contracted with a Riemann tensor, carrying the symmetry `Ric_{σν} = Ric_{νσ}` as a field.",
+              "signature": "noncomputable def ricciTensorOfRiemann {d : ℕ}\n    (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) : RicciTensor d where"
+            },
+            {
+              "text": "GeneralRelativity.ricciTensorOfRiemann_tensor",
+              "fullName": "GeneralRelativity.ricciTensorOfRiemann_tensor",
+              "kind": "lemma",
+              "line": 143,
+              "doc": "The underlying tensor of the packaged Ricci tensor is `ricciTensorOfRiemannTensor`; its symmetry is the only extra information the packaging adds.",
+              "signature": "lemma ricciTensorOfRiemann_tensor {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) :\n    (ricciTensorOfRiemann ginv hginv R).tensor = ricciTensorOfRiemannTensor ginv R"
+            },
+            {
+              "text": "GeneralRelativity.ricciOfRiemannComp_eq_diag",
+              "fullName": "GeneralRelativity.ricciOfRiemannComp_eq_diag",
+              "kind": "lemma",
+              "line": 149,
+              "doc": "For a diagonal inverse metric (`g^{kl} = 0` for `k ≠ l`) the contraction reduces to the single sum `∑ k, g^{kk} R_{kσkν}`.",
+              "signature": "lemma ricciOfRiemannComp_eq_diag {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hdiag : ∀ k l, k ≠ l → ginv k l = 0) (R : RiemannTensor d)\n    (σ ν : Fin 1 ⊕ Fin d) :\n    ricciOfRiemannComp ginv R σ ν = ∑ k, ginv k k * R.comp k σ …"
+            },
+            {
+              "text": "GeneralRelativity.ricciOfRiemannComp_flat",
+              "fullName": "GeneralRelativity.ricciOfRiemannComp_flat",
+              "kind": "lemma",
+              "line": 163,
+              "doc": "The flat Riemann tensor gives a vanishing Ricci tensor.",
+              "signature": "lemma ricciOfRiemannComp_flat {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (σ ν : Fin 1 ⊕ Fin d) : ricciOfRiemannComp ginv (RiemannTensor.flat d) σ ν = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 17,
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.ricciScalarOfRiemann",
+              "fullName": "GeneralRelativity.ricciScalarOfRiemann",
+              "kind": "def",
+              "line": 64,
+              "doc": "The Ricci scalar `R = ∑ σ ν, g^{σν} Ric_{σν}`, the trace of the Ricci tensor against the contravariant metric components.",
+              "signature": "noncomputable def ricciScalarOfRiemann {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (R : RiemannTensor d) : ℝ"
+            },
+            {
+              "text": "GeneralRelativity.ricciScalarOfRiemann_def",
+              "fullName": "GeneralRelativity.ricciScalarOfRiemann_def",
+              "kind": "lemma",
+              "line": 70,
+              "doc": "The Ricci scalar as the trace `∑ σ ν, g^{σν} Ric_{σν}` of the Ricci tensor against the inverse metric.",
+              "signature": "lemma ricciScalarOfRiemann_def {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (R : RiemannTensor d) :\n    ricciScalarOfRiemann ginv R = ∑ σ, ∑ ν, ginv σ ν * ricciOfRiemannComp ginv R σ ν"
+            },
+            {
+              "text": "GeneralRelativity.ricciScalarOfRiemann_eq_sum_ginvComp_comp",
+              "fullName": "GeneralRelativity.ricciScalarOfRiemann_eq_sum_ginvComp_comp",
+              "kind": "lemma",
+              "line": 76,
+              "doc": "The Ricci scalar is the trace of the packaged Ricci tensor against the inverse metric: `R = ∑ σ ν, g^{σν} (ricciTensorOfRiemann ginv hginv R).comp σ ν`.",
+              "signature": "lemma ricciScalarOfRiemann_eq_sum_ginvComp_comp {d : ℕ}\n    (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ) (hginv : ∀ k l, ginv k l = ginv l k)\n    (R : RiemannTensor d) :\n    ricciScalarOfRiemann ginv R =\n      ∑ σ, ∑ ν, ginv σ ν * (ricciTens…"
+            },
+            {
+              "text": "GeneralRelativity.ricciScalarOfRiemann_comp_swap",
+              "fullName": "GeneralRelativity.ricciScalarOfRiemann_comp_swap",
+              "kind": "lemma",
+              "line": 87,
+              "doc": "The Ricci scalar only sees the symmetric part of the Ricci components: for a symmetric inverse metric, swapping the two Ricci indices leaves it unchanged.",
+              "signature": "lemma ricciScalarOfRiemann_comp_swap {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) :\n    ricciScalarOfRiemann ginv R = ∑ σ, ∑ ν, ginv σ ν * ricciOfRiemannComp ginv R ν σ"
+            },
+            {
+              "text": "GeneralRelativity.ricciScalarOfRiemann_eq_diag",
+              "fullName": "GeneralRelativity.ricciScalarOfRiemann_eq_diag",
+              "kind": "lemma",
+              "line": 95,
+              "doc": "For a diagonal inverse metric the Ricci scalar reduces to `∑ σ, g^{σσ} Ric_{σσ}`.",
+              "signature": "lemma ricciScalarOfRiemann_eq_diag {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hdiag : ∀ k l, k ≠ l → ginv k l = 0) (R : RiemannTensor d) :\n    ricciScalarOfRiemann ginv R = ∑ σ, ginv σ σ * ricciOfRiemannComp ginv R σ σ"
+            },
+            {
+              "text": "GeneralRelativity.ricciScalarOfRiemann_flat",
+              "fullName": "GeneralRelativity.ricciScalarOfRiemann_flat",
+              "kind": "lemma",
+              "line": 108,
+              "doc": "The flat Riemann tensor gives a vanishing Ricci scalar.",
+              "signature": "lemma ricciScalarOfRiemann_flat {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ) :\n    ricciScalarOfRiemann ginv (RiemannTensor.flat d) = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 18,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.ricciComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciComp",
+              "kind": "def",
+              "line": 81,
+              "doc": "Mixed-index components of the Ricci curvature tensor of a metric on `SpaceTime d`: `Ric_{σν} = ∑ ρ, R^ρ_{σρν}`.",
+              "signature": "noncomputable def ricciComp {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.ricciComp_def",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciComp_def",
+              "kind": "lemma",
+              "line": 86,
+              "doc": "The Ricci components as the trace `∑ ρ, R^ρ_{σρν}` of the mixed-index Riemann components.",
+              "signature": "lemma ricciComp_def {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) (σ ν : Fin 1 ⊕ Fin d) :\n    C.ricciComp x σ ν = ∑ ρ, C.riemannComp x ρ σ ρ ν"
+            },
+            {
+              "text": "CoordinateMetric.ricciComp_eq_ricciOfRiemannComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciComp_eq_ricciOfRiemannComp",
+              "kind": "lemma",
+              "line": 92,
+              "doc": "The Ricci components are the contraction of the covariant curvature against the inverse metric: `Ric_{σν} = ∑ k l, g^{kl} R_{kσlν}`. This is the metric-compatibility identity applied inside the trace.",
+              "signature": "lemma ricciComp_eq_ricciOfRiemannComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.ricciComp x σ ν =\n      ric…"
+            },
+            {
+              "text": "CoordinateMetric.ricciComp_symm",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciComp_symm",
+              "kind": "lemma",
+              "line": 108,
+              "doc": "Symmetry of the Ricci components: `Ric_{σν} = Ric_{νσ}`. Pair symmetry of the covariant curvature and symmetry of the inverse metric are the two inputs.",
+              "signature": "lemma ricciComp_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.ricciComp x σ ν = C.ricciComp x ν σ"
+            },
+            {
+              "text": "CoordinateMetric.ricciTensor",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciTensor",
+              "kind": "def",
+              "line": 119,
+              "doc": "The Ricci tensor of a regular `C²` coordinate metric, packaged as a `RicciTensor` so that the abstract Ricci API applies to it.",
+              "signature": "noncomputable def ricciTensor {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) : RicciTensor d"
+            },
+            {
+              "text": "CoordinateMetric.ricciTensor_comp",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciTensor_comp",
+              "kind": "lemma",
+              "line": 161,
+              "doc": "The components of the packaged coordinate Ricci tensor are `ricciComp`.",
+              "signature": "lemma ricciTensor_comp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    (C.ricciTensor hdom hgC2).comp σ ν = C.ricci…"
+            },
+            {
+              "text": "CoordinateMetric.ricciComp_formula",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciComp_formula",
+              "kind": "lemma",
+              "line": 186,
+              "doc": "Explicit Christoffel formula for the Ricci components: `Ric_{σν} = ∑ ρ, (∂_ρ Γ^ρ_{νσ} - ∂_ν Γ^ρ_{ρσ} + ∑ l, (Γ^ρ_{ρl} Γ^l_{νσ} - Γ^ρ_{νl} Γ^l_{ρσ}))`.",
+              "signature": "lemma ricciComp_formula {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (σ ν : Fin 1 ⊕ Fin d) :\n    C.ricciComp x σ ν =\n      ∑ ρ, (∂_ ρ (fun y => C.christoffel y ρ ν σ) x\n        - ∂_ ν (fun y => C.christoffel y ρ ρ σ) x\n        + …"
+            },
+            {
+              "text": "CoordinateMetric.ricciComp_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciComp_const",
+              "kind": "lemma",
+              "line": 206,
+              "doc": "If the metric is constant in a neighborhood of a spacetime point, its Ricci components vanish there.",
+              "signature": "lemma ricciComp_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.ricciComp x σ ν = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 19,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.ricciScalar",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar",
+              "kind": "def",
+              "line": 72,
+              "doc": "The Ricci scalar of a metric on `SpaceTime d`: `R = ∑ σ ν, g^{σν} Ric_{σν}`, the trace of the Ricci tensor against the inverse metric.",
+              "signature": "noncomputable def ricciScalar {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.ricciScalar_def",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar_def",
+              "kind": "lemma",
+              "line": 77,
+              "doc": "The Ricci scalar as the trace `∑ σ ν, g^{σν} Ric_{σν}` of the Ricci components against the inverse metric.",
+              "signature": "lemma ricciScalar_def {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    C.ricciScalar x = ∑ σ, ∑ ν, C.ginvComp x σ ν * C.ricciComp x σ ν"
+            },
+            {
+              "text": "CoordinateMetric.ricciScalar_eq_ricciScalarOfRiemann",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar_eq_ricciScalarOfRiemann",
+              "kind": "lemma",
+              "line": 82,
+              "doc": "The Ricci scalar of a coordinate metric is the Ricci scalar of its curvature read as a `RiemannTensor`, with the same inverse metric: `R = ricciScalarOfRiemann g^{·} R`.",
+              "signature": "lemma ricciScalar_eq_ricciScalarOfRiemann {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) :\n    C.ricciScalar x =\n      ricciScalarOfRiemann (C…"
+            },
+            {
+              "text": "CoordinateMetric.ricciScalar_eq_sum_ginvComp_ricciTensor",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar_eq_sum_ginvComp_ricciTensor",
+              "kind": "lemma",
+              "line": 93,
+              "doc": "The Ricci scalar is the trace of the packaged coordinate Ricci tensor against the inverse metric: `R = ∑ σ ν, g^{σν} (ricciTensor hdom hgC2).comp σ ν`.",
+              "signature": "lemma ricciScalar_eq_sum_ginvComp_ricciTensor {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) :\n    C.ricciScalar x =\n      ∑ σ, ∑ ν, C.ginvCom…"
+            },
+            {
+              "text": "CoordinateMetric.ricciScalar_eq_diag",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar_eq_diag",
+              "kind": "lemma",
+              "line": 115,
+              "doc": "For a diagonal inverse metric the Ricci scalar reduces to the single sum `∑ σ, g^{σσ} Ric_{σσ}`.",
+              "signature": "lemma ricciScalar_eq_diag {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hdiag : ∀ k l, k ≠ l → C.ginvComp x k l = 0) :\n    C.ricciScalar x = ∑ σ, C.ginvComp x σ σ * C.ricciComp x σ σ"
+            },
+            {
+              "text": "CoordinateMetric.ricciScalar_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar_const",
+              "kind": "lemma",
+              "line": 128,
+              "doc": "If the metric is constant in a neighborhood of a spacetime point, its Ricci scalar vanishes there.",
+              "signature": "lemma ricciScalar_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) : C.ricciScalar x = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 20,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/Basic.lean",
+          "declarations": [
+            {
+              "text": "EinsteinTensor",
+              "fullName": "GeneralRelativity.EinsteinTensor",
+              "kind": "structure",
+              "line": 66,
+              "doc": "All-covariant `(0, 2)` Einstein curvature tensor `G_{σν} = Ric_{σν} - (1/2) R g_{σν}` in `(1 + d)` spacetime dimensions, carrying symmetry in its two indices: `G_{σν} = G_{νσ}`.",
+              "signature": "structure EinsteinTensor (d : ℕ := 3) where\n  tensor : ℝT[d, .down, .down]\n  symm : {tensor | σ ν = tensor | ν σ}ᵀ"
+            },
+            {
+              "text": "EinsteinTensor.comp",
+              "fullName": "GeneralRelativity.EinsteinTensor.comp",
+              "kind": "def",
+              "line": 79,
+              "doc": "Covariant component `G_{σν}` in the standard basis.",
+              "signature": "noncomputable def comp {d : ℕ} (S : EinsteinTensor d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "EinsteinTensor.comp_symm",
+              "fullName": "GeneralRelativity.EinsteinTensor.comp_symm",
+              "kind": "lemma",
+              "line": 106,
+              "doc": "Component form of symmetry: `G_{σν} = G_{νσ}`.",
+              "signature": "lemma comp_symm {d : ℕ} (S : EinsteinTensor d) (σ ν : Fin 1 ⊕ Fin d) :\n    S.comp σ ν = S.comp ν σ"
+            },
+            {
+              "text": "EinsteinTensor.flat",
+              "fullName": "GeneralRelativity.EinsteinTensor.flat",
+              "kind": "def",
+              "line": 128,
+              "doc": "The zero Einstein curvature tensor of flat spacetime.",
+              "signature": "def flat (d : ℕ := 3) : EinsteinTensor d where"
+            },
+            {
+              "text": "EinsteinTensor.ext",
+              "fullName": "GeneralRelativity.EinsteinTensor.ext",
+              "kind": "lemma",
+              "line": 112,
+              "doc": "Two covariant Einstein tensors are equal when their underlying curvature tensors agree.",
+              "signature": "lemma ext {S T : EinsteinTensor d} (h : S.tensor = T.tensor) : S = T"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 21,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.einsteinOfRiemannComp",
+              "fullName": "GeneralRelativity.einsteinOfRiemannComp",
+              "kind": "def",
+              "line": 68,
+              "doc": "Einstein components `G_{σν} = ∑ k l, g^{kl} R_{kσlν} - (1/2) (∑ k l, g^{kl} Ric_{kl}) g_{σν}` from the covariant Riemann tensor, the metric and its inverse.",
+              "signature": "noncomputable def einsteinOfRiemannComp {d : ℕ}\n    (g ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ) (R : RiemannTensor d)\n    (σ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "GeneralRelativity.einsteinOfRiemannComp_def",
+              "fullName": "GeneralRelativity.einsteinOfRiemannComp_def",
+              "kind": "lemma",
+              "line": 75,
+              "doc": "The Einstein components as the trace-reversed Ricci components `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`.",
+              "signature": "lemma einsteinOfRiemannComp_def {d : ℕ}\n    (g ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ) (R : RiemannTensor d)\n    (σ ν : Fin 1 ⊕ Fin d) :\n    einsteinOfRiemannComp g ginv R σ ν =\n      ricciOfRiemannComp ginv R σ ν - (1 / 2) * ricciScalar…"
+            },
+            {
+              "text": "GeneralRelativity.einsteinOfRiemannComp_symm",
+              "fullName": "GeneralRelativity.einsteinOfRiemannComp_symm",
+              "kind": "lemma",
+              "line": 83,
+              "doc": "The Einstein components are symmetric in their two free indices when the metric data are symmetric: `G_{σν} = G_{νσ}`.",
+              "signature": "lemma einsteinOfRiemannComp_symm {d : ℕ}\n    (g ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hg : ∀ μ ν, g μ ν = g ν μ)\n    (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) (σ ν : Fin 1 ⊕ Fin d) :\n    einsteinOfRiemannComp g gi…"
+            },
+            {
+              "text": "GeneralRelativity.einsteinTensorOfRiemannTensor",
+              "fullName": "GeneralRelativity.einsteinTensorOfRiemannTensor",
+              "kind": "def",
+              "line": 93,
+              "doc": "The all-covariant Einstein tensor of a Riemann tensor and the metric data, with components `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`.",
+              "signature": "noncomputable def einsteinTensorOfRiemannTensor {d : ℕ}\n    (g ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ) (R : RiemannTensor d) :\n    ℝT[d, .down, .down]"
+            },
+            {
+              "text": "GeneralRelativity.einsteinTensorOfRiemann",
+              "fullName": "GeneralRelativity.einsteinTensorOfRiemann",
+              "kind": "def",
+              "line": 134,
+              "doc": "The Einstein tensor of symmetric metric data contracted with a Riemann tensor, carrying the symmetry `G_{σν} = G_{νσ}` as a field.",
+              "signature": "noncomputable def einsteinTensorOfRiemann {d : ℕ}\n    (g ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hg : ∀ μ ν, g μ ν = g ν μ)\n    (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) : EinsteinTensor d where"
+            },
+            {
+              "text": "GeneralRelativity.einsteinTensorOfRiemann_tensor",
+              "fullName": "GeneralRelativity.einsteinTensorOfRiemann_tensor",
+              "kind": "lemma",
+              "line": 153,
+              "doc": "The underlying tensor of the packaged Einstein tensor is `einsteinTensorOfRiemannTensor`; its symmetry is the only extra information the packaging adds.",
+              "signature": "lemma einsteinTensorOfRiemann_tensor {d : ℕ}\n    (g ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (hg : ∀ μ ν, g μ ν = g ν μ) (hginv : ∀ k l, ginv k l = ginv l k) (R : RiemannTensor d) :\n    (einsteinTensorOfRiemann g ginv hg hginv R).tens…"
+            },
+            {
+              "text": "GeneralRelativity.einsteinOfRiemannComp_flat",
+              "fullName": "GeneralRelativity.einsteinOfRiemannComp_flat",
+              "kind": "lemma",
+              "line": 161,
+              "doc": "The flat Riemann tensor gives a vanishing Einstein tensor.",
+              "signature": "lemma einsteinOfRiemannComp_flat {d : ℕ} (g ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (σ ν : Fin 1 ⊕ Fin d) : einsteinOfRiemannComp g ginv (RiemannTensor.flat d) σ ν = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 22,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.sum_ginvComp_mul_einsteinComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp",
+              "kind": "lemma",
+              "line": 63,
+              "doc": "The inverse-metric contraction of the Einstein components of a coordinate metric is `(1 - (1 + d)/2)` times its Ricci scalar: `∑ σ ν, g^{σν} G_{σν} = (1 - (1 + d)/2) R`.",
+              "signature": "lemma sum_ginvComp_mul_einsteinComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x) :\n    (∑ σ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.ginvComp x σ ν * C.einsteinComp x σ ν) =\n      (1 - ((d : ℝ) +…"
+            },
+            {
+              "text": "CoordinateMetric.sum_ginvComp_mul_einsteinComp_add",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp_add",
+              "kind": "lemma",
+              "line": 93,
+              "doc": "The inverse-metric contraction of `G_{σν} + Λ g_{σν}`: `∑ σ ν, g^{σν} (G_{σν} + Λ g_{σν}) = (1 - (1 + d)/2) R + Λ (1 + d)`.",
+              "signature": "lemma sum_ginvComp_mul_einsteinComp_add {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x) (Λ : ℝ) :\n    (∑ σ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.ginvComp x σ ν * (C.einsteinComp x σ ν + Λ * C.gCo…"
+            },
+            {
+              "text": "CoordinateMetric.sum_ginvComp_mul_einsteinComp_three",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_einsteinComp_three",
+              "kind": "lemma",
+              "line": 117,
+              "doc": "In four dimensions the inverse-metric contraction of the Einstein components is minus the Ricci scalar: `∑ σ ν, g^{σν} G_{σν} = -R`.",
+              "signature": "lemma sum_ginvComp_mul_einsteinComp_three (C : CoordinateMetric 3) {x : SpaceTime 3}\n    (hdom : C.domain ∈ nhds x) :\n    (∑ σ : Fin 1 ⊕ Fin 3, ∑ ν : Fin 1 ⊕ Fin 3,\n        C.ginvComp x σ ν * C.einsteinComp x σ ν) = -C.ricciScalar x"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 23,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.ricciScalar_eq_zero_of_einsteinComp_eq_zero",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar_eq_zero_of_einsteinComp_eq_zero",
+              "kind": "lemma",
+              "line": 67,
+              "doc": "In four dimensions, `G = 0` forces the scalar curvature to vanish.",
+              "signature": "lemma ricciScalar_eq_zero_of_einsteinComp_eq_zero (C : CoordinateMetric 3) {x : SpaceTime 3}\n    (hdom : C.domain ∈ nhds x) (h : ∀ σ ν, C.einsteinComp x σ ν = 0) :\n    C.ricciScalar x = 0"
+            },
+            {
+              "text": "CoordinateMetric.einsteinComp_eq_zero_iff_ricciComp_eq_zero",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_eq_zero_iff_ricciComp_eq_zero",
+              "kind": "lemma",
+              "line": 79,
+              "doc": "In four dimensions the vacuum Einstein equation `G = 0` is equivalent to Ricci flatness.",
+              "signature": "lemma einsteinComp_eq_zero_iff_ricciComp_eq_zero (C : CoordinateMetric 3) {x : SpaceTime 3}\n    (hdom : C.domain ∈ nhds x) :\n    (∀ σ ν, C.einsteinComp x σ ν = 0) ↔ (∀ σ ν, C.ricciComp x σ ν = 0)"
+            },
+            {
+              "text": "CoordinateMetric.einsteinComp_add_lambda_gComp_eq_zero_iff",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_add_lambda_gComp_eq_zero_iff",
+              "kind": "lemma",
+              "line": 95,
+              "doc": "In four dimensions, the Einstein equation with cosmological constant `G + Λ g = 0` is equivalent to the Einstein-space condition `Ric = Λ g` (with scalar curvature `R = 4 Λ`).",
+              "signature": "lemma einsteinComp_add_lambda_gComp_eq_zero_iff (C : CoordinateMetric 3) {x : SpaceTime 3}\n    (hdom : C.domain ∈ nhds x) (Λ : ℝ) :\n    (∀ σ ν, C.einsteinComp x σ ν + Λ * C.gComp x σ ν = 0) ↔\n      (∀ σ ν, C.ricciComp x σ ν = Λ * C.gComp x…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 24,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Einstein.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.einsteinComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp",
+              "kind": "def",
+              "line": 77,
+              "doc": "Covariant components of the Einstein tensor of a metric on `SpaceTime d`: `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`, the trace reversal of the Ricci tensor.",
+              "signature": "noncomputable def einsteinComp {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.einsteinComp_def",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_def",
+              "kind": "lemma",
+              "line": 83,
+              "doc": "The Einstein components as the trace-reversed Ricci components `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`.",
+              "signature": "lemma einsteinComp_def {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν = C.ricciComp x σ ν - (1 / 2) * C.ricciScalar x * C.gComp x σ ν"
+            },
+            {
+              "text": "CoordinateMetric.einsteinComp_eq_einsteinOfRiemannComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_eq_einsteinOfRiemannComp",
+              "kind": "lemma",
+              "line": 90,
+              "doc": "The Einstein components are the trace reversal `Ric_{σν} - (1/2) R g_{σν}` of the packaged Riemann tensor, with the same inverse metric: `G_{σν} = ricciOfRiemannComp g^{·} R - (1/2) R g_{σν}`.",
+              "signature": "lemma einsteinComp_eq_einsteinOfRiemannComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν =\n…"
+            },
+            {
+              "text": "CoordinateMetric.einsteinComp_symm",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_symm",
+              "kind": "lemma",
+              "line": 101,
+              "doc": "Symmetry of the Einstein components: `G_{σν} = G_{νσ}`. Symmetry of the Ricci components and of the metric are the two inputs.",
+              "signature": "lemma einsteinComp_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν = C.einsteinComp x ν σ"
+            },
+            {
+              "text": "CoordinateMetric.einsteinTensor",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinTensor",
+              "kind": "def",
+              "line": 109,
+              "doc": "The Einstein tensor of a regular `C²` coordinate metric, packaged as an `EinsteinTensor` so that the abstract Einstein API applies to it.",
+              "signature": "noncomputable def einsteinTensor {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) : EinsteinTensor d"
+            },
+            {
+              "text": "CoordinateMetric.einsteinTensor_comp",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinTensor_comp",
+              "kind": "lemma",
+              "line": 134,
+              "doc": "The components of the packaged coordinate Einstein tensor are `einsteinComp`.",
+              "signature": "lemma einsteinTensor_comp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    (C.einsteinTensor hdom hgC2).comp σ ν = C…"
+            },
+            {
+              "text": "CoordinateMetric.einsteinComp_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_const",
+              "kind": "lemma",
+              "line": 143,
+              "doc": "If the metric is constant in a neighborhood of a spacetime point, its Einstein components vanish there.",
+              "signature": "lemma einsteinComp_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν = 0"
+            },
+            {
+              "text": "CoordinateMetric.einsteinComp_null_contraction",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_null_contraction",
+              "kind": "lemma",
+              "line": 152,
+              "doc": "Null contraction of the Einstein tensor: for a `g`-null vector `k` (i.e. `∑ σ ν, g_{σν} k^σ k^ν = 0`), the Einstein quadratic form agrees with the Ricci quadratic form, `∑ σ ν, k^σ k^ν G_{σν} = ∑ σ ν, k^σ k^ν Ric_{σν}`. This is the coordinate form of `G(k,k) = Ric(k,k)` used to pass from the weak energy condition to null convergence.",
+              "signature": "lemma einsteinComp_null_contraction {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (k : Fin 1 ⊕ Fin d → ℝ)\n    (hnull : (∑ σ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.gComp x σ ν * k σ * k ν) = 0) :\n    (∑ σ : Fin 1 ⊕ Fin d, …"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 25,
+          "file": "PhyslibAlpha/Relativity/General/Riemann/Kretschmann.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.kretschmannOfRiemann",
+              "fullName": "GeneralRelativity.kretschmannOfRiemann",
+              "kind": "def",
+              "line": 62,
+              "doc": "The Kretschmann scalar `K = R_{ρσμν} R^{ρσμν}`, the fully contracted square of the covariant Riemann tensor against the contravariant metric components.",
+              "signature": "noncomputable def kretschmannOfRiemann {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (R : RiemannTensor d) : ℝ"
+            },
+            {
+              "text": "GeneralRelativity.kretschmannOfRiemann_def",
+              "fullName": "GeneralRelativity.kretschmannOfRiemann_def",
+              "kind": "lemma",
+              "line": 71,
+              "doc": "The Kretschmann scalar is the contraction `∑ ρ σ μ ν, R_{ρσμν} R^{ρσμν}`, with every index of the second copy raised by the inverse metric.",
+              "signature": "lemma kretschmannOfRiemann_def {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ)\n    (R : RiemannTensor d) :\n    kretschmannOfRiemann ginv R =\n      ∑ ρ : Fin 1 ⊕ Fin d, ∑ σ : Fin 1 ⊕ Fin d, ∑ μ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n     …"
+            },
+            {
+              "text": "GeneralRelativity.kretschmannOfRiemann_flat",
+              "fullName": "GeneralRelativity.kretschmannOfRiemann_flat",
+              "kind": "lemma",
+              "line": 82,
+              "doc": "The flat Riemann tensor gives a vanishing Kretschmann scalar.",
+              "signature": "lemma kretschmannOfRiemann_flat {d : ℕ} (ginv : Fin 1 ⊕ Fin d → Fin 1 ⊕ Fin d → ℝ) :\n    kretschmannOfRiemann ginv (RiemannTensor.flat d) = 0"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 26,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.kretschmann",
+              "fullName": "GeneralRelativity.CoordinateMetric.kretschmann",
+              "kind": "def",
+              "line": 70,
+              "doc": "The Kretschmann scalar of a metric on `SpaceTime d`: `K = ∑ ρ σ μ ν, R_{ρσμν} R^{ρσμν}`, the fully contracted square of the covariant Riemann tensor against the inverse metric.",
+              "signature": "noncomputable def kretschmann {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.kretschmann_def",
+              "fullName": "GeneralRelativity.CoordinateMetric.kretschmann_def",
+              "kind": "lemma",
+              "line": 79,
+              "doc": "The Kretschmann scalar as the explicit contraction of `covariantRiemannComp` with the inverse metric.",
+              "signature": "lemma kretschmann_def {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    C.kretschmann x =\n      ∑ ρ : Fin 1 ⊕ Fin d, ∑ σ : Fin 1 ⊕ Fin d, ∑ μ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.covariantRiemannComp x ρ σ μ ν *\n         …"
+            },
+            {
+              "text": "CoordinateMetric.kretschmann_eq_kretschmannOfRiemann",
+              "fullName": "GeneralRelativity.CoordinateMetric.kretschmann_eq_kretschmannOfRiemann",
+              "kind": "lemma",
+              "line": 90,
+              "doc": "The Kretschmann scalar of a coordinate metric is the Kretschmann scalar of its curvature read as a `RiemannTensor`, with the same inverse metric: `K = kretschmannOfRiemann g^{·} R`.",
+              "signature": "lemma kretschmann_eq_kretschmannOfRiemann {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) :\n    C.kretschmann x =\n      kretschmannOfRiemann (C…"
+            },
+            {
+              "text": "CoordinateMetric.kretschmann_const",
+              "fullName": "GeneralRelativity.CoordinateMetric.kretschmann_const",
+              "kind": "lemma",
+              "line": 104,
+              "doc": "If the metric is constant in a neighbourhood of a spacetime point, its Kretschmann scalar vanishes there.",
+              "signature": "lemma kretschmann_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) : C.kretschmann x = 0"
+            }
+          ],
+          "exists": true
+        }
+      ],
+      "references": [
+        {
+          "index": 1,
+          "text": "R. M. Wald, *General Relativity*, University of Chicago Press, 1984.",
+          "apiMap": null
+        },
+        {
+          "index": 2,
+          "text": "C. W. Misner, K. S. Thorne, and J. A. Wheeler, *Gravitation*, W. H. Freeman, 1973.",
+          "apiMap": null
+        },
+        {
+          "index": 3,
+          "text": "S. M. Carroll, *Lecture Notes on General Relativity*, arXiv:gr-qc/9712019, 1997, https://arxiv.org/abs/gr-qc/9712019",
+          "apiMap": null
+        },
+        {
+          "index": 4,
+          "text": "B. O'Neill, *Semi-Riemannian Geometry with Applications to Relativity*, Academic Press, 1983.",
+          "apiMap": null
+        }
+      ],
+      "requirements": [
+        {
+          "done": true,
+          "citations": [
+            1
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            2
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            3
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            4
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            5
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            6
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            7
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            8
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            8
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            9
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            9
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            10
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            11
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            12
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            13
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            14
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            15
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            16
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            17
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            18
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            19
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            20
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            21
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            24
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            22
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            23
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            25
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            26
+          ],
+          "alpha": true
+        },
+        {
+          "done": false,
+          "citations": [],
+          "alpha": true
+        },
+        {
+          "done": false,
+          "citations": [],
+          "alpha": true
+        }
+      ],
+      "parents": [],
+      "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/General/API-map.md"
+    },
+    {
       "path": "Physlib/Relativity/LorentzGroup",
       "file": "Physlib/Relativity/LorentzGroup/API-map.md",
       "title": "Lorentz Group",
@@ -18222,6 +20039,10 @@
             {
               "title": "Proper, orthochronous and restricted transformations",
               "body": "A Lorentz transformation is proper when its determinant is 1. [7] It is orthochronous when it\npreserves the direction of time, its time-time component being non-negative. [8] The restricted\nLorentz group consists of the transformations that are both proper and orthochronous. [9] The\northochronous Lorentz transformations are characterized topologically within the Lorentz group.\n[TODO]"
+            },
+            {
+              "title": "Unitary representations",
+              "body": "In four spacetime dimensions the restricted Lorentz group has no finite-dimensional unitary\nrepresentation other than the trivial one. [11] More generally, every homomorphism from it to a\ncompact Hausdorff group is trivial, whether or not it is continuous, which makes it a minimally\nalmost periodic group in the sense of von Neumann and Wigner {6}. [12] A homomorphism from the\nfull Lorentz group to a compact Hausdorff group is trivial on the restricted Lorentz group. [13]\nThe same holds for the restricted Lorentz group in any spacetime dimension of at least three.\n[TODO]"
             }
           ]
         }
@@ -18432,6 +20253,51 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 11,
+          "file": "Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean",
+          "declarations": [
+            {
+              "text": "restricted_monoidHom_unitaryGroup_eq_one",
+              "fullName": "LorentzGroup.restricted_monoidHom_unitaryGroup_eq_one",
+              "kind": "theorem",
+              "line": 100,
+              "doc": "The no-go theorem for unitary representations of the restricted Lorentz group: a finite-dimensional unitary representation, given here as a group homomorphism to the unitary matrices, is trivial. Over the real numbers the unitary matrices are the orthogonal matrices, so the same holds for orthogonal representations.",
+              "signature": "theorem restricted_monoidHom_unitaryGroup_eq_one {n 𝕜 : Type*} [Fintype n] [DecidableEq n]\n    [RCLike 𝕜] (ρ : restricted 3 →* unitaryGroup n 𝕜) : ρ = 1"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 12,
+          "file": "Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean",
+          "declarations": [
+            {
+              "text": "restricted_monoidHom_eq_one",
+              "fullName": "LorentzGroup.restricted_monoidHom_eq_one",
+              "kind": "lemma",
+              "line": 78,
+              "doc": "Every group homomorphism from the restricted Lorentz group to a compact Hausdorff group is trivial. The homomorphism need not be continuous.",
+              "signature": "lemma restricted_monoidHom_eq_one (φ : restricted 3 →* K) : φ = 1"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 13,
+          "file": "Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean",
+          "declarations": [
+            {
+              "text": "restricted_le_ker",
+              "fullName": "LorentzGroup.restricted_le_ker",
+              "kind": "lemma",
+              "line": 86,
+              "doc": "A group homomorphism from the Lorentz group to a compact Hausdorff group sends every element of the restricted Lorentz group to the identity.",
+              "signature": "lemma restricted_le_ker (φ : LorentzGroup 3 →* K) : restricted 3 ≤ φ.ker"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -18458,6 +20324,11 @@
         {
           "index": 5,
           "text": "A. Jaffe, *Lorentz Transformations, Rotations, and Boosts*, https://cdn.ku.edu.tr/cdn/files/amostafazadeh/phys517_518/phys517_2016f/Handouts/A_Jaffi_Lorentz_Group.pdf",
+          "apiMap": null
+        },
+        {
+          "index": 6,
+          "text": "J. von Neumann and E. P. Wigner, *Minimally almost periodic groups*, Annals of Mathematics 41 (1940), 746–750.",
           "apiMap": null
         }
       ],
@@ -18534,6 +20405,32 @@
           "done": true,
           "citations": [
             9
+          ],
+          "alpha": true
+        },
+        {
+          "done": false,
+          "citations": [],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            11
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            12
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            13
           ],
           "alpha": true
         },
@@ -25747,7 +27644,7 @@
               "text": "fourierIntegral",
               "fullName": "WaveVectorSpace.fourierIntegral",
               "kind": "def",
-              "line": 115,
+              "line": 116,
               "doc": "The Fourier integral over `Space`,",
               "signature": "noncomputable def fourierIntegral (f : Space d → E) (k : WaveVectorSpace d) : E"
             },
@@ -25755,7 +27652,7 @@
               "text": "fourierIntegralInv",
               "fullName": "WaveVectorSpace.fourierIntegralInv",
               "kind": "def",
-              "line": 159,
+              "line": 160,
               "doc": "The inverse Fourier integral over `WaveVectorSpace`,",
               "signature": "noncomputable def fourierIntegralInv (g : WaveVectorSpace d → E) (x : Space d) : E"
             }
@@ -25770,7 +27667,7 @@
               "text": "fderiv_fourierIntegral",
               "fullName": "WaveVectorSpace.fderiv_fourierIntegral",
               "kind": "lemma",
-              "line": 285,
+              "line": 286,
               "doc": null,
               "signature": "lemma fderiv_fourierIntegral\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    fderiv ℝ (fourierIntegral a b f)\n      = fourierIntegral a b (fun x ↦ (b * I) • x.dual.smulRight (f x))"
             },
@@ -25778,7 +27675,7 @@
               "text": "fderiv_fourierIntegralInv",
               "fullName": "WaveVectorSpace.fderiv_fourierIntegralInv",
               "kind": "lemma",
-              "line": 296,
+              "line": 297,
               "doc": null,
               "signature": "lemma fderiv_fourierIntegralInv\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable (fun k ↦ ‖k‖ * ‖g k‖)) :\n    fderiv ℝ (fourierIntegralInv a b g)\n      = fourierIntegralInv a b (fun k ↦ -(b * I) • k.dual.smulRight (g k…"
             },
@@ -25786,7 +27683,7 @@
               "text": "deriv_fourierIntegral",
               "fullName": "WaveVectorSpace.deriv_fourierIntegral",
               "kind": "lemma",
-              "line": 331,
+              "line": 332,
               "doc": "The partial derivative of the Fourier transform of `f` along coordinate `i` is the Fourier transform of `x ↦ (b * I * x i) • f x`, provided both integrals exist.",
               "signature": "lemma deriv_fourierIntegral (i : Fin d)\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    ∂[i] (fourierIntegral a b f) = fourierIntegral a b fun x ↦ (b * I * x i) • f x"
             },
@@ -25794,7 +27691,7 @@
               "text": "deriv_fourierIntegralInv",
               "fullName": "WaveVectorSpace.deriv_fourierIntegralInv",
               "kind": "lemma",
-              "line": 342,
+              "line": 343,
               "doc": "The partial derivative of the inverse Fourier transform of `g` along coordinate `i` is the inverse Fourier transform of `k ↦ (-b * I * k i) • g k`, provided both integrals exist.",
               "signature": "lemma deriv_fourierIntegralInv (i : Fin d)\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable fun k ↦ ‖k‖ * ‖g k‖) :\n    ∂[i] (fourierIntegralInv a b g) = fourierIntegralInv a b fun k ↦ -(b * I * k i) • g k"
             },
@@ -25802,7 +27699,7 @@
               "text": "fourierIntegral_fderiv",
               "fullName": "WaveVectorSpace.fourierIntegral_fderiv",
               "kind": "lemma",
-              "line": 308,
+              "line": 309,
               "doc": null,
               "signature": "lemma fourierIntegral_fderiv {f : Space d → E} (hf : Integrable f) (hf' : Differentiable ℝ f)\n    (hf'' : Integrable (fderiv ℝ f)) (k : WaveVectorSpace d) :\n    fourierIntegral a b (fderiv ℝ f) k = -(b * I) • k.dual.smulRight (fourierInteg…"
             },
@@ -25810,7 +27707,7 @@
               "text": "fourierIntegralInv_fderiv",
               "fullName": "WaveVectorSpace.fourierIntegralInv_fderiv",
               "kind": "lemma",
-              "line": 316,
+              "line": 317,
               "doc": null,
               "signature": "lemma fourierIntegralInv_fderiv {g : WaveVectorSpace d → E}\n    (hg : Integrable g) (hg' : Differentiable ℝ g) (hg'' : Integrable (fderiv ℝ g)) (x : Space d) :\n    fourierIntegralInv a b (fderiv ℝ g) x\n      = (b * I) • x.dual.smulRight (f…"
             },
@@ -25818,7 +27715,7 @@
               "text": "fourierIntegral_deriv",
               "fullName": "WaveVectorSpace.fourierIntegral_deriv",
               "kind": "lemma",
-              "line": 355,
+              "line": 356,
               "doc": "The Fourier transform of the partial derivative of `f` along coordinate `i` is `-b * I * kᵢ` times the Fourier transform of `f`.",
               "signature": "lemma fourierIntegral_deriv (i : Fin d) {f : Space d → E}\n    (hf : Integrable f) (hf' : Differentiable ℝ f) (hf'' : Integrable (fderiv ℝ f)) :\n    fourierIntegral a b (∂[i] f) = -(b * I) • coord i • fourierIntegral a b f"
             },
@@ -25826,7 +27723,7 @@
               "text": "fourierIntegralInv_deriv",
               "fullName": "WaveVectorSpace.fourierIntegralInv_deriv",
               "kind": "lemma",
-              "line": 366,
+              "line": 367,
               "doc": "The inverse Fourier transform of the partial derivative of `g` along coordinate `i` is `b * I * xᵢ` times the inverse Fourier transform of `g`.",
               "signature": "lemma fourierIntegralInv_deriv (i : Fin d) {g : WaveVectorSpace d → E}\n    (hg : Integrable g) (hg' : Differentiable ℝ g) (hg'' : Integrable (fderiv ℝ g)) :\n    fourierIntegralInv a b (∂[i] g) = (b * I) • Space.coord i • fourierIntegralInv…"
             }
@@ -25841,7 +27738,7 @@
               "text": "fourierIntegralInv_fourierIntegral_eq",
               "fullName": "WaveVectorSpace.fourierIntegralInv_fourierIntegral_eq",
               "kind": "lemma",
-              "line": 437,
+              "line": 438,
               "doc": "The Fourier inversion formula: `𝓕⁻ (𝓕 f) = f` for a suitably nice function `f : Space d → E`.",
               "signature": "lemma fourierIntegralInv_fourierIntegral_eq [CompleteSpace E] {f : Space d → E}\n    (h : Continuous f) (hf : Integrable f) (hf' : Integrable (fourierIntegral a b f)) :\n    fourierIntegralInv a b (fourierIntegral a b f) = f"
             },
@@ -25849,7 +27746,7 @@
               "text": "fourierIntegral_fourierIntegralInv_eq",
               "fullName": "WaveVectorSpace.fourierIntegral_fourierIntegralInv_eq",
               "kind": "lemma",
-              "line": 480,
+              "line": 481,
               "doc": "The Fourier inversion formula: `𝓕 (𝓕⁻ g) = g` for a suitably nice function `g : WaveVectorSpace d → E`.",
               "signature": "lemma fourierIntegral_fourierIntegralInv_eq [CompleteSpace E] {g : WaveVectorSpace d → E}\n    (h : Continuous g) (hg : Integrable g) (hg' : Integrable (fourierIntegralInv a b g)) :\n    fourierIntegral a b (fourierIntegralInv a b g) = g"
             }
@@ -25864,7 +27761,7 @@
               "text": "differentiable_fourierIntegral",
               "fullName": "WaveVectorSpace.differentiable_fourierIntegral",
               "kind": "lemma",
-              "line": 380,
+              "line": 381,
               "doc": "If both `f` and `‖x‖ * ‖f x‖` are integrable, then the Fourier integral of `f` is differentiable.",
               "signature": "lemma differentiable_fourierIntegral\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    Differentiable ℝ (fourierIntegral a b f)"
             },
@@ -25872,7 +27769,7 @@
               "text": "differentiable_fourierIntegralInv",
               "fullName": "WaveVectorSpace.differentiable_fourierIntegralInv",
               "kind": "lemma",
-              "line": 387,
+              "line": 388,
               "doc": "If both `g` and `‖k‖ * ‖g k‖` are integrable, then the inverse Fourier integral of `g` is differentiable.",
               "signature": "lemma differentiable_fourierIntegralInv\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable fun k ↦ ‖k‖ * ‖g k‖) :\n    Differentiable ℝ (fourierIntegralInv a b g)"
             },
@@ -25880,7 +27777,7 @@
               "text": "contDiff_fourierIntegral",
               "fullName": "WaveVectorSpace.contDiff_fourierIntegral",
               "kind": "lemma",
-              "line": 393,
+              "line": 394,
               "doc": "If `‖x‖^n * ‖f x‖` is integrable for all `n ≤ N`, then the Fourier integral of `f` is `C^N`.",
               "signature": "lemma contDiff_fourierIntegral {f : Space d → E} {N : ℕ∞}\n    (hf : ∀ (n : ℕ), n ≤ N → Integrable (fun x ↦ ‖x‖ ^ n * ‖f x‖)) :\n    ContDiff ℝ N (fourierIntegral a b f)"
             },
@@ -25888,7 +27785,7 @@
               "text": "contDiff_fourierIntegralInv",
               "fullName": "WaveVectorSpace.contDiff_fourierIntegralInv",
               "kind": "lemma",
-              "line": 400,
+              "line": 401,
               "doc": "If `‖k‖^n * ‖g k‖` is integrable for all `n ≤ N`, then the inverse Fourier integral of `g` is `C^N`.",
               "signature": "lemma contDiff_fourierIntegralInv {g : WaveVectorSpace d → E} {N : ℕ∞}\n    (hg : ∀ (n : ℕ), n ≤ N → Integrable (fun k ↦ ‖k‖ ^ n * ‖g k‖)) :\n    ContDiff ℝ N (fourierIntegralInv a b g)"
             }
@@ -30803,7 +32700,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 759,
+      "leanFiles": 765,
       "hasApiMap": false
     },
     {
@@ -31093,7 +32990,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 81,
+      "leanFiles": 85,
       "hasApiMap": false
     },
     {
@@ -31118,7 +33015,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 37,
+      "leanFiles": 41,
       "hasApiMap": false
     },
     {
@@ -31138,12 +33035,12 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace",
-      "leanFiles": 4,
+      "leanFiles": 7,
       "hasApiMap": false
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass",
-      "leanFiles": 3,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
@@ -31423,12 +33320,12 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 52,
+      "leanFiles": 53,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ProbabilisticTheory/Channel",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
@@ -31683,7 +33580,7 @@
     },
     {
       "path": "Physlib/Relativity",
-      "leanFiles": 114,
+      "leanFiles": 115,
       "hasApiMap": false
     },
     {
@@ -31723,7 +33620,7 @@
     },
     {
       "path": "Physlib/Relativity/LorentzGroup",
-      "leanFiles": 11,
+      "leanFiles": 12,
       "hasApiMap": true
     },
     {
@@ -31738,7 +33635,7 @@
     },
     {
       "path": "Physlib/Relativity/LorentzGroup/Restricted",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -32028,7 +33925,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 882,
+      "leanFiles": 888,
       "hasApiMap": false
     },
     {
@@ -33073,7 +34970,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 56,
+      "leanFiles": 62,
       "hasApiMap": false
     },
     {
@@ -33108,7 +35005,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 20,
+      "leanFiles": 26,
       "hasApiMap": false
     },
     {
@@ -33119,6 +35016,16 @@
     {
       "path": "PhyslibAlpha/Relativity/General/Einstein",
       "leanFiles": 4,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Metrics",
+      "leanFiles": 6,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Metrics/Spherical",
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
