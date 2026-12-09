@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "d0fd66544a9d230412656f15c2f90395c37bba67",
+  "revision": "a710980296f52359659be8abd30a2b1b3b254713",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2552,6 +2552,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.General.Einstein",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.General.Ricci",
       "libraries": [
         "PhyslibAlpha"
@@ -3102,6 +3109,7 @@
   "files": [
     "Physlib.lean",
     "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+    "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
     "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
     "Physlib/ClassicalFieldTheory/Local/Variation.lean",
     "Physlib/ClassicalMechanics/Basic.lean",
@@ -4684,14 +4692,21 @@
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
+    "PhyslibAlpha/Relativity/General/CoordinateMetric/Einstein.lean",
+    "PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
     "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
     "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Riemann/Kretschmann.lean",
     "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
     "PhyslibAlpha/Relativity/General/Schwarzschild/IncompressibleSphere.lean",
     "PhyslibAlpha/Relativity/IsLorentzDeriv.lean",

@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "d0fd66544a9d230412656f15c2f90395c37bba67",
-  "generatedAt": "2026-12-07T12:17:24.617Z",
+  "commit": "a710980296f52359659be8abd30a2b1b3b254713",
+  "generatedAt": "2026-12-09T01:24:47.719Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -23,7 +23,7 @@
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Gauge fields are connections on\nprincipal bundles. [TODO] Progress on this API is tracked in a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [18]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Gauge fields are connections on\nprincipal bundles. [TODO] Progress on this API is tracked in a GitHub issue {5}."
             }
           ]
         }
@@ -515,6 +515,45 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 18,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.SU",
+              "fullName": "GlobalGaugeGroup.SU",
+              "kind": "def",
+              "line": 59,
+              "doc": "The global gauge group `SU(n)`, the unitary `n × n` complex matrices of determinant one.",
+              "signature": "def SU (n : ℕ) : GlobalGaugeGroup (Fin n)"
+            },
+            {
+              "text": "GlobalGaugeGroup.mem_SU_iff",
+              "fullName": "GlobalGaugeGroup.mem_SU_iff",
+              "kind": "lemma",
+              "line": 63,
+              "doc": "An invertible matrix lies in `SU(n)` exactly when it is unitary of determinant one.",
+              "signature": "lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SU n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ"
+            },
+            {
+              "text": "GlobalGaugeGroup.SU.star_mul_self_val",
+              "fullName": "GlobalGaugeGroup.SU.star_mul_self_val",
+              "kind": "lemma",
+              "line": 69,
+              "doc": "The elements of `SU(n)` are unitary, `g† g = 1`.",
+              "signature": "lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}\n    (hg : g ∈ (SU n).toSubgroup) : star (g : Matrix (Fin n) (Fin n) ℂ) * g = 1"
+            },
+            {
+              "text": "GlobalGaugeGroup.SU.groupEquiv",
+              "fullName": "GlobalGaugeGroup.SU.groupEquiv",
+              "kind": "def",
+              "line": 80,
+              "doc": "The isomorphism taking each special unitary matrix to the same matrix in `SU(n)`.",
+              "signature": "def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -658,6 +697,13 @@
           "done": true,
           "citations": [
             17
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            18
           ],
           "alpha": true
         },
@@ -24074,7 +24120,7 @@
               "text": "distCurl",
               "fullName": "Space.distCurl",
               "kind": "def",
-              "line": 838,
+              "line": 841,
               "doc": "The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.",
               "signature": "noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →ₗ[ℝ]\n    (Space) →d[ℝ] (EuclideanSpace ℝ (Fin 3)) where"
             }
@@ -30757,22 +30803,22 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 758,
+      "leanFiles": 759,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": true
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -31982,7 +32028,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 875,
+      "leanFiles": 882,
       "hasApiMap": false
     },
     {
@@ -33027,7 +33073,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 49,
+      "leanFiles": 56,
       "hasApiMap": false
     },
     {
@@ -33062,12 +33108,17 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 13,
+      "leanFiles": 20,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Relativity/General/CoordinateMetric",
-      "leanFiles": 7,
+      "leanFiles": 9,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Einstein",
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -33077,7 +33128,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Riemann",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
