@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "7f5e6236f4c26b70d43dd6634fd6f104909884d5",
+  "revision": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2127,7 +2127,8 @@
     {
       "path": "QFT",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -2135,6 +2136,20 @@
       "path": "QFT.AnomalyCancellation",
       "libraries": [
         "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "QFT.ConformalFieldTheory",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "QFT.ConformalFieldTheory.TwistedFermion",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -2562,6 +2577,13 @@
     },
     {
       "path": "Relativity.General.Metrics",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.General.Metrics.Linearized",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -3333,6 +3355,7 @@
     "Physlib/Mathematics/ForMathlib/Trigonometry/Tanh.lean",
     "Physlib/Mathematics/Groups/SO3/Basic.lean",
     "Physlib/Mathematics/Groups/SpecialUnitary/Exponential.lean",
+    "Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean",
     "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Adjoint.lean",
     "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Basic.lean",
     "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Contractions.lean",
@@ -3838,6 +3861,7 @@
     "Physlib/SpaceAndTime/WaveVectorSpace/Derivatives/Basic.lean",
     "Physlib/SpaceAndTime/WaveVectorSpace/DualPairing.lean",
     "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
+    "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean",
     "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
     "Physlib/StatisticalMechanics/BoltzmannConstant.lean",
     "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
@@ -3913,6 +3937,7 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
@@ -4050,6 +4075,7 @@
     "PhyslibAlpha/ClassicalMechanics/MomentMap/Cohomology.lean",
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMass.lean",
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMassCocycle.lean",
+    "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/GaussianKernel.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/Basic.lean",
@@ -4656,6 +4682,9 @@
     "PhyslibAlpha/ProbabilisticTheory/Weight/Basic.lean",
     "PhyslibAlpha/ProbabilisticTheory/Weight/Continuous.lean",
     "PhyslibAlpha/ProbabilisticTheory/Weight/Extension.lean",
+    "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean",
+    "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean",
+    "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/Addition.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/Basic.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/ClebschGordanCircuit.lean",
@@ -4724,6 +4753,9 @@
     "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean",

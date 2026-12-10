@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "7f5e6236f4c26b70d43dd6634fd6f104909884d5",
-  "generatedAt": "2026-12-09T15:36:46.725Z",
+  "commit": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+  "generatedAt": "2026-12-10T17:18:32.176Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -19,11 +19,11 @@
           "subsections": [
             {
               "title": "Geometric formulation",
-              "body": "Geometrically a gauge theory is described in terms of a principal bundle with the gauge group as its fiber, and the gauge field is a connection on this principal bundle. [TODO]"
+              "body": "Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] The gauge\nfield is a connection on the principal bundle. [TODO]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹, the convention of the local formulation below. [26]"
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [18]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Gauge fields are connections on\nprincipal bundles. [TODO] Progress on this API is tracked in a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [18]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
             }
           ]
         }
@@ -554,6 +554,156 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 19,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.GaugeTransform",
+              "fullName": "GlobalGaugeGroup.GaugeTransform",
+              "kind": "structure",
+              "line": 103,
+              "doc": "A gauge transformation of a principal `G`-bundle `P → B`: a continuous, fiber-preserving map of the total space that commutes with the right action of `G`.",
+              "signature": "structure GaugeTransform (G : GlobalGaugeGroup κ) {B : Type*} [TopologicalSpace B]\n    (P : B → Type*) [TopologicalSpace (TotalSpace G.toSubgroup P)]\n    [∀ b, TopologicalSpace (P b)] [FiberBundle G.toSubgroup P]\n    [∀ b, MulAction G.toSu…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 20,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.GaugeTransform.instGroup",
+              "fullName": "GlobalGaugeGroup.GaugeTransform.instGroup",
+              "kind": "instance",
+              "line": 246,
+              "doc": "Gauge transformations of a principal `G`-bundle form a group under composition, with inverses constructed via the adjoint-equivariant map.",
+              "signature": "noncomputable instance instGroup : Group (G.GaugeTransform P) where"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 21,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.TrivialBundle",
+              "fullName": "GlobalGaugeGroup.TrivialBundle",
+              "kind": "abbrev",
+              "line": 320,
+              "doc": "The trivial principal `G`-bundle `SpaceTime d × G` over spacetime, whose fiber over each point is a copy of the global gauge group `G`.",
+              "signature": "abbrev TrivialBundle (G : GlobalGaugeGroup κ) (d : ℕ) : SpaceTime d → Type"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 22,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.TrivialConnection"
+            },
+            {
+              "text": "GlobalGaugeGroup.GaugePotential"
+            },
+            {
+              "text": "GlobalGaugeGroup.TrivialConnection.potentialEquiv",
+              "fullName": "GlobalGaugeGroup.TrivialConnection.potentialEquiv",
+              "kind": "def",
+              "line": 160,
+              "doc": "Smooth connections on the trivial bundle correspond to smooth spacetime potentials.",
+              "signature": "noncomputable def TrivialConnection.potentialEquiv :\n    G.TrivialConnection d ≃ G.GaugePotential d where"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 23,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.GaugeTransform.ofContinuousMap",
+              "fullName": "GlobalGaugeGroup.GaugeTransform.ofContinuousMap",
+              "kind": "def",
+              "line": 330,
+              "doc": "The gauge transformation of the trivial principal bundle determined by a continuous local gauge transformation `U : C(SpaceTime d, G.toSubgroup)`, acting by left multiplication `(x, p) ↦ (x, U x * p)` in each fiber.",
+              "signature": "def ofContinuousMap (U : C(SpaceTime d, G.toSubgroup)) :\n    G.GaugeTransform (G.TrivialBundle d) where"
+            },
+            {
+              "text": "GlobalGaugeGroup.GaugeTransform.trivialEquiv",
+              "fullName": "GlobalGaugeGroup.GaugeTransform.trivialEquiv",
+              "kind": "def",
+              "line": 353,
+              "doc": "The group isomorphism between gauge transformations of the trivial principal bundle over spacetime and continuous local gauge transformations `C(SpaceTime d, G.toSubgroup)`.",
+              "signature": "noncomputable def trivialEquiv :\n    G.GaugeTransform (G.TrivialBundle d) ≃* C(SpaceTime d, G.toSubgroup) where"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 24,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.TrivialConnection.smul_form",
+              "fullName": "GlobalGaugeGroup.TrivialConnection.smul_form",
+              "kind": "lemma",
+              "line": 213,
+              "doc": "Evaluating the transformed connection on the image velocity recovers the original form. This characterizes inverse pullback on the whole bundle, not only on the identity section.",
+              "signature": "lemma TrivialConnection.smul_form (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) (z : TotalSpace G.toSubgroup (G.TrivialBundle d))\n    (v : SpaceTime d) (X : G.lieAlgebra) :\n    (U • c).form (GaugeTransform.ofContinuo…"
+            },
+            {
+              "text": "GlobalGaugeGroup.TrivialConnection.potential_smul",
+              "fullName": "GlobalGaugeGroup.TrivialConnection.potential_smul",
+              "kind": "lemma",
+              "line": 226,
+              "doc": "Restriction to the identity section is equivariant with respect to the gauge action.",
+              "signature": "lemma TrivialConnection.potential_smul (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) :\n    (U • c).potential = U • c.potential"
+            },
+            {
+              "text": "GlobalGaugeGroup.GaugePotential.smul_form",
+              "fullName": "GlobalGaugeGroup.GaugePotential.smul_form",
+              "kind": "lemma",
+              "line": 232,
+              "doc": "In the canonical section a smooth gauge transformation acts by `Ad(U) A - (dU) U⁻¹`.",
+              "signature": "lemma GaugePotential.smul_form (U : G.smoothLocalGaugeTransforms d) (A : G.GaugePotential d)\n    (x v : SpaceTime d) :\n    (U • A).form x v = G.adjoint (U.1 x) (A.form x v) - R[U] x v"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 25,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form",
+              "fullName": "GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form",
+              "kind": "lemma",
+              "line": 253,
+              "doc": "For a unitary gauge group the physics potential `a = −i A` is Hermitian, since `A` takes values in the anti-Hermitian generators.",
+              "signature": "lemma GaugePotential.isHermitian_neg_I_smul_form\n    (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1) (A : G.GaugePotential d)\n    (x v : SpaceTime d) : ((-Complex.I) • (A.form x v : Matrix κ κ ℂ)).IsHermitian"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 26,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form",
+              "fullName": "GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form",
+              "kind": "lemma",
+              "line": 243,
+              "doc": "In the physics convention `a = −i A`, the additive shift is `+i (dU) U⁻¹`. The identity holds in the ambient matrices; `a` is Hermitian when the gauge group is unitary (`GaugePotential.isHermitian_neg_I_smul_form`).",
+              "signature": "lemma GaugePotential.neg_I_smul_smul_form (U : G.smoothLocalGaugeTransforms d)\n    (A : G.GaugePotential d) (x v : SpaceTime d) :\n    (-Complex.I) • ((U • A).form x v : Matrix κ κ ℂ) =\n      ((U.1 x).1 : Matrix κ κ ℂ) * ((-Complex.I) • (A.…"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -585,8 +735,64 @@
       ],
       "requirements": [
         {
+          "done": true,
+          "citations": [
+            19
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            20
+          ],
+          "alpha": true
+        },
+        {
           "done": false,
           "citations": [],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            21
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            22
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            23
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            24
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            25
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            26
+          ],
           "alpha": true
         },
         {
@@ -712,11 +918,6 @@
           "citations": [
             1
           ],
-          "alpha": true
-        },
-        {
-          "done": false,
-          "citations": [],
           "alpha": true
         },
         {
@@ -1870,7 +2071,7 @@
               "text": "kineticEnergy",
               "fullName": "ClassicalMechanics.HarmonicOscillator.kineticEnergy",
               "kind": "def",
-              "line": 196,
+              "line": 200,
               "doc": "The kinetic energy of the harmonic oscillator is $\\frac{1}{2} m ‖\\dot x‖^2$.",
               "signature": "noncomputable def kineticEnergy (xₜ : Time → EuclideanSpace ℝ (Fin 1)) : Time → ℝ"
             }
@@ -1885,7 +2086,7 @@
               "text": "potentialEnergy",
               "fullName": "ClassicalMechanics.HarmonicOscillator.potentialEnergy",
               "kind": "def",
-              "line": 200,
+              "line": 204,
               "doc": "The potential energy of the harmonic oscillator is `1/2 k x ^ 2`",
               "signature": "noncomputable def potentialEnergy (x : EuclideanSpace ℝ (Fin 1)) : ℝ"
             }
@@ -2116,7 +2317,7 @@
             },
             {
               "title": "Hamiltonians and Hamiltonian trajectories",
-              "body": "A Hamiltonian system consists of a phase space and a smooth real-valued Hamiltonian, possibly\ntime-dependent and defined on an open domain. [18] The phase space describes kinematics; choosing the\nHamiltonian specifies dynamics through the symplectic form {2}{6}. [TODO] In coordinates, curves\np(t) and q(t) satisfy Hamilton's equations q̇ = ∇ₚH and ṗ = −∇qH exactly when the Hamilton\nequation operator vanishes. [3] The symplectic definition of Hamiltonian trajectories agrees with\nthese coordinate equations. [TODO] For a smooth Hamiltonian and a smooth phase-space curve, the\nvariational gradient of the action ∫ (⟨p, q̇⟩ − H(t, p, q)) dt is that operator. [4]\n\nFor a finite-dimensional real normed configuration space E, an open domain U in E* × E and a\nsmooth Hamiltonian H on Time × U determine a Hamiltonian system on U with the canonical symplectic\nform; E* denotes the continuous dual, containing the momenta {6}. [TODO]\n\nTaking E = ℝ, positive mass m and spring constant k gives the harmonic-oscillator Hamiltonian\nH(p, q) = p²/(2m) + k q²/2, which is smooth on the whole phase space. [12] Taking E = ℝ³, positive\nmass m and a radial potential V smooth at positive radii gives the central-force Hamiltonian\nH(p, q) = ‖p‖²/(2m) + V(‖q‖), smooth on the open domain U = {(p, q) | q ≠ 0}. [14] Using the\nEuclidean inner product to identify momenta with vectors, both are Hamiltonian systems obtained\nby the preceding construction. [TODO]\n\nThe Legendre map sends a velocity v to its conjugate momentum p = ∂L/∂v. If this map has a smooth\ninverse over time and configuration space, the Hamiltonian H(t, p, q) = p(v) − L(t, q, v), with\nv recovered from (t, p, q), gives the equivalent Hamiltonian description of a Lagrangian system\n{5}{6}. [TODO]"
+              "body": "A Hamiltonian system consists of a phase space and a smooth real-valued Hamiltonian, possibly\ntime-dependent and defined on an open domain. [18] The phase space describes kinematics; choosing the\nHamiltonian specifies dynamics through the symplectic form {2}{6}. [TODO] In coordinates, curves\np(t) and q(t) satisfy Hamilton's equations q̇ = ∇ₚH and ṗ = −∇qH exactly when the Hamilton\nequation operator vanishes. [3] The symplectic definition of Hamiltonian trajectories agrees with\nthese coordinate equations. [TODO] For a smooth Hamiltonian and a smooth phase-space curve, the\nvariational gradient of the action ∫ (⟨p, q̇⟩ − H(t, p, q)) dt is that operator. [4]\n\nFor a finite-dimensional real normed configuration space E, an open domain U in E* × E and a\nsmooth Hamiltonian H on Time × U determine a Hamiltonian system on U with the canonical symplectic\nform; E* denotes the continuous dual, containing the momenta {6}. [TODO]\n\nTaking E = ℝ, positive mass m and spring constant k gives the harmonic-oscillator Hamiltonian\nH(p, q) = p²/(2m) + k q²/2, which is smooth on the whole phase space. [12] Taking E = ℝ³, positive\nmass m and a radial potential V smooth at positive radii gives the central-force Hamiltonian\nH(p, q) = ‖p‖²/(2m) + V(‖q‖), smooth on the open domain U = {(p, q) | q ≠ 0}. [14] Using the\nEuclidean inner product to identify momenta with vectors, both are Hamiltonian systems obtained\nby the preceding construction. [19][22]\n\nThe Legendre map sends a velocity v to its conjugate momentum p = ∂L/∂v. If this map has a smooth\ninverse over time and configuration space, the Hamiltonian H(t, p, q) = p(v) − L(t, q, v), with\nv recovered from (t, p, q), gives the equivalent Hamiltonian description of a Lagrangian system\n{5}{6}. [TODO]"
             },
             {
               "title": "Poisson brackets and observable evolution",
@@ -2407,7 +2608,7 @@
               "text": "toCanonicalMomentum_eq",
               "fullName": "ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum_eq",
               "kind": "lemma",
-              "line": 622,
+              "line": 626,
               "doc": null,
               "signature": "lemma toCanonicalMomentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (v : EuclideanSpace ℝ (Fin 1)) :\n    toCanonicalMomentum S t x v = S.m • v"
             },
@@ -2415,7 +2616,7 @@
               "text": "hamiltonian_eq",
               "fullName": "ClassicalMechanics.HarmonicOscillator.hamiltonian_eq",
               "kind": "lemma",
-              "line": 652,
+              "line": 656,
               "doc": null,
               "signature": "lemma hamiltonian_eq :\n    hamiltonian S = fun _ p x => (1 / (2 : ℝ)) * (1 / S.m) * ⟪p, p⟫_ℝ +\n      (1 / (2 : ℝ)) * S.k * ⟪x, x⟫_ℝ"
             },
@@ -2423,7 +2624,7 @@
               "text": "hamiltonian_contDiff",
               "fullName": "ClassicalMechanics.HarmonicOscillator.hamiltonian_contDiff",
               "kind": "lemma",
-              "line": 670,
+              "line": 674,
               "doc": null,
               "signature": "lemma hamiltonian_contDiff (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.hamiltonian"
             },
@@ -2431,7 +2632,7 @@
               "text": "equationOfMotion_tfae",
               "fullName": "ClassicalMechanics.HarmonicOscillator.equationOfMotion_tfae",
               "kind": "lemma",
-              "line": 769,
+              "line": 816,
               "doc": null,
               "signature": "lemma equationOfMotion_tfae (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    List.TFAE [S.EquationOfMotion xₜ,\n      (∀ t, S.m • ∂ₜ (∂ₜ xₜ) t = force S (xₜ t)),\n      hamiltonEqOp S (fun t => S.toCanonicalMomentum t (xₜ …"
             }
@@ -2716,6 +2917,21 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 22,
+          "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean",
+          "declarations": [
+            {
+              "text": "HarmonicOscillator.toHamiltonianSystem",
+              "fullName": "ClassicalMechanics.HarmonicOscillator.toHamiltonianSystem",
+              "kind": "def",
+              "line": 782,
+              "doc": "The harmonic oscillator as a Hamiltonian system, defined on the whole phase space.",
+              "signature": "noncomputable def toHamiltonianSystem :\n    HamiltonianSystem 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ⟨EuclideanSpace ℝ (Fin 1)⟩"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -2835,8 +3051,11 @@
           "alpha": true
         },
         {
-          "done": false,
-          "citations": [],
+          "done": true,
+          "citations": [
+            19,
+            22
+          ],
           "alpha": true
         },
         {
@@ -6076,7 +6295,7 @@
             },
             {
               "title": "Hubble and deceleration parameters",
-              "body": "The Hubble parameter H = ∂ₜ a / a is a function of the scale factor and cosmic time, and is\nnonzero wherever the scale factor and its derivative both are. [9] The deceleration parameter is\nq = −(∂ₜ ∂ₜ a) a / (∂ₜ a)². The derivative ∂ₜ H obeys the quotient-rule formula, q equals\n−(1 + (∂ₜ H) / H²) and ∂ₜ H equals −H² (1 + q), and ∂ₜ H < 0 holds exactly when q > −1, both\npointwise and in existential form. [10]"
+              "body": "The Hubble parameter H = ∂ₜ a / a is a function of the scale factor and cosmic time, and is\nnonzero wherever the scale factor and its derivative both are. [9] The present time t₀ of a\nmodel is an instant in its interval, a datum of the model rather than a free instant, and the\nHubble constant H₀ is the Hubble parameter at t₀, nonzero when the scale factor has nonzero\nderivative there. [9] The deceleration parameter is\nq = −(∂ₜ ∂ₜ a) a / (∂ₜ a)². The derivative ∂ₜ H obeys the quotient-rule formula, q equals\n−(1 + (∂ₜ H) / H²) and ∂ₜ H equals −H² (1 + q), and ∂ₜ H < 0 holds exactly when q > −1, both\npointwise and in existential form. [10]"
             },
             {
               "title": "Matter content",
@@ -6096,7 +6315,7 @@
             },
             {
               "title": "Distances, redshift and horizons",
-              "body": "The distances are defined for an FLRW model, at the times of its interval. The comoving distance\nof a source emitting at t and observed at t₀ is χ = c ∫ dτ / a from t to t₀, so that\n∂ₜ χ = −c / a. The redshift is 1 + z = a(t₀) / a(t), with ∂ₜ z = −(1 + z) H, and ∂ₜ a = a H;\ncombining the two, ∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z, the change of variables dχ = c dz / H for\na(t₀) = 1. The proper distance D = a χ obeys the Hubble–Lemaître law ∂ₜ D = H D, and the recession\nvelocity ∂ₜ D equals c exactly at the Hubble radius R_H = c / H. [28] The transverse comoving\ndistance r(χ) is the profile of the spatial geometry of the model. With K its curvature parameter\nand curvature radius 1 / √|K|, it is (1 / √K) sin(√K χ), χ or (1 / √(−K)) sinh(√(−K) χ) for\npositive, zero or negative K. The particle and event horizons at t integrate c / a over the times\nof the interval before and after t, and the particle horizon of the Einstein–de Sitter model is\n3 c t₀^(2/3) t^(1/3). [29]\n\nThe energy of a photon scales as E ∝ 1 / a along its null geodesic, and the comoving distance is\nthe integral χ = c ∫ dz / H(z) in the redshift for a(t₀) = 1. [TODO]"
+              "body": "The distances are defined for an FLRW model, at the times of its interval. The comoving distance\nof a source emitting at t and observed at t₀ is χ = c ∫ dτ / a from t to t₀, so that\n∂ₜ χ = −c / a. The redshift is 1 + z = a(t₀) / a(t), with ∂ₜ z = −(1 + z) H, and ∂ₜ a = a H;\ncombining the two, ∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z, the change of variables dχ = c dz / H for\na(t₀) = 1. The proper distance D = a χ obeys the Hubble–Lemaître law ∂ₜ D = H D, and the recession\nvelocity ∂ₜ D equals c exactly at the Hubble radius R_H = c / H, which is positive when H > 0\nand satisfies H R_H = c. [28] The transverse comoving\ndistance r(χ) is the profile of the spatial geometry of the model. With K its curvature parameter\nand curvature radius 1 / √|K|, it is (1 / √K) sin(√K χ), χ or (1 / √(−K)) sinh(√(−K) χ) for\npositive, zero or negative K. The particle and event horizons at t integrate c / a over the times\nof the interval before and after t, and the particle horizon of the Einstein–de Sitter model is\n3 c t₀^(2/3) t^(1/3). [29]\n\nThe energy of a photon scales as E ∝ 1 / a along its null geodesic, and the comoving distance is\nthe integral χ = c ∫ dz / H(z) in the redshift for a(t₀) = 1. [TODO]"
             }
           ]
         }
@@ -6110,7 +6329,7 @@
               "text": "SpatialGeometry",
               "fullName": "Cosmology.SpatialGeometry",
               "kind": "inductive",
-              "line": 37,
+              "line": 38,
               "doc": "The inductive type with three constructors: - `Spherical (k : ℝ)` - `Flat` - `Saddle (k : ℝ)`",
               "signature": "inductive SpatialGeometry : Type where\n  | Spherical (k : ℝ) (h : k < 0)\n  | Flat\n  | Saddle (k : ℝ) (h : k > 0)"
             },
@@ -6118,7 +6337,7 @@
               "text": "SpatialGeometry.S",
               "fullName": "Cosmology.SpatialGeometry.S",
               "kind": "def",
-              "line": 49,
+              "line": 50,
               "doc": "For `s` corresponding to - `Spherical k`, `S s r = k * sin (r / k)` - `Flat`, `S s r = r`, - `Saddle k`, `S s r = k * sinh (r / k)`.",
               "signature": "noncomputable def S (s : SpatialGeometry) : ℝ → ℝ"
             }
@@ -6133,7 +6352,7 @@
               "text": "limit_S_sphere",
               "fullName": "Cosmology.SpatialGeometry.limit_S_sphere",
               "kind": "lemma",
-              "line": 87,
+              "line": 88,
               "doc": null,
               "signature": "lemma limit_S_sphere(r : ℝ) :\n    Tendsto (fun k : ℝ => k * Real.sin (r / k)) atTop (𝓝 r)"
             },
@@ -6141,7 +6360,7 @@
               "text": "limit_S_saddle",
               "fullName": "Cosmology.SpatialGeometry.limit_S_saddle",
               "kind": "lemma",
-              "line": 68,
+              "line": 69,
               "doc": null,
               "signature": "lemma limit_S_saddle (r : ℝ) :\n    Tendsto (fun k : ℝ => k * Real.sinh (r / k)) atTop (𝓝 r)"
             },
@@ -6149,7 +6368,7 @@
               "text": "tendsto_sin_rx_over_x",
               "fullName": "Cosmology.SpatialGeometry.tendsto_sin_rx_over_x",
               "kind": "lemma",
-              "line": 82,
+              "line": 83,
               "doc": "First, show that limit of `sin(r * x) / x` is r at the limit x goes to zero. Then the next theorem will address the rewrite using Filter.Tendsto.comp",
               "signature": "lemma tendsto_sin_rx_over_x (r : ℝ) :\n    Tendsto (fun x : ℝ => Real.sin (r * x) / x) (𝓝[≠] 0) (𝓝 r)"
             },
@@ -6157,7 +6376,7 @@
               "text": "tendsto_sinh_rx_over_x",
               "fullName": "Cosmology.SpatialGeometry.tendsto_sinh_rx_over_x",
               "kind": "lemma",
-              "line": 63,
+              "line": 64,
               "doc": "First, show that limit of `sinh(r * x) / x` is r at the limit x goes to zero. Then the next theorem will address the rewrite using Filter.Tendsto.comp",
               "signature": "lemma tendsto_sinh_rx_over_x (r : ℝ) :\n    Tendsto (fun x : ℝ => Real.sinh (r * x) / x) (𝓝[≠] 0) (𝓝 r)"
             },
@@ -6165,7 +6384,7 @@
               "text": "mul_sin_as_div",
               "fullName": "Cosmology.SpatialGeometry.mul_sin_as_div",
               "kind": "lemma",
-              "line": 77,
+              "line": 78,
               "doc": "The limit of `S (Sphere k) r` as `k → ∞` is equal to `S (Flat) r`. First show that `k * sinh(r / k) = sin(r / k) / (1 / k)` pointwise.",
               "signature": "lemma mul_sin_as_div (r k : ℝ) :\n    k * Real.sin (r / k) = Real.sin (r / k) / (1 / k)"
             },
@@ -6173,7 +6392,7 @@
               "text": "mul_sinh_as_div",
               "fullName": "Cosmology.SpatialGeometry.mul_sinh_as_div",
               "kind": "lemma",
-              "line": 58,
+              "line": 59,
               "doc": "The limit of `S (Saddle k) r` as `k → ∞` is equal to `S (Flat) r`. First show that `k * sinh(r / k) = sinh(r / k) / (1 / k)` pointwise.",
               "signature": "lemma mul_sinh_as_div (r k : ℝ) :\n    k * Real.sinh (r / k) = Real.sinh (r / k) / (1 / k)"
             }
@@ -6188,7 +6407,7 @@
               "text": "FLRW",
               "fullName": "Cosmology.FLRW",
               "kind": "structure",
-              "line": 128,
+              "line": 129,
               "doc": "An FLRW model: the scale factor `a` of the Friedmann-Lemaître-Robertson-Walker metric on an open interval `I` of cosmic time, positive and twice differentiable on `I`, together with the geometry of the spatial slices. The values of `a` outside `I` carry no meaning. The interval lets a model begin at a Big Bang, as the Milne model `FLRW.milne` does on `I = {t | 0 < t.val}`.",
               "signature": "structure FLRW where\n  I : Set Time\n  isOpen_I : IsOpen I\n  ordConnected_I : I.OrdConnected\n  a : Time → ℝ\n  a_pos : ∀ t ∈ I, 0 < a t\n  differentiableOn_a : DifferentiableOn ℝ a I\n  differentiableOn_deriv_a : DifferentiableOn ℝ (∂ₜ a) I\n  …"
             },
@@ -6196,7 +6415,7 @@
               "text": "FLRW.a_ne_zero",
               "fullName": "Cosmology.FLRW.a_ne_zero",
               "kind": "lemma",
-              "line": 183,
+              "line": 196,
               "doc": null,
               "signature": "lemma a_ne_zero {t : Time} (ht : t ∈ U.I) : U.a t ≠ 0"
             },
@@ -6204,7 +6423,7 @@
               "text": "FLRW.differentiableAt_a",
               "fullName": "Cosmology.FLRW.differentiableAt_a",
               "kind": "lemma",
-              "line": 185,
+              "line": 198,
               "doc": null,
               "signature": "lemma differentiableAt_a {t : Time} (ht : t ∈ U.I) : DifferentiableAt ℝ U.a t"
             },
@@ -6212,7 +6431,7 @@
               "text": "FLRW.differentiableAt_deriv_a",
               "fullName": "Cosmology.FLRW.differentiableAt_deriv_a",
               "kind": "lemma",
-              "line": 188,
+              "line": 201,
               "doc": null,
               "signature": "lemma differentiableAt_deriv_a {t : Time} (ht : t ∈ U.I) : DifferentiableAt ℝ (∂ₜ U.a) t"
             },
@@ -6220,7 +6439,7 @@
               "text": "SpatialGeometry.curvature",
               "fullName": "Cosmology.SpatialGeometry.curvature",
               "kind": "def",
-              "line": 101,
+              "line": 102,
               "doc": "The curvature parameter of the spatial geometry, the constant `k` of the first-order Friedmann equation `FLRW.FriedmannEquation.FirstOrderFriedmann`: - `1 / k ^ 2` for `Spherical k`, whose profile `S` is that of a sphere of radius `|k|`, - `0` for `Flat`, - `-1 / k ^ 2` for `Saddle k`, whose profile `S` is that of a hyperbolic space of curvature radius `|k|`.",
               "signature": "noncomputable def curvature : SpatialGeometry → ℝ\n  | Spherical k _ => 1 / k ^ 2\n  | Flat => 0\n  | Saddle k _ => -1 / k ^ 2"
             },
@@ -6228,7 +6447,7 @@
               "text": "SpatialGeometry.curvature_flat",
               "fullName": "Cosmology.SpatialGeometry.curvature_flat",
               "kind": "lemma",
-              "line": 107,
+              "line": 108,
               "doc": null,
               "signature": "lemma curvature_flat : Flat.curvature = 0"
             },
@@ -6236,7 +6455,7 @@
               "text": "SpatialGeometry.curvature_spherical_pos",
               "fullName": "Cosmology.SpatialGeometry.curvature_spherical_pos",
               "kind": "lemma",
-              "line": 110,
+              "line": 111,
               "doc": "The spherical geometry has a positive curvature parameter.",
               "signature": "lemma curvature_spherical_pos (k : ℝ) (h : k < 0) : 0 < (Spherical k h).curvature"
             },
@@ -6244,7 +6463,7 @@
               "text": "SpatialGeometry.curvature_saddle_neg",
               "fullName": "Cosmology.SpatialGeometry.curvature_saddle_neg",
               "kind": "lemma",
-              "line": 116,
+              "line": 117,
               "doc": "The saddle geometry has a negative curvature parameter.",
               "signature": "lemma curvature_saddle_neg (k : ℝ) (h : k > 0) : (Saddle k h).curvature < 0"
             }
@@ -6259,7 +6478,7 @@
               "text": "CosmicFluid",
               "fullName": "Cosmology.CosmicFluid",
               "kind": "structure",
-              "line": 150,
+              "line": 163,
               "doc": "The cosmic fluid filling an FLRW model, described by its total energy density `ρ` and its pressure `p`, both functions of cosmic time, as in the first- and second-order Friedmann equations `FLRW.FriedmannEquation.FirstOrderFriedmann` and `FLRW.FriedmannEquation.SecondOrderFriedmann`.",
               "signature": "structure CosmicFluid where\n  ρ : Time → ℝ\n  p : Time → ℝ"
             },
@@ -6267,7 +6486,7 @@
               "text": "CosmicFluid.empty",
               "fullName": "Cosmology.CosmicFluid.empty",
               "kind": "def",
-              "line": 157,
+              "line": 170,
               "doc": "The empty cosmic fluid, with zero energy density and zero pressure at all times.",
               "signature": "def CosmicFluid.empty : CosmicFluid"
             },
@@ -6275,7 +6494,7 @@
               "text": "FLRW.FriedmannSolution",
               "fullName": "Cosmology.FLRW.FriedmannSolution",
               "kind": "structure",
-              "line": 438,
+              "line": 461,
               "doc": "The proposition that the FLRW model `U` filled with the cosmic fluid `F` solves the Friedmann equations: the first- and second-order Friedmann equations, with cosmological constant `Λ`, Newton's constant `G` and speed of light `c`, hold at every time of the interval `U.I`, the curvature parameter being the one of the spatial geometry. The continuity equation of the fluid is not part of it: it f…",
               "signature": "structure FriedmannSolution (U : FLRW) (F : CosmicFluid) (Λ G : ℝ) (c : SpeedOfLight) : Prop where\n  firstOrder : ∀ t ∈ U.I, FirstOrderFriedmann U.a F.ρ U.geometry.curvature Λ G c t\n  secondOrder : ∀ t ∈ U.I, SecondOrderFriedmann U.a F.ρ F…"
             }
@@ -6351,7 +6570,7 @@
               "text": "FirstOrderFriedmann",
               "fullName": "Cosmology.FLRW.FriedmannEquation.FirstOrderFriedmann",
               "kind": "def",
-              "line": 310,
+              "line": 323,
               "doc": "The first-order Friedmann equation.",
               "signature": "def FirstOrderFriedmann (a ρ : Time → ℝ) (k Λ G : ℝ) (c : SpeedOfLight) (t : Time) : Prop"
             },
@@ -6359,7 +6578,7 @@
               "text": "SecondOrderFriedmann",
               "fullName": "Cosmology.FLRW.FriedmannEquation.SecondOrderFriedmann",
               "kind": "def",
-              "line": 333,
+              "line": 346,
               "doc": "The second-order Friedmann equation. Note: Other sources may call this the Raychaudhuri equation. We choose not to use that terminology to avoid the Raychaudhuri equation related to describing congruences of geodesics in general relativity. - `a : Time → ℝ` is the FLRW scale factor as a function of cosmic time `t`. - `ρ : Time → ℝ` is the total energy density as a function of cosmic time `t`. -…",
               "signature": "def SecondOrderFriedmann (a ρ p : Time → ℝ) (Λ G : ℝ) (c : SpeedOfLight) (t : Time) : Prop"
             }
@@ -6374,7 +6593,7 @@
               "text": "hubbleConstant",
               "fullName": "Cosmology.FLRW.FriedmannEquation.hubbleConstant",
               "kind": "def",
-              "line": 344,
+              "line": 357,
               "doc": "The hubble constant defined in terms of the scale factor as `(dₜ a) / a`.",
               "signature": "noncomputable def hubbleConstant (a : Time → ℝ) (t : Time) : ℝ"
             },
@@ -6382,9 +6601,33 @@
               "text": "hubbleConstant_ne_zero",
               "fullName": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_ne_zero",
               "kind": "lemma",
-              "line": 348,
+              "line": 361,
               "doc": "The Hubble constant is nonzero whenever `∂ₜ a t` and `a t` are both nonzero.",
               "signature": "lemma hubbleConstant_ne_zero {a : Time → ℝ} {t : Time}\n    (hd_az : ∂ₜ a t ≠ 0) (haz : a t ≠ 0) :\n    hubbleConstant a t ≠ 0"
+            },
+            {
+              "text": "PresentTime",
+              "fullName": "Cosmology.PresentTime",
+              "kind": "structure",
+              "line": 151,
+              "doc": "The present time `t₀` of an FLRW model `U`: an instant in the interval `U.I` of the model at which present-day values such as the Hubble constant `H₀` are taken. Cosmic time has no distinguished instant, so the present is a datum of the model, and it depends on the model: at the same `H₀` the age of the universe differs between models.",
+              "signature": "structure PresentTime (U : FLRW) where\n  toTime : Time\n  mem : toTime ∈ U.I"
+            },
+            {
+              "text": "presentHubbleParameter",
+              "fullName": "Cosmology.FLRW.FriedmannEquation.presentHubbleParameter",
+              "kind": "def",
+              "line": 369,
+              "doc": "The Hubble constant `H₀ = H(t₀)`: the Hubble parameter of the model `U` at its present time `t₀`. The function `hubbleConstant` is the time-dependent Hubble parameter `H(t)`; `presentHubbleParameter U t₀` is the number `H₀`.",
+              "signature": "noncomputable def presentHubbleParameter (U : FLRW) (t₀ : PresentTime U) : ℝ"
+            },
+            {
+              "text": "presentHubbleParameter_ne_zero",
+              "fullName": "Cosmology.FLRW.FriedmannEquation.presentHubbleParameter_ne_zero",
+              "kind": "lemma",
+              "line": 374,
+              "doc": "The Hubble constant `H₀` is nonzero when the scale factor has nonzero derivative at the present time.",
+              "signature": "lemma presentHubbleParameter_ne_zero (U : FLRW) (t₀ : PresentTime U) (hd : ∂ₜ U.a t₀ ≠ 0) :\n    presentHubbleParameter U t₀ ≠ 0"
             }
           ],
           "exists": true
@@ -6397,7 +6640,7 @@
               "text": "decelerationParameter",
               "fullName": "Cosmology.FLRW.FriedmannEquation.decelerationParameter",
               "kind": "def",
-              "line": 368,
+              "line": 391,
               "doc": "The deceleration parameter defined in terms of the scale factor as `- (dₜdₜ a) a / (dₜ a)^2`.",
               "signature": "noncomputable def decelerationParameter (a : Time → ℝ) (t : Time) : ℝ"
             },
@@ -6405,7 +6648,7 @@
               "text": "deriv_hubbleConstant",
               "fullName": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant",
               "kind": "lemma",
-              "line": 373,
+              "line": 396,
               "doc": "Quotient-rule expression for the time derivative of the Hubble constant: `dₜ H = (a'' a - (a')^2) / a^2`.",
               "signature": "lemma deriv_hubbleConstant {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) :\n    ∂ₜ (hubbleConstant a) t =\n      (∂ₜ (∂ₜ a) t * a t - (∂ₜ a t) ^ 2) / (a t) ^ 2"
             },
@@ -6413,7 +6656,7 @@
               "text": "decelerationParameter_eq_one_plus_hubbleConstant",
               "fullName": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_eq_one_plus_hubbleConstant",
               "kind": "lemma",
-              "line": 383,
+              "line": 406,
               "doc": "The deceleration parameter is equal to `- (1 + (dₜ H)/H^2)`.",
               "signature": "lemma decelerationParameter_eq_one_plus_hubbleConstant\n    {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) (hd_az : ∂ₜ a t ≠ 0) :\n    decelerationParameter a t =\n      -(…"
             },
@@ -6421,7 +6664,7 @@
               "text": "deriv_hubbleConstant_eq_neg_sq_mul",
               "fullName": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant_eq_neg_sq_mul",
               "kind": "lemma",
-              "line": 394,
+              "line": 417,
               "doc": "The time derivative of the Hubble constant equals `-H² (1 + q)`.",
               "signature": "lemma deriv_hubbleConstant_eq_neg_sq_mul\n    {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) (hd_az : ∂ₜ a t ≠ 0) :\n    ∂ₜ (hubbleConstant a) t =\n      -(hubbleConstant a…"
             },
@@ -6429,7 +6672,7 @@
               "text": "deriv_hubbleConstant_neg_iff",
               "fullName": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant_neg_iff",
               "kind": "lemma",
-              "line": 406,
+              "line": 429,
               "doc": "Pointwise: `∂ₜ H t < 0` iff `-1 < q t` (assuming `a` is twice differentiable at `t` and both `a t` and `∂ₜ a t` are nonzero).",
               "signature": "lemma deriv_hubbleConstant_neg_iff\n    {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) (hd_az : ∂ₜ a t ≠ 0) :\n    ∂ₜ (hubbleConstant a) t < 0 ↔ -1 < decelerationParameter…"
             },
@@ -6437,7 +6680,7 @@
               "text": "exists_deriv_hubbleConstant_neg_iff",
               "fullName": "Cosmology.FLRW.FriedmannEquation.exists_deriv_hubbleConstant_neg_iff",
               "kind": "lemma",
-              "line": 419,
+              "line": 442,
               "doc": "There exists a time at which `∂ₜ H < 0` iff there exists a time with `q > -1`.",
               "signature": "lemma exists_deriv_hubbleConstant_neg_iff\n    {a : Time → ℝ}\n    (ha : ∀ t, DifferentiableAt ℝ a t) (hd_a : ∀ t, DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : ∀ t, a t ≠ 0) (hd_az : ∀ t, ∂ₜ a t ≠ 0) :\n    (∃ t, ∂ₜ (hubbleConstant a) t < 0) ↔ (∃ …"
             }
@@ -6757,7 +7000,7 @@
               "text": "FLRW.FriedmannEquation.cosmologicalConstantDensity",
               "fullName": "Cosmology.FLRW.FriedmannEquation.cosmologicalConstantDensity",
               "kind": "def",
-              "line": 160,
+              "line": 173,
               "doc": "The density `ρ_Λ = Λ c² / (8 π G)` associated with the cosmological constant.",
               "signature": "noncomputable def FLRW.FriedmannEquation.cosmologicalConstantDensity (Λ G : ℝ)\n    (c : SpeedOfLight) : ℝ"
             },
@@ -6765,7 +7008,7 @@
               "text": "FLRW.FriedmannEquation.cosmologicalConstantPressure",
               "fullName": "Cosmology.FLRW.FriedmannEquation.cosmologicalConstantPressure",
               "kind": "def",
-              "line": 165,
+              "line": 178,
               "doc": "The pressure `p_Λ = - ρ_Λ c²` associated with the cosmological constant.",
               "signature": "noncomputable def FLRW.FriedmannEquation.cosmologicalConstantPressure (Λ G : ℝ)\n    (c : SpeedOfLight) : ℝ"
             },
@@ -6773,7 +7016,7 @@
               "text": "CosmicFluid.addCosmologicalConstant",
               "fullName": "Cosmology.CosmicFluid.addCosmologicalConstant",
               "kind": "def",
-              "line": 170,
+              "line": 183,
               "doc": "The cosmic fluid `F` with the cosmological constant folded in as a fluid.",
               "signature": "noncomputable def CosmicFluid.addCosmologicalConstant (F : CosmicFluid) (Λ G : ℝ)\n    (c : SpeedOfLight) : CosmicFluid"
             }
@@ -6905,7 +7148,7 @@
               "text": "FLRW.mk_mem_I_of_mem_Icc",
               "fullName": "Cosmology.FLRW.mk_mem_I_of_mem_Icc",
               "kind": "lemma",
-              "line": 206,
+              "line": 219,
               "doc": "The times between two times of the interval `U.I` of an FLRW model are in `U.I`.",
               "signature": "lemma mk_mem_I_of_mem_Icc (U : FLRW) {σ τ x : ℝ} (hσ : (⟨σ⟩ : Time) ∈ U.I)\n    (hτ : (⟨τ⟩ : Time) ∈ U.I) (hx : x ∈ Set.Icc σ τ) : (⟨x⟩ : Time) ∈ U.I"
             },
@@ -6913,7 +7156,7 @@
               "text": "FLRW.continuousOn_deriv_scaleFactor_mk",
               "fullName": "Cosmology.FLRW.continuousOn_deriv_scaleFactor_mk",
               "kind": "lemma",
-              "line": 212,
+              "line": 225,
               "doc": "Along the time coordinate, the derivative of the scale factor is continuous on any segment of the interval `U.I`.",
               "signature": "lemma continuousOn_deriv_scaleFactor_mk (U : FLRW) {σ τ : ℝ} (hσ : (⟨σ⟩ : Time) ∈ U.I)\n    (hτ : (⟨τ⟩ : Time) ∈ U.I) : ContinuousOn (fun x : ℝ => ∂ₜ U.a ⟨x⟩) (Set.Icc σ τ)"
             },
@@ -6921,7 +7164,7 @@
               "text": "FLRW.scaleFactor_le_tangent",
               "fullName": "Cosmology.FLRW.scaleFactor_le_tangent",
               "kind": "lemma",
-              "line": 221,
+              "line": 234,
               "doc": "If the scale factor decelerates on the interval (`∂ₜ ∂ₜ a ≤ 0` on `U.I`), it lies below its tangent line at any time `t₀` of `U.I`: `a t ≤ a t₀ + ∂ₜ a t₀ (t - t₀)` for `t ∈ U.I`. The derivative is antitone on the segment between `t` and `t₀`, which lies in `U.I`, and the mean value inequality concludes.",
               "signature": "lemma scaleFactor_le_tangent (U : FLRW) (hdec : ∀ s ∈ U.I, ∂ₜ (∂ₜ U.a) s ≤ 0) {t₀ t : Time}\n    (ht₀ : t₀ ∈ U.I) (ht : t ∈ U.I) : U.a t ≤ U.a t₀ + ∂ₜ U.a t₀ * (t.val - t₀.val)"
             },
@@ -6929,7 +7172,7 @@
               "text": "FLRW.lt_of_mem_I_of_decelerating",
               "fullName": "Cosmology.FLRW.lt_of_mem_I_of_decelerating",
               "kind": "lemma",
-              "line": 268,
+              "line": 281,
               "doc": "The Big-Bang bound for an FLRW model: if the scale factor decelerates on `U.I` and the model expands at `t₀ ∈ U.I`, every time of `U.I` is later than `t₀ - a t₀ / ∂ₜ a t₀`. Earlier, the tangent line, and hence the scale factor, would be non-positive.",
               "signature": "lemma lt_of_mem_I_of_decelerating (U : FLRW) (hdec : ∀ s ∈ U.I, ∂ₜ (∂ₜ U.a) s ≤ 0)\n    {t₀ : Time} (ht₀ : t₀ ∈ U.I) (h0 : 0 < ∂ₜ U.a t₀) {t : Time} (ht : t ∈ U.I) :\n    t₀.val - U.a t₀ / ∂ₜ U.a t₀ < t.val"
             },
@@ -6937,7 +7180,7 @@
               "text": "FLRW.bddBelow_I_of_decelerating",
               "fullName": "Cosmology.FLRW.bddBelow_I_of_decelerating",
               "kind": "lemma",
-              "line": 283,
+              "line": 296,
               "doc": "Hence the interval of an FLRW model that decelerates on `U.I` and expands at one of its times is bounded below.",
               "signature": "lemma bddBelow_I_of_decelerating (U : FLRW) (hdec : ∀ s ∈ U.I, ∂ₜ (∂ₜ U.a) s ≤ 0) {t₀ : Time}\n    (ht₀ : t₀ ∈ U.I) (h0 : 0 < ∂ₜ U.a t₀) : BddBelow U.I"
             }
@@ -7091,7 +7334,7 @@
               "text": "FLRW.comovingDistance",
               "fullName": "Cosmology.FLRW.comovingDistance",
               "kind": "def",
-              "line": 73,
+              "line": 74,
               "doc": "The line-of-sight comoving distance `χ = c ∫_t^{t₀} dτ / a(τ)` of a source emitting at `t` and observed at `t₀`.",
               "signature": "noncomputable def comovingDistance (c : SpeedOfLight) (t t₀ : Time) : ℝ"
             },
@@ -7099,7 +7342,7 @@
               "text": "FLRW.deriv_comovingDistance",
               "fullName": "Cosmology.FLRW.deriv_comovingDistance",
               "kind": "lemma",
-              "line": 77,
+              "line": 78,
               "doc": "For `t` and `t₀` in the interval of the model, `∂ₜ χ = - c / a`.",
               "signature": "lemma deriv_comovingDistance {c : SpeedOfLight} {t₀ t : Time} (ht₀ : t₀ ∈ U.I) (ht : t ∈ U.I) :\n    ∂ₜ (fun s => U.comovingDistance c s t₀) t = -(c : ℝ) / U.a t"
             },
@@ -7107,7 +7350,7 @@
               "text": "FLRW.redshift",
               "fullName": "Cosmology.FLRW.redshift",
               "kind": "def",
-              "line": 101,
+              "line": 102,
               "doc": "The redshift `z` of a source emitting at `t` and observed at `t₀`, with `1 + z = a(t₀) / a(t)`.",
               "signature": "noncomputable def redshift (t₀ t : Time) : ℝ"
             },
@@ -7115,7 +7358,7 @@
               "text": "FLRW.one_add_redshift",
               "fullName": "Cosmology.FLRW.one_add_redshift",
               "kind": "lemma",
-              "line": 103,
+              "line": 104,
               "doc": null,
               "signature": "lemma one_add_redshift (t₀ t : Time) : 1 + U.redshift t₀ t = U.a t₀ / U.a t"
             },
@@ -7123,7 +7366,7 @@
               "text": "FLRW.deriv_redshift",
               "fullName": "Cosmology.FLRW.deriv_redshift",
               "kind": "lemma",
-              "line": 108,
+              "line": 109,
               "doc": "For `t` in the interval of the model, `∂ₜ z = -(1 + z) H`.",
               "signature": "lemma deriv_redshift {t₀ t : Time} (ht : t ∈ U.I) :\n    ∂ₜ (U.redshift t₀) t = -(1 + U.redshift t₀ t) * hubbleConstant U.a t"
             },
@@ -7131,7 +7374,7 @@
               "text": "FLRW.deriv_scaleFactor_eq_mul_hubbleConstant",
               "fullName": "Cosmology.FLRW.deriv_scaleFactor_eq_mul_hubbleConstant",
               "kind": "lemma",
-              "line": 120,
+              "line": 121,
               "doc": "For `t` in the interval of the model, `∂ₜ a = a H`.",
               "signature": "lemma deriv_scaleFactor_eq_mul_hubbleConstant {t : Time} (ht : t ∈ U.I) :\n    ∂ₜ U.a t = U.a t * hubbleConstant U.a t"
             },
@@ -7139,7 +7382,7 @@
               "text": "FLRW.deriv_comovingDistance_eq_mul_deriv_redshift",
               "fullName": "Cosmology.FLRW.deriv_comovingDistance_eq_mul_deriv_redshift",
               "kind": "lemma",
-              "line": 129,
+              "line": 130,
               "doc": "For `t` and `t₀` in the interval of the model with `H(t) ≠ 0`, `∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z`. For `a(t₀) = 1`, this is the change of variables `dχ = c dz / H`.",
               "signature": "lemma deriv_comovingDistance_eq_mul_deriv_redshift {c : SpeedOfLight} {t₀ t : Time}\n    (ht₀ : t₀ ∈ U.I) (ht : t ∈ U.I) (hH : hubbleConstant U.a t ≠ 0) :\n    ∂ₜ (fun s => U.comovingDistance c s t₀) t\n      = (c : ℝ) / (U.a t₀ * hubbleConst…"
             },
@@ -7147,7 +7390,7 @@
               "text": "FLRW.properDistance",
               "fullName": "Cosmology.FLRW.properDistance",
               "kind": "def",
-              "line": 145,
+              "line": 146,
               "doc": "The proper distance `D = a χ` at fixed comoving distance `χ`.",
               "signature": "noncomputable def properDistance (χ : ℝ) (t : Time) : ℝ"
             },
@@ -7155,7 +7398,7 @@
               "text": "FLRW.deriv_properDistance",
               "fullName": "Cosmology.FLRW.deriv_properDistance",
               "kind": "lemma",
-              "line": 148,
+              "line": 149,
               "doc": "The Hubble-Lemaître law `∂ₜ D = H D`, for `t` in the interval of the model.",
               "signature": "lemma deriv_properDistance {χ : ℝ} {t : Time} (ht : t ∈ U.I) :\n    ∂ₜ (U.properDistance χ) t = hubbleConstant U.a t * U.properDistance χ t"
             },
@@ -7163,15 +7406,31 @@
               "text": "FLRW.hubbleRadius",
               "fullName": "Cosmology.FLRW.hubbleRadius",
               "kind": "def",
-              "line": 158,
+              "line": 159,
               "doc": "The Hubble radius `R_H = c / H`.",
               "signature": "noncomputable def hubbleRadius (c : SpeedOfLight) (t : Time) : ℝ"
+            },
+            {
+              "text": "FLRW.hubbleRadius_pos",
+              "fullName": "Cosmology.FLRW.hubbleRadius_pos",
+              "kind": "lemma",
+              "line": 163,
+              "doc": "The Hubble radius is positive where the universe is expanding, `0 < H(t)`.",
+              "signature": "lemma hubbleRadius_pos (c : SpeedOfLight) {t : Time} (hH : 0 < hubbleConstant U.a t) :\n    0 < U.hubbleRadius c t"
+            },
+            {
+              "text": "FLRW.hubbleConstant_mul_hubbleRadius",
+              "fullName": "Cosmology.FLRW.hubbleConstant_mul_hubbleRadius",
+              "kind": "lemma",
+              "line": 169,
+              "doc": "The Hubble parameter times the Hubble radius is the speed of light, `H R_H = c`, wherever `H(t) ≠ 0`.",
+              "signature": "lemma hubbleConstant_mul_hubbleRadius (c : SpeedOfLight) {t : Time}\n    (hH : hubbleConstant U.a t ≠ 0) :\n    hubbleConstant U.a t * U.hubbleRadius c t = (c : ℝ)"
             },
             {
               "text": "FLRW.deriv_properDistance_eq_iff",
               "fullName": "Cosmology.FLRW.deriv_properDistance_eq_iff",
               "kind": "lemma",
-              "line": 163,
+              "line": 177,
               "doc": "For `t` in the interval of the model with `H(t) ≠ 0`, the recession velocity `∂ₜ D` equals `c` exactly at the Hubble radius.",
               "signature": "lemma deriv_properDistance_eq_iff {χ : ℝ} {c : SpeedOfLight} {t : Time} (ht : t ∈ U.I)\n    (hH : hubbleConstant U.a t ≠ 0) :\n    ∂ₜ (U.properDistance χ) t = (c : ℝ) ↔ U.properDistance χ t = U.hubbleRadius c t"
             }
@@ -7186,7 +7445,7 @@
               "text": "FLRW.transverseComovingDistance",
               "fullName": "Cosmology.FLRW.transverseComovingDistance",
               "kind": "def",
-              "line": 176,
+              "line": 190,
               "doc": "The transverse comoving distance `r(χ) = S(χ)` for the spatial geometry of an FLRW model.",
               "signature": "noncomputable def transverseComovingDistance (χ : ℝ) : ℝ"
             },
@@ -7194,7 +7453,7 @@
               "text": "FLRW.transverseComovingDistance_of_curvature_pos",
               "fullName": "Cosmology.FLRW.transverseComovingDistance_of_curvature_pos",
               "kind": "lemma",
-              "line": 179,
+              "line": 193,
               "doc": "For a positive curvature parameter `K`, `r(χ) = (1 / √K) sin (√K χ)`.",
               "signature": "lemma transverseComovingDistance_of_curvature_pos (hK : 0 < U.geometry.curvature) (χ : ℝ) :\n    U.transverseComovingDistance χ\n      = 1 / √U.geometry.curvature * Real.sin (√U.geometry.curvature * χ)"
             },
@@ -7202,7 +7461,7 @@
               "text": "FLRW.transverseComovingDistance_of_curvature_eq_zero",
               "fullName": "Cosmology.FLRW.transverseComovingDistance_of_curvature_eq_zero",
               "kind": "lemma",
-              "line": 198,
+              "line": 212,
               "doc": "For a zero curvature parameter, `r(χ) = χ`.",
               "signature": "lemma transverseComovingDistance_of_curvature_eq_zero (hK : U.geometry.curvature = 0) (χ : ℝ) :\n    U.transverseComovingDistance χ = χ"
             },
@@ -7210,7 +7469,7 @@
               "text": "FLRW.transverseComovingDistance_of_curvature_neg",
               "fullName": "Cosmology.FLRW.transverseComovingDistance_of_curvature_neg",
               "kind": "lemma",
-              "line": 208,
+              "line": 222,
               "doc": "For a negative curvature parameter `K`, `r(χ) = (1 / √(-K)) sinh (√(-K) χ)`.",
               "signature": "lemma transverseComovingDistance_of_curvature_neg (hK : U.geometry.curvature < 0) (χ : ℝ) :\n    U.transverseComovingDistance χ\n      = 1 / √(-U.geometry.curvature) * Real.sinh (√(-U.geometry.curvature) * χ)"
             },
@@ -7218,7 +7477,7 @@
               "text": "FLRW.particleHorizon",
               "fullName": "Cosmology.FLRW.particleHorizon",
               "kind": "def",
-              "line": 234,
+              "line": 248,
               "doc": "The particle horizon at `t`, the integral of `c / a` over the times of the interval of the model before `t`. It is a Lebesgue integral, equal to `0` when the integrand is not integrable.",
               "signature": "noncomputable def particleHorizon (c : SpeedOfLight) (t : Time) : ℝ"
             },
@@ -7226,7 +7485,7 @@
               "text": "FLRW.eventHorizon",
               "fullName": "Cosmology.FLRW.eventHorizon",
               "kind": "def",
-              "line": 240,
+              "line": 254,
               "doc": "The event horizon at `t`, the integral of `c / a` over the times of the interval of the model after `t`. It is a Lebesgue integral, equal to `0` when the integrand is not integrable.",
               "signature": "noncomputable def eventHorizon (c : SpeedOfLight) (t : Time) : ℝ"
             },
@@ -7234,7 +7493,7 @@
               "text": "FLRW.particleHorizon_einsteinDeSitter",
               "fullName": "Cosmology.FLRW.particleHorizon_einsteinDeSitter",
               "kind": "lemma",
-              "line": 244,
+              "line": 258,
               "doc": "The particle horizon of the Einstein-de Sitter model at `t > 0` is `3 c t₀^(2/3) t^(1/3)`.",
               "signature": "lemma particleHorizon_einsteinDeSitter {t₀ : Time} {c : SpeedOfLight} (ht₀ : 0 < t₀.val)\n    {t : Time} (ht : 0 < t.val) :\n    (einsteinDeSitter t₀ ht₀).particleHorizon c t\n      = 3 * (c : ℝ) * t₀.val ^ (2 / 3 : ℝ) * t.val ^ (1 / 3 : ℝ)"
             }
@@ -7348,6 +7607,13 @@
           "citations": [
             26,
             27
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            9
           ],
           "alpha": true
         },
@@ -16677,7 +16943,7 @@
             },
             {
               "title": "Duality and matrices",
-              "body": "The dual of the left-handed representation is the representation on the dual left-handed\nspinors. [20] The dual of the right-handed representation is the representation on the dual\nright-handed spinors, equivariantly for SL(2, ℂ). [22][TODO] Pairwise tensor products of the\nWeyl types are 2 × 2 complex matrices, equivariantly for the action of SL(2, ℂ). [21] The\nright-handed representation is the complex conjugate of the left-handed one. [TODO]"
+              "body": "The dual of the left-handed representation is the representation on the dual left-handed\nspinors. [20] The dual of the right-handed representation is the representation on the dual\nright-handed spinors, equivariantly for SL(2, ℂ). [22] Pairwise tensor products of the\nWeyl types are 2 × 2 complex matrices, equivariantly for the action of SL(2, ℂ). [21] The\nright-handed representation is the complex conjugate of the left-handed one. [TODO]"
             },
             {
               "title": "Field equations",
@@ -17644,7 +17910,7 @@
               "text": "LeftHandedWeyl.dual",
               "fullName": "Fermion.LeftHandedWeyl.dual",
               "kind": "def",
-              "line": 45,
+              "line": 44,
               "doc": "The morphism between the representation `leftHanded` and the representation `dualLeftHanded` defined by multiplying an element of `leftHanded` by the matrix `εᵃ⁰ᵃ¹ = !![0, 1; -1, 0]]`.",
               "signature": "def LeftHandedWeyl.dual : LeftHandedWeyl.rep.IntertwiningMap DualLeftHandedWeyl.rep where"
             },
@@ -17652,7 +17918,7 @@
               "text": "DualLeftHandedWeyl.dual",
               "fullName": "Fermion.DualLeftHandedWeyl.dual",
               "kind": "def",
-              "line": 73,
+              "line": 72,
               "doc": "The morphism from `dualLeftHanded` to `leftHanded` defined by multiplying an element of DualLeftHandedWeyl by the matrix `εₐ₁ₐ₂ = !![0, -1; 1, 0]`.",
               "signature": "def DualLeftHandedWeyl.dual : DualLeftHandedWeyl.rep.IntertwiningMap LeftHandedWeyl.rep where"
             },
@@ -17660,7 +17926,7 @@
               "text": "LeftHandedWeyl.dualEquiv",
               "fullName": "Fermion.LeftHandedWeyl.dualEquiv",
               "kind": "def",
-              "line": 104,
+              "line": 103,
               "doc": "The equivalence between the representation `leftHanded` and the representation `dualLeftHanded` defined by multiplying an element of `leftHanded` by the matrix `εᵃ⁰ᵃ¹ = !![0, 1; -1, 0]]`.",
               "signature": "def LeftHandedWeyl.dualEquiv : LeftHandedWeyl.rep.Equiv DualLeftHandedWeyl.rep"
             },
@@ -17668,7 +17934,7 @@
               "text": "LeftHandedWeyl.dual_hom_apply",
               "fullName": "Fermion.LeftHandedWeyl.dual_hom_apply",
               "kind": "lemma",
-              "line": 66,
+              "line": 65,
               "doc": null,
               "signature": "lemma LeftHandedWeyl.dual_hom_apply (ψ : LeftHandedWeyl) :\n    LeftHandedWeyl.dual ψ =\n    DualLeftHandedWeyl.toFin2ℂEquiv.symm (!![0, 1; -1, 0] *ᵥ ψ.toFin2ℂ)"
             },
@@ -17676,7 +17942,7 @@
               "text": "DualLeftHandedWeyl.dual_hom_apply",
               "fullName": "Fermion.DualLeftHandedWeyl.dual_hom_apply",
               "kind": "lemma",
-              "line": 97,
+              "line": 96,
               "doc": null,
               "signature": "lemma DualLeftHandedWeyl.dual_hom_apply (ψ : DualLeftHandedWeyl) :\n    DualLeftHandedWeyl.dual ψ =\n    LeftHandedWeyl.toFin2ℂEquiv.symm (!![0, -1; 1, 0] *ᵥ ψ.toFin2ℂ)"
             }
@@ -17855,20 +18121,52 @@
           "file": "Physlib/Relativity/Fermions/Weyl/Duals.lean",
           "declarations": [
             {
+              "text": "RightHandedWeyl.dual",
+              "fullName": "Fermion.RightHandedWeyl.dual",
+              "kind": "def",
+              "line": 137,
+              "doc": "The morphism between the representation `RightHandedWeyl.rep` and the representation `DualRightHandedWeyl.rep` defined by multiplying an element of `RightHandedWeyl` by the matrix `εᵃ⁰ᵃ¹ = !![0, 1; -1, 0]`.",
+              "signature": "def RightHandedWeyl.dual : RightHandedWeyl.rep.IntertwiningMap DualRightHandedWeyl.rep where"
+            },
+            {
+              "text": "DualRightHandedWeyl.dual",
+              "fullName": "Fermion.DualRightHandedWeyl.dual",
+              "kind": "def",
+              "line": 166,
+              "doc": "The morphism from `DualRightHandedWeyl.rep` to `RightHandedWeyl.rep` defined by multiplying an element of `DualRightHandedWeyl` by the matrix `εₐ₁ₐ₂ = !![0, -1; 1, 0]`.",
+              "signature": "def DualRightHandedWeyl.dual : DualRightHandedWeyl.rep.IntertwiningMap RightHandedWeyl.rep where"
+            },
+            {
               "text": "RightHandedWeyl.dualEquiv",
               "fullName": "Fermion.RightHandedWeyl.dualEquiv",
-              "kind": "informal_definition",
-              "line": 138,
-              "doc": "The linear equivalence between `rightHandedWeyl` and `DualRightHandedWeyl` given by multiplying an element of `rightHandedWeyl` by the matrix `εᵃ⁰ᵃ¹ = !![0, 1; -1, 0]]`.",
-              "signature": "informal_definition RightHandedWeyl.dualEquiv where\n  deps := [``RightHandedWeyl, ``DualRightHandedWeyl]\n  tag := \"6VZR4\""
+              "kind": "def",
+              "line": 196,
+              "doc": "The equivalence between the representation `RightHandedWeyl.rep` and the representation `DualRightHandedWeyl.rep` defined by multiplying an element of `RightHandedWeyl` by the matrix `εᵃ⁰ᵃ¹ = !![0, 1; -1, 0]`.",
+              "signature": "def RightHandedWeyl.dualEquiv : RightHandedWeyl.rep.Equiv DualRightHandedWeyl.rep"
+            },
+            {
+              "text": "RightHandedWeyl.dual_hom_apply",
+              "fullName": "Fermion.RightHandedWeyl.dual_hom_apply",
+              "kind": "lemma",
+              "line": 159,
+              "doc": null,
+              "signature": "lemma RightHandedWeyl.dual_hom_apply (ψ : RightHandedWeyl) :\n    RightHandedWeyl.dual ψ =\n    DualRightHandedWeyl.toFin2ℂEquiv.symm (!![0, 1; -1, 0] *ᵥ ψ.toFin2ℂ)"
+            },
+            {
+              "text": "DualRightHandedWeyl.dual_hom_apply",
+              "fullName": "Fermion.DualRightHandedWeyl.dual_hom_apply",
+              "kind": "lemma",
+              "line": 189,
+              "doc": null,
+              "signature": "lemma DualRightHandedWeyl.dual_hom_apply (ψ : DualRightHandedWeyl) :\n    DualRightHandedWeyl.dual ψ =\n    RightHandedWeyl.toFin2ℂEquiv.symm (!![0, -1; 1, 0] *ᵥ ψ.toFin2ℂ)"
             },
             {
               "text": "RightHandedWeyl.dualEquiv_equivariant",
               "fullName": "Fermion.RightHandedWeyl.dualEquiv_equivariant",
-              "kind": "informal_lemma",
-              "line": 145,
-              "doc": "The linear equivalence `rightHandedWeylDualEquiv` is equivariant with respect to the action of `SL(2,C)` on `rightHandedWeyl` and `DualRightHandedWeyl`.",
-              "signature": "informal_lemma RightHandedWeyl.dualEquiv_equivariant where\n  deps := [``RightHandedWeyl.dualEquiv]\n  tag := \"6VZSG\""
+              "kind": "lemma",
+              "line": 230,
+              "doc": "The linear equivalence `RightHandedWeyl.dualEquiv` is equivariant with respect to the action of `SL(2,ℂ)` on `RightHandedWeyl` and `DualRightHandedWeyl`: lowering the index of a right-handed Weyl fermion with `ε` commutes with Lorentz transformations.",
+              "signature": "lemma RightHandedWeyl.dualEquiv_equivariant (M : SL(2,ℂ)) (ψ : RightHandedWeyl) :\n    RightHandedWeyl.dualEquiv (RightHandedWeyl.rep M ψ) =\n    DualRightHandedWeyl.rep M (RightHandedWeyl.dualEquiv ψ)"
             }
           ],
           "exists": true
@@ -18157,7 +18455,7 @@
           "alpha": true
         },
         {
-          "done": false,
+          "done": true,
           "citations": [
             22
           ],
@@ -18664,7 +18962,7 @@
               "text": "CoordinateMetric.sum_g_mul_ginv",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_g_mul_ginv",
               "kind": "lemma",
-              "line": 289,
+              "line": 295,
               "doc": "Componentwise metric-inverse contraction on the regular domain: `∑ ρ, g_{μρ} g^{ρν} = δ_μ^ν`.",
               "signature": "lemma sum_g_mul_ginv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.gComp x μ ρ * C.ginvComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -18672,7 +18970,7 @@
               "text": "CoordinateMetric.sum_ginv_mul_g",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginv_mul_g",
               "kind": "lemma",
-              "line": 300,
+              "line": 306,
               "doc": "Componentwise inverse-metric contraction on the regular domain: `∑ ρ, g^{μρ} g_{ρν} = δ^μ_ν`.",
               "signature": "lemma sum_ginv_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.ginvComp x μ ρ * C.gComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -18680,7 +18978,7 @@
               "text": "CoordinateMetric.sum_ginvComp_mul_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp",
               "kind": "lemma",
-              "line": 311,
+              "line": 317,
               "doc": "The inverse-metric contraction of the metric components is the spacetime dimension: `∑ μ ν, g^{μν} g_{μν} = 1 + d`, the trace of the metric.",
               "signature": "lemma sum_ginvComp_mul_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) :\n    (∑ μ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.ginvComp x μ ν * C.gComp x μ ν) = (d : ℝ) + 1"
             },
@@ -18688,7 +18986,7 @@
               "text": "CoordinateMetric.ginvMatrix_eq_inv",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix_eq_inv",
               "kind": "lemma",
-              "line": 381,
+              "line": 387,
               "doc": "On the regular domain, the inverse metric matrix equals the matrix inverse of `gMatrix`.",
               "signature": "lemma ginvMatrix_eq_inv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    C.ginvMatrix x = (C.gMatrix x)⁻¹"
             },
@@ -18696,7 +18994,7 @@
               "text": "CoordinateMetric.ginv_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.ginv_symm",
               "kind": "lemma",
-              "line": 392,
+              "line": 398,
               "doc": "Symmetry of the inverse metric tensor on the regular domain: `g^{μν} = g^{νμ}`.",
               "signature": "lemma ginv_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    {C.ginv x | μ ν = C.ginv x | ν μ}ᵀ"
             },
@@ -18704,7 +19002,7 @@
               "text": "CoordinateMetric.ginvComp_differentiableAt",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvComp_differentiableAt",
               "kind": "lemma",
-              "line": 402,
+              "line": 408,
               "doc": "For a coordinate metric whose components are differentiable at an interior point of its regular domain, the inverse metric components are also differentiable at that point.",
               "signature": "lemma ginvComp_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgD : ∀ a b, DifferentiableAt ℝ (fun y => C.gComp y a b) x)\n    (a b : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y =>…"
             },
@@ -18712,7 +19010,7 @@
               "text": "CoordinateMetric.contract_ginvComp_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.contract_ginvComp_gComp",
               "kind": "lemma",
-              "line": 374,
+              "line": 380,
               "doc": "Lowering the components of `v` with the metric and raising them again with the inverse metric returns `v`: `∑ l, g^{ρl} (∑ a, g_{la} v^a) = v^ρ`. This is the component form of `g^{ρl} g_{la} = δ^ρ_a`.",
               "signature": "lemma contract_ginvComp_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (ρ : Fin 1 ⊕ Fin d) (v : Fin 1 ⊕ Fin d → ℝ) :\n    (∑ l, C.ginvComp x ρ l * (∑ a, C.gComp x l a * v a)) = v ρ"
             }
@@ -27800,7 +28098,7 @@
               "text": "fourierSchwartz",
               "fullName": "WaveVectorSpace.fourierSchwartz",
               "kind": "def",
-              "line": 73,
+              "line": 77,
               "doc": "The Fourier transform between Schwartz spaces as a continuous linear map.",
               "signature": "def fourierSchwartz : 𝓢(Space d, E) →L[𝕜] 𝓢(WaveVectorSpace d, E)"
             },
@@ -27808,7 +28106,7 @@
               "text": "fourierSchwartzInv",
               "fullName": "WaveVectorSpace.fourierSchwartzInv",
               "kind": "def",
-              "line": 88,
+              "line": 92,
               "doc": "The inverse Fourier transform between Schwartz spaces as a continuous linear map.",
               "signature": "def fourierSchwartzInv : 𝓢(WaveVectorSpace d, E) →L[𝕜] 𝓢(Space d, E)"
             },
@@ -27816,7 +28114,7 @@
               "text": "fourierSchwartzEquiv",
               "fullName": "WaveVectorSpace.fourierSchwartzEquiv",
               "kind": "def",
-              "line": 186,
+              "line": 194,
               "doc": "The Fourier transform between Schwartz spaces as a continuous linear equivalence.",
               "signature": "def fourierSchwartzEquiv : 𝓢(Space d, E) ≃L[𝕜] 𝓢(WaveVectorSpace d, E)"
             }
@@ -32700,7 +32998,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 765,
+      "leanFiles": 767,
       "hasApiMap": false
     },
     {
@@ -32990,7 +33288,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 85,
+      "leanFiles": 86,
       "hasApiMap": false
     },
     {
@@ -33065,7 +33363,7 @@
     },
     {
       "path": "Physlib/Mathematics/Groups",
-      "leanFiles": 9,
+      "leanFiles": 10,
       "hasApiMap": false
     },
     {
@@ -33075,7 +33373,7 @@
     },
     {
       "path": "Physlib/Mathematics/Groups/SpecialUnitary",
-      "leanFiles": 8,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
@@ -33765,7 +34063,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime",
-      "leanFiles": 59,
+      "leanFiles": 60,
       "hasApiMap": false
     },
     {
@@ -33835,7 +34133,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime/WaveVectorSpace",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": true
     },
     {
@@ -33845,7 +34143,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -33925,17 +34223,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 888,
+      "leanFiles": 896,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 149,
+      "leanFiles": 150,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 82,
+      "leanFiles": 83,
       "hasApiMap": false
     },
     {
@@ -33960,7 +34258,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 29,
+      "leanFiles": 30,
       "hasApiMap": false
     },
     {
@@ -34060,7 +34358,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics",
-      "leanFiles": 47,
+      "leanFiles": 48,
       "hasApiMap": false
     },
     {
@@ -34080,7 +34378,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -34914,6 +35212,21 @@
       "hasApiMap": false
     },
     {
+      "path": "PhyslibAlpha/QFT",
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/QFT/ConformalFieldTheory",
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion",
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
       "path": "PhyslibAlpha/QuantumMechanics",
       "leanFiles": 45,
       "hasApiMap": false
@@ -34970,7 +35283,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 62,
+      "leanFiles": 65,
       "hasApiMap": false
     },
     {
@@ -35005,7 +35318,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 26,
+      "leanFiles": 29,
       "hasApiMap": false
     },
     {
@@ -35020,7 +35333,12 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics",
-      "leanFiles": 6,
+      "leanFiles": 9,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Metrics/Linearized",
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
