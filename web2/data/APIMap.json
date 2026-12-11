@@ -1,15 +1,15 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
-  "generatedAt": "2026-12-10T17:18:32.176Z",
+  "commit": "9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0",
+  "generatedAt": "2026-12-11T18:33:48.457Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
       "file": "Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md",
       "title": "Gauge theory",
       "alpha": false,
-      "abstract": "A gauge theory is a type of field theory in which the Lagrangian is invariant under certain local transformations. These local transformations are dependent on the spacetime point, and a formally\ndefined in terms of a principal bundle with the gauge group as its fiber. The matter fields carry\nrepresentations of the gauge group, and formally live in associated vector bundles. The gauge\nfield is a connection on the principal bundle. Common examples include electromagnetism, where the gauge group is `U(1)`, and the Standard Model of particle physics, where the gauge group\nis `SU(3) × SU(2) × U(1)`.",
+      "abstract": "A gauge theory is a type of field theory in which the Lagrangian is invariant under certain local\ntransformations. These local transformations are dependent on the spacetime point, and a formally\ndefined in terms of a principal bundle with the gauge group as its fiber. The matter fields carry\nrepresentations of the gauge group, and formally live in associated vector bundles. The gauge\nfield is a connection on the principal bundle. Common examples include electromagnetism, where the\ngauge group is `U(1)`, and the Standard Model of particle physics, where the gauge group\nis `SU(3) × SU(2) × U(1)`.",
       "abstractHeading": "Abstract",
       "content": [
         {
@@ -19,11 +19,11 @@
           "subsections": [
             {
               "title": "Geometric formulation",
-              "body": "Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] The gauge\nfield is a connection on the principal bundle. [TODO]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹, the convention of the local formulation below. [26]"
+              "body": "Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] The gauge\nfield is a connection on the principal bundle. [TODO]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹. [26]"
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [18]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] The product of two\nglobal gauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
             }
           ]
         }
@@ -255,223 +255,136 @@
         },
         {
           "index": 9,
-          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean",
           "declarations": [
             {
-              "text": "LocalGaugeData",
-              "fullName": "LocalGaugeData",
-              "kind": "structure",
-              "line": 96,
-              "doc": "Local gauge data. A gauge group `G₀` with Lie algebra `𝔤`, its group of jets `GJ` with Lie algebra of jets `𝔤J`, evaluation at the base point, formal derivatives, the adjoint action and the Maurer–Cartan form, subject to the identities used by the transformation laws of gauge and matter fields.",
-              "signature": "structure LocalGaugeData (G₀ : Type) [Group G₀] (𝔤 : Type) [LieRing 𝔤] [LieAlgebra ℝ 𝔤]\n    (GJ : Type) [Group GJ] (𝔤J : Type) [LieRing 𝔤J] [LieAlgebra ℝ 𝔤J] where\n  eval : GJ →* G₀\n  ofConstant : G₀ →* GJ\n  eval_ofConstant : ∀ g, ev…"
+              "text": "GlobalGaugeGroup.jetLieAlgebra",
+              "fullName": "GlobalGaugeGroup.jetLieAlgebra",
+              "kind": "def",
+              "line": 91,
+              "doc": "The real subspace of matrices of jets all of whose base-point derivatives lie in the Lie algebra.",
+              "signature": "def jetLieAlgebra : Submodule ℝ (Matrix κ κ SpaceTimeAlgebra) where"
+            },
+            {
+              "text": "GlobalGaugeGroup.jetLieSubalgebra",
+              "fullName": "GlobalGaugeGroup.jetLieSubalgebra",
+              "kind": "def",
+              "line": 155,
+              "doc": "The Lie algebra jets, as a Lie subalgebra of matrices of jets under the commutator.",
+              "signature": "def jetLieSubalgebra : LieSubalgebra ℝ (Matrix κ κ SpaceTimeAlgebra) where"
             }
           ],
           "exists": true
         },
         {
           "index": 10,
-          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
           "declarations": [
             {
-              "text": "LocalGaugeData.eval_surjective",
-              "fullName": "LocalGaugeData.eval_surjective",
-              "kind": "lemma",
-              "line": 165,
-              "doc": "Every global gauge transformation is the value of a jet, namely its constant jet.",
-              "signature": "lemma eval_surjective : Function.Surjective jets.eval"
-            },
-            {
-              "text": "LocalGaugeData.ofConstant_injective",
-              "fullName": "LocalGaugeData.ofConstant_injective",
-              "kind": "lemma",
-              "line": 168,
-              "doc": null,
-              "signature": "lemma ofConstant_injective : Function.Injective jets.ofConstant"
-            },
-            {
-              "text": "LocalGaugeData.evalLie_surjective",
-              "fullName": "LocalGaugeData.evalLie_surjective",
-              "kind": "lemma",
-              "line": 171,
-              "doc": null,
-              "signature": "lemma evalLie_surjective : Function.Surjective jets.evalLie"
-            },
-            {
-              "text": "LocalGaugeData.ofConstantLie_injective",
-              "fullName": "LocalGaugeData.ofConstantLie_injective",
-              "kind": "lemma",
-              "line": 174,
-              "doc": null,
-              "signature": "lemma ofConstantLie_injective : Function.Injective jets.ofConstantLie"
+              "text": "GlobalGaugeGroup.gaugeJetGroup",
+              "fullName": "GlobalGaugeGroup.gaugeJetGroup",
+              "kind": "def",
+              "line": 68,
+              "doc": "The jet gauge group, the invertible matrices of jets `U` with value in the group and `(∂_μ U) U⁻¹` a Lie algebra jet. This group models the Taylor data of a smooth gauge transformation at the base point. This is not the jet group of diffeomorphisms of differential geometry.",
+              "signature": "def gaugeJetGroup : Subgroup (GeneralLinearGroup κ SpaceTimeAlgebra) where"
             }
           ],
           "exists": true
         },
         {
           "index": 11,
-          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
           "declarations": [
             {
-              "text": "LocalGaugeData.adjoint_bracket",
-              "fullName": "LocalGaugeData.adjoint_bracket",
-              "kind": "lemma",
-              "line": 177,
-              "doc": null,
-              "signature": "lemma adjoint_bracket (g : G₀) (a b : 𝔤) :\n    jets.adjoint g ⁅a, b⁆ = ⁅jets.adjoint g a, jets.adjoint g b⁆"
+              "text": "GlobalGaugeGroup.evalGaugeJet",
+              "fullName": "GlobalGaugeGroup.evalGaugeJet",
+              "kind": "def",
+              "line": 100,
+              "doc": "The value of a gauge jet at the base point, as a homomorphism to the group.",
+              "signature": "noncomputable def evalGaugeJet : G.gaugeJetGroup →* G.toSubgroup where"
             },
             {
-              "text": "LocalGaugeData.deriv_adjointJ_ofConstant",
-              "fullName": "LocalGaugeData.deriv_adjointJ_ofConstant",
+              "text": "GlobalGaugeGroup.gaugeJetOfConstant",
+              "fullName": "GlobalGaugeGroup.gaugeJetOfConstant",
+              "kind": "def",
+              "line": 118,
+              "doc": "The jet of a constant gauge transformation, as a homomorphism from the group.",
+              "signature": "noncomputable def gaugeJetOfConstant : G.toSubgroup →* G.gaugeJetGroup where"
+            },
+            {
+              "text": "GlobalGaugeGroup.evalGaugeJet_gaugeJetOfConstant",
+              "fullName": "GlobalGaugeGroup.evalGaugeJet_gaugeJetOfConstant",
               "kind": "lemma",
-              "line": 185,
-              "doc": null,
-              "signature": "lemma deriv_adjointJ_ofConstant (g : G₀) (μ : Fin 1 ⊕ Fin 3) (x : 𝔤J) :\n    jets.deriv μ (jets.adjointJ (jets.ofConstant g) x) =\n      jets.adjointJ (jets.ofConstant g) (jets.deriv μ x)"
+              "line": 130,
+              "doc": "A constant gauge jet has the constant as its value.",
+              "signature": "lemma evalGaugeJet_gaugeJetOfConstant (g : G.toSubgroup) :\n    G.evalGaugeJet (G.gaugeJetOfConstant g) = g"
             }
           ],
           "exists": true
         },
         {
           "index": 12,
-          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
           "declarations": [
             {
-              "text": "LocalGaugeData.iteratedDeriv",
-              "fullName": "LocalGaugeData.iteratedDeriv",
+              "text": "GlobalGaugeGroup.evalLie",
+              "fullName": "GlobalGaugeGroup.evalLie",
               "kind": "def",
-              "line": 216,
-              "doc": "The iterated formal derivative on the jet Lie algebra.",
-              "signature": "noncomputable def iteratedDeriv (μs : Multiset (Fin 1 ⊕ Fin 3)) : 𝔤J →ₗ[ℝ] 𝔤J"
+              "line": 88,
+              "doc": "Evaluation of a Lie algebra jet at the base point, the entrywise constant coefficient.",
+              "signature": "noncomputable def evalLie : G.jetLieSubalgebra →ₗ⁅ℝ⁆ G.lieSubalgebra where"
             },
             {
-              "text": "LocalGaugeData.iteratedDeriv_zero",
-              "fullName": "LocalGaugeData.iteratedDeriv_zero",
-              "kind": "lemma",
-              "line": 226,
-              "doc": null,
-              "signature": "lemma iteratedDeriv_zero : jets.iteratedDeriv (0 : Multiset (Fin 1 ⊕ Fin 3)) = LinearMap.id"
+              "text": "GlobalGaugeGroup.ofConstantLie",
+              "fullName": "GlobalGaugeGroup.ofConstantLie",
+              "kind": "def",
+              "line": 102,
+              "doc": "A constant Lie algebra element as a Lie algebra jet, the entrywise constant embedding.",
+              "signature": "noncomputable def ofConstantLie : G.lieSubalgebra →ₗ⁅ℝ⁆ G.jetLieSubalgebra where"
             },
             {
-              "text": "LocalGaugeData.iteratedDeriv_cons",
-              "fullName": "LocalGaugeData.iteratedDeriv_cons",
+              "text": "GlobalGaugeGroup.evalLie_ofConstantLie",
+              "fullName": "GlobalGaugeGroup.evalLie_ofConstantLie",
               "kind": "lemma",
-              "line": 229,
-              "doc": null,
-              "signature": "lemma iteratedDeriv_cons (μ : Fin 1 ⊕ Fin 3) (μs : Multiset (Fin 1 ⊕ Fin 3)) :\n    jets.iteratedDeriv (μ ::ₘ μs) = (jets.deriv μ).comp (jets.iteratedDeriv μs)"
-            },
-            {
-              "text": "LocalGaugeData.iteratedDeriv_add",
-              "fullName": "LocalGaugeData.iteratedDeriv_add",
-              "kind": "lemma",
-              "line": 244,
-              "doc": "The iterated derivative is additive in the multiset.",
-              "signature": "lemma iteratedDeriv_add (s t : Multiset (Fin 1 ⊕ Fin 3)) :\n    jets.iteratedDeriv (s + t) = (jets.iteratedDeriv s).comp (jets.iteratedDeriv t)"
-            },
-            {
-              "text": "LocalGaugeData.iteratedDeriv_singleton",
-              "fullName": "LocalGaugeData.iteratedDeriv_singleton",
-              "kind": "lemma",
-              "line": 253,
-              "doc": null,
-              "signature": "lemma iteratedDeriv_singleton (μ : Fin 1 ⊕ Fin 3) :\n    jets.iteratedDeriv ({μ} : Multiset (Fin 1 ⊕ Fin 3)) = jets.deriv μ"
-            },
-            {
-              "text": "LocalGaugeData.iteratedDeriv_bracket",
-              "fullName": "LocalGaugeData.iteratedDeriv_bracket",
-              "kind": "lemma",
-              "line": 265,
-              "doc": "The iterated Leibniz rule for the bracket.",
-              "signature": "lemma iteratedDeriv_bracket (s : Multiset (Fin 1 ⊕ Fin 3)) (a b : 𝔤J) :\n    jets.iteratedDeriv s ⁅a, b⁆ =\n      (s.antidiagonal.map fun p =>\n        ⁅jets.iteratedDeriv p.1 a, jets.iteratedDeriv p.2 b⁆).sum"
-            },
-            {
-              "text": "LocalGaugeData.iteratedDeriv_ofConstantLie_of_ne_zero",
-              "fullName": "LocalGaugeData.iteratedDeriv_ofConstantLie_of_ne_zero",
-              "kind": "lemma",
-              "line": 287,
-              "doc": null,
-              "signature": "lemma iteratedDeriv_ofConstantLie_of_ne_zero {p : Multiset (Fin 1 ⊕ Fin 3)} (hp : p ≠ 0)\n    (a : 𝔤) : jets.iteratedDeriv p (jets.ofConstantLie a) = 0"
-            },
-            {
-              "text": "LocalGaugeData.iteratedDeriv_adjointJ_ofConstant",
-              "fullName": "LocalGaugeData.iteratedDeriv_adjointJ_ofConstant",
-              "kind": "lemma",
-              "line": 297,
-              "doc": null,
-              "signature": "lemma iteratedDeriv_adjointJ_ofConstant (g : G₀) (s : Multiset (Fin 1 ⊕ Fin 3)) (x : 𝔤J) :\n    jets.iteratedDeriv s (jets.adjointJ (jets.ofConstant g) x) =\n      jets.adjointJ (jets.ofConstant g) (jets.iteratedDeriv s x)"
+              "line": 117,
+              "doc": "Evaluating the constant Lie algebra jet of `a` at the base point gives back `a`.",
+              "signature": "lemma evalLie_ofConstantLie (a : G.lieSubalgebra) : G.evalLie (G.ofConstantLie a) = a"
             }
           ],
           "exists": true
         },
         {
           "index": 13,
-          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
           "declarations": [
             {
-              "text": "LocalGaugeData.evalLie_iteratedDeriv_mulCoord",
-              "fullName": "LocalGaugeData.evalLie_iteratedDeriv_mulCoord",
+              "text": "GlobalGaugeGroup.maurerCartan_cocycle",
+              "fullName": "GlobalGaugeGroup.maurerCartan_cocycle",
               "kind": "lemma",
-              "line": 304,
-              "doc": null,
-              "signature": "lemma evalLie_iteratedDeriv_mulCoord (μ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin 3)) (a : 𝔤J) :\n    jets.evalLie (jets.iteratedDeriv s (jets.mulCoord μ a)) =\n      s.count μ • jets.evalLie (jets.iteratedDeriv (s.erase μ) a)"
+              "line": 393,
+              "doc": "The Maurer–Cartan form is a cocycle for the adjoint action, `ω_μ(U V) = ω_μ(U) + U ω_μ(V) U⁻¹`.",
+              "signature": "lemma maurerCartan_cocycle (U V : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin 3) :\n    G.maurerCartan (U * V) μ = G.maurerCartan U μ + G.adjointJ U (G.maurerCartan V μ)"
             }
           ],
           "exists": true
         },
         {
           "index": 14,
-          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
           "declarations": [
             {
-              "text": "LocalGaugeData.Hom",
-              "fullName": "LocalGaugeData.Hom",
-              "kind": "structure",
-              "line": 329,
-              "doc": "A morphism of local gauge data.",
-              "signature": "structure Hom (jets : LocalGaugeData G₀ 𝔤 GJ 𝔤J) (jets' : LocalGaugeData G₀' 𝔤' GJ' 𝔤J') where\n  group : G₀ →* G₀'\n  groupJ : GJ →* GJ'\n  eval_groupJ : ∀ U, jets'.eval (groupJ U) = group (jets.eval U)\n  groupJ_ofConstant : ∀ g, groupJ …"
-            },
-            {
-              "text": "LocalGaugeData.Hom.lie_adjoint",
-              "fullName": "LocalGaugeData.Hom.lie_adjoint",
+              "text": "GlobalGaugeGroup.maurerCartan_structure",
+              "fullName": "GlobalGaugeGroup.maurerCartan_structure",
               "kind": "lemma",
-              "line": 361,
-              "doc": "A morphism intertwines the adjoint actions of the gauge groups.",
-              "signature": "lemma lie_adjoint (g : G₀) (x : 𝔤) :\n    f.lie (jets.adjoint g x) = jets'.adjoint (f.group g) (f.lie x)"
-            },
-            {
-              "text": "LocalGaugeData.Hom.lieJ_iteratedDeriv",
-              "fullName": "LocalGaugeData.Hom.lieJ_iteratedDeriv",
-              "kind": "lemma",
-              "line": 375,
-              "doc": "A morphism commutes with iterated derivatives.",
-              "signature": "lemma lieJ_iteratedDeriv (s : Multiset (Fin 1 ⊕ Fin 3)) (a : 𝔤J) :\n    f.lieJ (jets.iteratedDeriv s a) = jets'.iteratedDeriv s (f.lieJ a)"
+              "line": 399,
+              "doc": "The Maurer–Cartan structure equation `∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν]` in the Lie algebra jets.",
+              "signature": "lemma maurerCartan_structure (U : G.gaugeJetGroup) (μ ν : Fin 1 ⊕ Fin 3) :\n    G.derivJ μ (G.maurerCartan U ν) - G.derivJ ν (G.maurerCartan U μ) =\n      ⁅G.maurerCartan U μ, G.maurerCartan U ν⁆"
             }
           ],
           "exists": true
         },
         {
           "index": 15,
-          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
-          "declarations": [
-            {
-              "text": "LocalGaugeData.Hom.id",
-              "fullName": "LocalGaugeData.Hom.id",
-              "kind": "def",
-              "line": 390,
-              "doc": "The identity morphism of local gauge data.",
-              "signature": "protected def id (jets : LocalGaugeData G₀ 𝔤 GJ 𝔤J) : Hom jets jets where"
-            },
-            {
-              "text": "LocalGaugeData.Hom.comp",
-              "fullName": "LocalGaugeData.Hom.comp",
-              "kind": "def",
-              "line": 415,
-              "doc": "The composite `g ∘ f` of morphisms of local gauge data.",
-              "signature": "def comp (g : Hom jets' jets'') : Hom jets jets'' where"
-            }
-          ],
-          "exists": true
-        },
-        {
-          "index": 16,
           "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
           "declarations": [
             {
@@ -486,7 +399,7 @@
           "exists": true
         },
         {
-          "index": 17,
+          "index": 16,
           "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
           "declarations": [
             {
@@ -517,7 +430,7 @@
           "exists": true
         },
         {
-          "index": 18,
+          "index": 17,
           "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
           "declarations": [
             {
@@ -551,6 +464,37 @@
               "line": 80,
               "doc": "The isomorphism taking each special unitary matrix to the same matrix in `SU(n)`.",
               "signature": "def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 18,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.prod",
+              "fullName": "GlobalGaugeGroup.prod",
+              "kind": "def",
+              "line": 57,
+              "doc": "The product of two global gauge groups `G₁` and `G₂`, made of the block-diagonal matrices `diag(g₁, g₂)` with `g₁ ∈ G₁` and `g₂ ∈ G₂`.",
+              "signature": "def prod : GlobalGaugeGroup (κ₁ ⊕ κ₂) where"
+            },
+            {
+              "text": "GlobalGaugeGroup.mem_prod_iff",
+              "fullName": "GlobalGaugeGroup.mem_prod_iff",
+              "kind": "lemma",
+              "line": 80,
+              "doc": "An invertible matrix lies in the product exactly when it is `diag(g₁, g₂)` with `g₁ ∈ G₁` and `g₂ ∈ G₂`.",
+              "signature": "lemma mem_prod_iff {g : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ} :\n    g ∈ (G₁.prod G₂).toSubgroup ↔ ∃ g₁ ∈ G₁.toSubgroup, ∃ g₂ ∈ G₂.toSubgroup,\n      fromBlocks (g₁ : Matrix κ₁ κ₁ ℂ) 0 0 (g₂ : Matrix κ₂ κ₂ ℂ) = g"
+            },
+            {
+              "text": "GlobalGaugeGroup.prodGroupEquiv",
+              "fullName": "GlobalGaugeGroup.prodGroupEquiv",
+              "kind": "def",
+              "line": 119,
+              "doc": "The isomorphism taking each pair `(g₁, g₂)` to the element `diag(g₁, g₂)` of the product.",
+              "signature": "noncomputable def prodGroupEquiv : G₁.toSubgroup × G₂.toSubgroup ≃* (G₁.prod G₂).toSubgroup"
             }
           ],
           "exists": true
@@ -731,6 +675,11 @@
           "index": 5,
           "text": "Physlib GitHub issue #859, https://github.com/leanprover-community/physlib/issues/859",
           "apiMap": null
+        },
+        {
+          "index": 6,
+          "text": "Physlib GitHub issue #1978, https://github.com/leanprover-community/physlib/issues/1978",
+          "apiMap": null
         }
       ],
       "requirements": [
@@ -798,60 +747,6 @@
         {
           "done": true,
           "citations": [
-            9
-          ],
-          "alpha": true
-        },
-        {
-          "done": true,
-          "citations": [
-            10
-          ],
-          "alpha": true
-        },
-        {
-          "done": true,
-          "citations": [
-            11
-          ],
-          "alpha": true
-        },
-        {
-          "done": true,
-          "citations": [
-            12
-          ],
-          "alpha": true
-        },
-        {
-          "done": true,
-          "citations": [
-            13
-          ],
-          "alpha": true
-        },
-        {
-          "done": true,
-          "citations": [
-            14
-          ],
-          "alpha": true
-        },
-        {
-          "done": true,
-          "citations": [
-            15
-          ],
-          "alpha": true
-        },
-        {
-          "done": false,
-          "citations": [],
-          "alpha": true
-        },
-        {
-          "done": true,
-          "citations": [
             2,
             3
           ],
@@ -895,6 +790,13 @@
         {
           "done": true,
           "citations": [
+            15
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
             16
           ],
           "alpha": true
@@ -911,6 +813,58 @@
           "citations": [
             18
           ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            9
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            10
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            11
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            12
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            13
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            14
+          ],
+          "alpha": true
+        },
+        {
+          "done": false,
+          "citations": [],
+          "alpha": true
+        },
+        {
+          "done": false,
+          "citations": [],
           "alpha": true
         },
         {
@@ -26577,7 +26531,7 @@
               "text": "deriv",
               "fullName": "SpaceTime.deriv",
               "kind": "def",
-              "line": 85,
+              "line": 88,
               "doc": "The derivative of a function `SpaceTime d → ℝ` along the `μ` coordinate.",
               "signature": "noncomputable def deriv {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) : SpaceTime d → M"
             },
@@ -26585,7 +26539,7 @@
               "text": "derivOfTensor",
               "fullName": "SpaceTime.derivOfTensor",
               "kind": "def",
-              "line": 567,
+              "line": 651,
               "doc": "The derivative of a tensor, as a tensor.",
               "signature": "def derivOfTensor (f : SpaceTime d → M) :\n    SpaceTime d → Lorentz.CoVector d ⊗[ℝ] M"
             }
@@ -26600,7 +26554,7 @@
               "text": "derivOfManifold",
               "fullName": "SpaceTime.derivOfManifold",
               "kind": "def",
-              "line": 100,
+              "line": 103,
               "doc": "The derivative of a function from `SpaceTime d` to a manifold along the `μ` coordinate, as a tangent vector at the value of the function.",
               "signature": "noncomputable def derivOfManifold {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N) :…"
             },
@@ -26608,7 +26562,7 @@
               "text": "derivOfManifold_eq",
               "fullName": "SpaceTime.derivOfManifold_eq",
               "kind": "lemma",
-              "line": 107,
+              "line": 110,
               "doc": null,
               "signature": "lemma derivOfManifold_eq {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N)\n    (y : S…"
             }
@@ -26626,7 +26580,7 @@
               "text": "derivOfDistTensor",
               "fullName": "SpaceTime.derivOfDistTensor",
               "kind": "def",
-              "line": 642,
+              "line": 726,
               "doc": "The derivative of a tensor, as a tensor for distributions.",
               "signature": "def derivOfDistTensor {M d} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] :\n    ((SpaceTime d) →d[ℝ] M) →ₗ[ℝ] ((SpaceTime d) →d[ℝ] Lorentz.CoVector d ⊗[ℝ] M) where"
             }
@@ -33013,12 +32967,7 @@
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 2,
-      "hasApiMap": false
-    },
-    {
-      "path": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData",
-      "leanFiles": 1,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
