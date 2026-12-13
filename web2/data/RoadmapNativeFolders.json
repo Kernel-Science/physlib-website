@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0",
+  "revision": "70378f5d7387a7bf5c8251f08e2f8be988fe00a9",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -4746,6 +4746,7 @@
     "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean",
@@ -4753,7 +4754,10 @@
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
     "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",

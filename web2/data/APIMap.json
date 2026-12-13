@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0",
-  "generatedAt": "2026-12-11T18:33:48.457Z",
+  "commit": "70378f5d7387a7bf5c8251f08e2f8be988fe00a9",
+  "generatedAt": "2026-12-13T16:43:47.323Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -18642,7 +18642,7 @@
               "text": "SpaceTime.deriv_congr_nhds",
               "fullName": "SpaceTime.deriv_congr_nhds",
               "kind": "lemma",
-              "line": 65,
+              "line": 68,
               "doc": "Two scalar fields that agree in a neighborhood of a spacetime point have equal partial derivatives there.",
               "signature": "lemma deriv_congr_nhds {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hfg : f =ᶠ[nhds x] g) :\n    ∂_ μ f x = ∂_ μ g x"
             },
@@ -18650,7 +18650,7 @@
               "text": "SpaceTime.deriv_const_at",
               "fullName": "SpaceTime.deriv_const_at",
               "kind": "lemma",
-              "line": 71,
+              "line": 74,
               "doc": "The spacetime partial derivative of a constant scalar field vanishes at every point.",
               "signature": "lemma deriv_const_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (c : ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun _ : SpaceTime d => c) x = 0"
             },
@@ -18658,7 +18658,7 @@
               "text": "SpaceTime.deriv_add_at",
               "fullName": "SpaceTime.deriv_add_at",
               "kind": "lemma",
-              "line": 76,
+              "line": 79,
               "doc": "Pointwise additivity of `SpaceTime.deriv` for differentiable scalar fields.",
               "signature": "lemma deriv_add_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y + g y) x = ∂_ μ f x + ∂_ μ g x"
             },
@@ -18666,7 +18666,7 @@
               "text": "SpaceTime.deriv_mul_at",
               "fullName": "SpaceTime.deriv_mul_at",
               "kind": "lemma",
-              "line": 82,
+              "line": 85,
               "doc": "Pointwise Leibniz product rule for `SpaceTime.deriv` on differentiable scalar fields.",
               "signature": "lemma deriv_mul_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y * g y) x = ∂_ μ f x * g x + f x * ∂_ μ g x"
             },
@@ -18674,7 +18674,7 @@
               "text": "SpaceTime.deriv_sum_at",
               "fullName": "SpaceTime.deriv_sum_at",
               "kind": "lemma",
-              "line": 97,
+              "line": 100,
               "doc": "Pointwise linearity of `SpaceTime.deriv` over finite sums of differentiable scalar fields.",
               "signature": "lemma deriv_sum_at {d : ℕ} {ι : Type*} [Fintype ι] (μ : Fin 1 ⊕ Fin d)\n    (F : ι → SpaceTime d → ℝ) {x : SpaceTime d}\n    (hF : ∀ i, DifferentiableAt ℝ (F i) x) :\n    ∂_ μ (fun y => ∑ i, F i y) x = ∑ i, ∂_ μ (F i) x"
             },
@@ -18682,7 +18682,7 @@
               "text": "SpaceTime.deriv_differentiableAt",
               "fullName": "SpaceTime.deriv_differentiableAt",
               "kind": "lemma",
-              "line": 128,
+              "line": 209,
               "doc": "A scalar field that is `C²` at a spacetime point has differentiable first partial derivatives there.",
               "signature": "lemma deriv_differentiableAt {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (∂_ μ f) x"
             },
@@ -18690,7 +18690,7 @@
               "text": "SpaceTime.deriv_comm_at",
               "fullName": "SpaceTime.deriv_comm_at",
               "kind": "lemma",
-              "line": 136,
+              "line": 217,
               "doc": "Local Schwarz symmetry of mixed second spacetime partial derivatives for a locally `C²` scalar field: `∂_μ ∂_ν f = ∂_ν ∂_μ f`.",
               "signature": "lemma deriv_comm_at {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    ∂_ μ (∂_ ν f) x = ∂_ ν (∂_ μ f) x"
             }
@@ -34172,7 +34172,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 896,
+      "leanFiles": 900,
       "hasApiMap": false
     },
     {
@@ -35232,7 +35232,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 65,
+      "leanFiles": 69,
       "hasApiMap": false
     },
     {
@@ -35267,7 +35267,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 29,
+      "leanFiles": 33,
       "hasApiMap": false
     },
     {
@@ -35282,7 +35282,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics",
-      "leanFiles": 9,
+      "leanFiles": 13,
       "hasApiMap": false
     },
     {
@@ -35292,7 +35292,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics/Spherical",
-      "leanFiles": 6,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
