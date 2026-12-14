@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "70378f5d7387a7bf5c8251f08e2f8be988fe00a9",
-  "generatedAt": "2026-12-13T16:43:47.323Z",
+  "commit": "2c58c86ae3f45d089315ab51452fe61d19f3c651",
+  "generatedAt": "2026-12-14T17:48:55.749Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -23,7 +23,7 @@
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] The product of two\nglobal gauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] U(1) is the group\nof unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of two global\ngauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
             }
           ]
         }
@@ -648,6 +648,68 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 27,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.U1",
+              "fullName": "GlobalGaugeGroup.U1",
+              "kind": "def",
+              "line": 49,
+              "doc": "The global gauge group `U(1)`, the unitary `1 × 1` complex matrices.",
+              "signature": "def U1 : GlobalGaugeGroup (Fin 1)"
+            },
+            {
+              "text": "GlobalGaugeGroup.mem_U1_iff_mem_unitaryGroup",
+              "fullName": "GlobalGaugeGroup.mem_U1_iff_mem_unitaryGroup",
+              "kind": "lemma",
+              "line": 53,
+              "doc": "An invertible `1 × 1` complex matrix lies in `U(1)` exactly when it is unitary.",
+              "signature": "lemma mem_U1_iff_mem_unitaryGroup {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.toSubgroup ↔ (g : Matrix (Fin 1) (Fin 1) ℂ) ∈ unitaryGroup (Fin 1) ℂ"
+            },
+            {
+              "text": "GlobalGaugeGroup.U1.groupEquiv",
+              "fullName": "GlobalGaugeGroup.U1.groupEquiv",
+              "kind": "def",
+              "line": 65,
+              "doc": "The phases are the elements of the global gauge group `U(1)`, as scalar `1 × 1` matrices.",
+              "signature": "noncomputable def U1.groupEquiv : unitary ℂ ≃* U1.toSubgroup where"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 28,
+          "file": "Physlib/Particles/StandardModel/GaugeGroup/GlobalGaugeGroup.lean",
+          "declarations": [
+            {
+              "text": "StandardModel.globalGaugeGroup",
+              "fullName": "StandardModel.globalGaugeGroup",
+              "kind": "def",
+              "line": 55,
+              "doc": "The global gauge group of the Standard Model, `SU(3) × SU(2) × U(1)` as the block-diagonal matrices `diag(g₃, g₂, u)` on `ℂ³ ⊕ ℂ² ⊕ ℂ`.",
+              "signature": "def globalGaugeGroup : GlobalGaugeGroup (Fin 3 ⊕ (Fin 2 ⊕ Fin 1))"
+            },
+            {
+              "text": "StandardModel.gaugeGroupEquiv",
+              "fullName": "StandardModel.gaugeGroupEquiv",
+              "kind": "def",
+              "line": 60,
+              "doc": "The gauge group `GaugeGroupI` of the Standard Model is its global gauge group, through the block-diagonal matrices.",
+              "signature": "noncomputable def gaugeGroupEquiv : GaugeGroupI ≃* globalGaugeGroup.toSubgroup"
+            },
+            {
+              "text": "StandardModel.gaugeGroupEquiv_val",
+              "fullName": "StandardModel.gaugeGroupEquiv_val",
+              "kind": "lemma",
+              "line": 70,
+              "doc": "An element of `GaugeGroupI` is the block-diagonal matrix of its three components.",
+              "signature": "lemma gaugeGroupEquiv_val (g : GaugeGroupI) :\n    (((gaugeGroupEquiv g : globalGaugeGroup.toSubgroup) : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) :\n      Matrix (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) =\n      fromBlocks (g.toSU3 : Mat…"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -811,6 +873,13 @@
         {
           "done": true,
           "citations": [
+            27
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
             18
           ],
           "alpha": true
@@ -871,6 +940,13 @@
           "done": true,
           "citations": [
             1
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            28
           ],
           "alpha": true
         },
@@ -2562,7 +2638,7 @@
               "text": "toCanonicalMomentum_eq",
               "fullName": "ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum_eq",
               "kind": "lemma",
-              "line": 626,
+              "line": 644,
               "doc": null,
               "signature": "lemma toCanonicalMomentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))\n    (v : EuclideanSpace ℝ (Fin 1)) :\n    toCanonicalMomentum S t x v = S.m • v"
             },
@@ -2570,7 +2646,7 @@
               "text": "hamiltonian_eq",
               "fullName": "ClassicalMechanics.HarmonicOscillator.hamiltonian_eq",
               "kind": "lemma",
-              "line": 656,
+              "line": 674,
               "doc": null,
               "signature": "lemma hamiltonian_eq :\n    hamiltonian S = fun _ p x => (1 / (2 : ℝ)) * (1 / S.m) * ⟪p, p⟫_ℝ +\n      (1 / (2 : ℝ)) * S.k * ⟪x, x⟫_ℝ"
             },
@@ -2578,7 +2654,7 @@
               "text": "hamiltonian_contDiff",
               "fullName": "ClassicalMechanics.HarmonicOscillator.hamiltonian_contDiff",
               "kind": "lemma",
-              "line": 674,
+              "line": 692,
               "doc": null,
               "signature": "lemma hamiltonian_contDiff (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.hamiltonian"
             },
@@ -2586,7 +2662,7 @@
               "text": "equationOfMotion_tfae",
               "fullName": "ClassicalMechanics.HarmonicOscillator.equationOfMotion_tfae",
               "kind": "lemma",
-              "line": 816,
+              "line": 834,
               "doc": null,
               "signature": "lemma equationOfMotion_tfae (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    List.TFAE [S.EquationOfMotion xₜ,\n      (∀ t, S.m • ∂ₜ (∂ₜ xₜ) t = force S (xₜ t)),\n      hamiltonEqOp S (fun t => S.toCanonicalMomentum t (xₜ …"
             }
@@ -2880,7 +2956,7 @@
               "text": "HarmonicOscillator.toHamiltonianSystem",
               "fullName": "ClassicalMechanics.HarmonicOscillator.toHamiltonianSystem",
               "kind": "def",
-              "line": 782,
+              "line": 800,
               "doc": "The harmonic oscillator as a Hamiltonian system, defined on the whole phase space.",
               "signature": "noncomputable def toHamiltonianSystem :\n    HamiltonianSystem 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ⟨EuclideanSpace ℝ (Fin 1)⟩"
             }
@@ -7893,7 +7969,7 @@
               "text": "electricField",
               "fullName": "Electromagnetism.ElectromagneticPotential.electricField",
               "kind": "def",
-              "line": 67,
+              "line": 70,
               "doc": "The electric field from the electromagnetic potential.",
               "signature": "noncomputable def electricField {d} (c : SpeedOfLight := 1)\n    (A : ElectromagneticPotential d) : ElectricField d"
             }
@@ -7923,7 +7999,7 @@
               "text": "magneticField",
               "fullName": "Electromagnetism.ElectromagneticPotential.magneticField",
               "kind": "def",
-              "line": 79,
+              "line": 82,
               "doc": "The magnetic field from the electromagnetic potential.",
               "signature": "noncomputable def magneticField (c : SpeedOfLight := 1) (A : ElectromagneticPotential) :\n    MagneticField"
             },
@@ -7931,7 +8007,7 @@
               "text": "magneticFieldMatrix",
               "fullName": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix",
               "kind": "def",
-              "line": 222,
+              "line": 259,
               "doc": "The matrix corresponding to the magnetic field in general dimensions. In `3` space-dimensions this reduces to a vector.",
               "signature": "noncomputable def magneticFieldMatrix (c : SpeedOfLight := 1) (A : ElectromagneticPotential d) :\n    Time → Space d → (Fin d × Fin d) → ℝ"
             }
@@ -12745,7 +12821,7 @@
               "text": "momentumCLM",
               "fullName": "QuantumMechanics.momentumCLM",
               "kind": "def",
-              "line": 70,
+              "line": 71,
               "doc": "Component `i` of the momentum operator is the continuous linear map from `𝓢(Space d, ℂ)` to itself which maps `ψ` to `-iℏ ∂ᵢψ`.",
               "signature": "def momentumCLM : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)"
             },
@@ -12757,7 +12833,7 @@
               "text": "momentumCLM_apply",
               "fullName": "QuantumMechanics.momentumCLM_apply",
               "kind": "lemma",
-              "line": 83,
+              "line": 84,
               "doc": null,
               "signature": "lemma momentumCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐩 i ψ x = -I * ℏ * ∂[i] ψ x"
             },
@@ -12765,7 +12841,7 @@
               "text": "momentumOperator",
               "fullName": "QuantumMechanics.momentumOperator",
               "kind": "def",
-              "line": 98,
+              "line": 99,
               "doc": "The momentum operator as a LinearPMap with domain the Schwartz submodule.",
               "signature": "def momentumOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d where"
             },
@@ -12777,7 +12853,7 @@
               "text": "momentumOperator_apply",
               "fullName": "QuantumMechanics.momentumOperator_apply",
               "kind": "lemma",
-              "line": 105,
+              "line": 106,
               "doc": null,
               "signature": "lemma momentumOperator_apply (ψ : SchwartzSubmodule d) :\n    𝓟 i ψ = schwartzEquiv volume (𝐩 i ((schwartzEquiv volume).symm ψ))"
             },
@@ -12785,7 +12861,7 @@
               "text": "momentumOperator_hasDenseDomain",
               "fullName": "QuantumMechanics.momentumOperator_hasDenseDomain",
               "kind": "lemma",
-              "line": 115,
+              "line": 116,
               "doc": null,
               "signature": "lemma momentumOperator_hasDenseDomain : (𝓟 i).HasDenseDomain"
             },
@@ -12793,7 +12869,7 @@
               "text": "momentumOperator_isSymmetric",
               "fullName": "QuantumMechanics.momentumOperator_isSymmetric",
               "kind": "lemma",
-              "line": 117,
+              "line": 118,
               "doc": null,
               "signature": "lemma momentumOperator_isSymmetric : (𝓟 i).IsSymmetric"
             },
@@ -12801,7 +12877,7 @@
               "text": "momentumOperator_isUnbounded",
               "fullName": "QuantumMechanics.momentumOperator_isUnbounded",
               "kind": "lemma",
-              "line": 155,
+              "line": 156,
               "doc": null,
               "signature": "lemma momentumOperator_isUnbounded : (𝓟 i).IsUnbounded"
             },
@@ -12809,7 +12885,7 @@
               "text": "momentumSqOperator",
               "fullName": "QuantumMechanics.momentumSqOperator",
               "kind": "def",
-              "line": 161,
+              "line": 162,
               "doc": "The square of the momentum operator.",
               "signature": "def momentumSqOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d"
             },
@@ -12817,7 +12893,7 @@
               "text": "momentumSqOperator_domain_eq",
               "fullName": "QuantumMechanics.momentumSqOperator_domain_eq",
               "kind": "lemma",
-              "line": 167,
+              "line": 168,
               "doc": null,
               "signature": "lemma momentumSqOperator_domain_eq : momentumSqOperator.domain = SchwartzSubmodule d"
             }
@@ -18642,7 +18718,7 @@
               "text": "SpaceTime.deriv_congr_nhds",
               "fullName": "SpaceTime.deriv_congr_nhds",
               "kind": "lemma",
-              "line": 68,
+              "line": 74,
               "doc": "Two scalar fields that agree in a neighborhood of a spacetime point have equal partial derivatives there.",
               "signature": "lemma deriv_congr_nhds {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hfg : f =ᶠ[nhds x] g) :\n    ∂_ μ f x = ∂_ μ g x"
             },
@@ -18650,7 +18726,7 @@
               "text": "SpaceTime.deriv_const_at",
               "fullName": "SpaceTime.deriv_const_at",
               "kind": "lemma",
-              "line": 74,
+              "line": 80,
               "doc": "The spacetime partial derivative of a constant scalar field vanishes at every point.",
               "signature": "lemma deriv_const_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (c : ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun _ : SpaceTime d => c) x = 0"
             },
@@ -18658,7 +18734,7 @@
               "text": "SpaceTime.deriv_add_at",
               "fullName": "SpaceTime.deriv_add_at",
               "kind": "lemma",
-              "line": 79,
+              "line": 85,
               "doc": "Pointwise additivity of `SpaceTime.deriv` for differentiable scalar fields.",
               "signature": "lemma deriv_add_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y + g y) x = ∂_ μ f x + ∂_ μ g x"
             },
@@ -18666,7 +18742,7 @@
               "text": "SpaceTime.deriv_mul_at",
               "fullName": "SpaceTime.deriv_mul_at",
               "kind": "lemma",
-              "line": 85,
+              "line": 91,
               "doc": "Pointwise Leibniz product rule for `SpaceTime.deriv` on differentiable scalar fields.",
               "signature": "lemma deriv_mul_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y * g y) x = ∂_ μ f x * g x + f x * ∂_ μ g x"
             },
@@ -18674,7 +18750,7 @@
               "text": "SpaceTime.deriv_sum_at",
               "fullName": "SpaceTime.deriv_sum_at",
               "kind": "lemma",
-              "line": 100,
+              "line": 106,
               "doc": "Pointwise linearity of `SpaceTime.deriv` over finite sums of differentiable scalar fields.",
               "signature": "lemma deriv_sum_at {d : ℕ} {ι : Type*} [Fintype ι] (μ : Fin 1 ⊕ Fin d)\n    (F : ι → SpaceTime d → ℝ) {x : SpaceTime d}\n    (hF : ∀ i, DifferentiableAt ℝ (F i) x) :\n    ∂_ μ (fun y => ∑ i, F i y) x = ∑ i, ∂_ μ (F i) x"
             },
@@ -18682,7 +18758,7 @@
               "text": "SpaceTime.deriv_differentiableAt",
               "fullName": "SpaceTime.deriv_differentiableAt",
               "kind": "lemma",
-              "line": 209,
+              "line": 215,
               "doc": "A scalar field that is `C²` at a spacetime point has differentiable first partial derivatives there.",
               "signature": "lemma deriv_differentiableAt {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (∂_ μ f) x"
             },
@@ -18690,7 +18766,7 @@
               "text": "SpaceTime.deriv_comm_at",
               "fullName": "SpaceTime.deriv_comm_at",
               "kind": "lemma",
-              "line": 217,
+              "line": 223,
               "doc": "Local Schwarz symmetry of mixed second spacetime partial derivatives for a locally `C²` scalar field: `∂_μ ∂_ν f = ∂_ν ∂_μ f`.",
               "signature": "lemma deriv_comm_at {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    ∂_ μ (∂_ ν f) x = ∂_ ν (∂_ μ f) x"
             }
@@ -18844,7 +18920,7 @@
               "text": "CoordinateMetric",
               "fullName": "GeneralRelativity.CoordinateMetric",
               "kind": "structure",
-              "line": 100,
+              "line": 104,
               "doc": "A spacetime metric tensor field `g_{μν}` and its inverse `g^{μν}` on a coordinate chart `SpaceTime d` that are symmetric and mutual inverses on the regular coordinate patch `domain`. Carrying `ginv` explicitly alongside `domain` allows closed-form inverse metrics (such as diagonal or constant metrics) to be used directly on open chart domains where the metric is nondegenerate, without inverting…",
               "signature": "structure CoordinateMetric (d : ℕ := 3) where\n  g : SpaceTime d → ℝT[d, .down, .down]\n  ginv : SpaceTime d → ℝT[d, .up, .up]\n  domain : Set (SpaceTime d)\n  symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ\n  inv_left : ∀ x ∈ domain,\n    permT id (IsRei…"
             },
@@ -18852,7 +18928,7 @@
               "text": "CoordinateMetric.gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.gComp",
               "kind": "def",
-              "line": 130,
+              "line": 134,
               "doc": "Standard-basis covariant metric component `g_{μν}` at a spacetime point.",
               "signature": "noncomputable def gComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -18860,7 +18936,7 @@
               "text": "CoordinateMetric.ginvComp",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvComp",
               "kind": "def",
-              "line": 135,
+              "line": 139,
               "doc": "Standard-basis contravariant inverse metric component `g^{μν}` at a spacetime point.",
               "signature": "noncomputable def ginvComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -18868,7 +18944,7 @@
               "text": "CoordinateMetric.gMatrix",
               "fullName": "GeneralRelativity.CoordinateMetric.gMatrix",
               "kind": "def",
-              "line": 154,
+              "line": 158,
               "doc": "Matrix of covariant metric components `g_{μν}` at a spacetime point.",
               "signature": "noncomputable def gMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
             },
@@ -18876,7 +18952,7 @@
               "text": "CoordinateMetric.ginvMatrix",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix",
               "kind": "def",
-              "line": 159,
+              "line": 163,
               "doc": "Matrix of contravariant inverse metric components `g^{μν}` at a spacetime point.",
               "signature": "noncomputable def ginvMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
             },
@@ -18884,7 +18960,7 @@
               "text": "CoordinateMetric.gComp_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.gComp_symm",
               "kind": "lemma",
-              "line": 164,
+              "line": 168,
               "doc": "Symmetry of covariant metric components: `g_{μν} = g_{νμ}`.",
               "signature": "lemma gComp_symm {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d) :\n    C.gComp x μ ν = C.gComp x ν μ"
             },
@@ -18892,7 +18968,7 @@
               "text": "CoordinateMetric.ofInvLeft",
               "fullName": "GeneralRelativity.CoordinateMetric.ofInvLeft",
               "kind": "def",
-              "line": 217,
+              "line": 221,
               "doc": "Construct a coordinate metric from the covariant metric, its inverse, symmetry, and the left-inverse contraction `g_{μρ} g^{ρν} = δ_μ^ν` on `domain`, which also determines the right-inverse contraction `g^{μρ} g_{ρν} = δ^μ_ν`.",
               "signature": "noncomputable def ofInvLeft {d : ℕ}\n    (g : SpaceTime d → ℝT[d, .down, .down])\n    (ginv : SpaceTime d → ℝT[d, .up, .up])\n    (domain : Set (SpaceTime d))\n    (symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ)\n    (inv_left : ∀ x ∈ domain,\n      perm…"
             },
@@ -18900,7 +18976,7 @@
               "text": "CoordinateMetric.const",
               "fullName": "GeneralRelativity.CoordinateMetric.const",
               "kind": "def",
-              "line": 250,
+              "line": 254,
               "doc": "Constant symmetric invertible metric field defined everywhere on `SpaceTime d`.",
               "signature": "noncomputable def const {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT[d, .up, .up])\n    (hsymm : {G | μ ν = G | ν μ}ᵀ)\n    (hinv : permT id (IsReindexing.auto) {G | μ ρ ⊗ Ginv | ρ ν}ᵀ =\n      unitTensor (S := realLorentzTensor d) .up) : Coo…"
             },
@@ -18908,7 +18984,7 @@
               "text": "CoordinateMetric.minkowski",
               "fullName": "GeneralRelativity.CoordinateMetric.minkowski",
               "kind": "def",
-              "line": 259,
+              "line": 263,
               "doc": "The `(1 + d)`-dimensional flat Minkowski spacetime metric field built directly from `realLorentzTensor.coMetric d` (`η' d`) and `realLorentzTensor.contrMetric d` (`η d`) on `SpaceTime d` with global regular domain `Set.univ`.",
               "signature": "noncomputable def minkowski (d : ℕ := 3) : CoordinateMetric d"
             },
@@ -18916,7 +18992,7 @@
               "text": "CoordinateMetric.sum_g_mul_ginv",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_g_mul_ginv",
               "kind": "lemma",
-              "line": 295,
+              "line": 299,
               "doc": "Componentwise metric-inverse contraction on the regular domain: `∑ ρ, g_{μρ} g^{ρν} = δ_μ^ν`.",
               "signature": "lemma sum_g_mul_ginv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.gComp x μ ρ * C.ginvComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -18924,7 +19000,7 @@
               "text": "CoordinateMetric.sum_ginv_mul_g",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginv_mul_g",
               "kind": "lemma",
-              "line": 306,
+              "line": 310,
               "doc": "Componentwise inverse-metric contraction on the regular domain: `∑ ρ, g^{μρ} g_{ρν} = δ^μ_ν`.",
               "signature": "lemma sum_ginv_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.ginvComp x μ ρ * C.gComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -18932,7 +19008,7 @@
               "text": "CoordinateMetric.sum_ginvComp_mul_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp",
               "kind": "lemma",
-              "line": 317,
+              "line": 321,
               "doc": "The inverse-metric contraction of the metric components is the spacetime dimension: `∑ μ ν, g^{μν} g_{μν} = 1 + d`, the trace of the metric.",
               "signature": "lemma sum_ginvComp_mul_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) :\n    (∑ μ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.ginvComp x μ ν * C.gComp x μ ν) = (d : ℝ) + 1"
             },
@@ -18940,7 +19016,7 @@
               "text": "CoordinateMetric.ginvMatrix_eq_inv",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix_eq_inv",
               "kind": "lemma",
-              "line": 387,
+              "line": 391,
               "doc": "On the regular domain, the inverse metric matrix equals the matrix inverse of `gMatrix`.",
               "signature": "lemma ginvMatrix_eq_inv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    C.ginvMatrix x = (C.gMatrix x)⁻¹"
             },
@@ -18948,7 +19024,7 @@
               "text": "CoordinateMetric.ginv_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.ginv_symm",
               "kind": "lemma",
-              "line": 398,
+              "line": 402,
               "doc": "Symmetry of the inverse metric tensor on the regular domain: `g^{μν} = g^{νμ}`.",
               "signature": "lemma ginv_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    {C.ginv x | μ ν = C.ginv x | ν μ}ᵀ"
             },
@@ -18956,7 +19032,7 @@
               "text": "CoordinateMetric.ginvComp_differentiableAt",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvComp_differentiableAt",
               "kind": "lemma",
-              "line": 408,
+              "line": 412,
               "doc": "For a coordinate metric whose components are differentiable at an interior point of its regular domain, the inverse metric components are also differentiable at that point.",
               "signature": "lemma ginvComp_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgD : ∀ a b, DifferentiableAt ℝ (fun y => C.gComp y a b) x)\n    (a b : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y =>…"
             },
@@ -18964,7 +19040,7 @@
               "text": "CoordinateMetric.contract_ginvComp_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.contract_ginvComp_gComp",
               "kind": "lemma",
-              "line": 380,
+              "line": 384,
               "doc": "Lowering the components of `v` with the metric and raising them again with the inverse metric returns `v`: `∑ l, g^{ρl} (∑ a, g_{la} v^a) = v^ρ`. This is the component form of `g^{ρl} g_{la} = δ^ρ_a`.",
               "signature": "lemma contract_ginvComp_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (ρ : Fin 1 ⊕ Fin d) (v : Fin 1 ⊕ Fin d → ℝ) :\n    (∑ l, C.ginvComp x ρ l * (∑ a, C.gComp x l a * v a)) = v ρ"
             }
@@ -18979,7 +19055,7 @@
               "text": "CoordinateMetric.christoffel",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel",
               "kind": "def",
-              "line": 77,
+              "line": 83,
               "doc": "Levi-Civita Christoffel symbols of the second kind for a coordinate metric on `SpaceTime d`: `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.",
               "signature": "noncomputable def christoffel {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -18987,7 +19063,7 @@
               "text": "CoordinateMetric.christoffel_formula",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_formula",
               "kind": "lemma",
-              "line": 85,
+              "line": 91,
               "doc": "Explicit formula for the Christoffel symbols of a coordinate metric: `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.",
               "signature": "lemma christoffel_formula {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j =\n      (1 / 2) * ∑ l, C.ginvComp x k l *\n        (∂_ i (fun y => C.gComp y j l) x + ∂_ j (fun y => C.gCom…"
             },
@@ -18995,7 +19071,7 @@
               "text": "CoordinateMetric.christoffel_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_symm",
               "kind": "lemma",
-              "line": 95,
+              "line": 101,
               "doc": "Symmetry of the Christoffel symbols in the lower indices (`Γ^k_{ij} = Γ^k_{ji}`), following from metric symmetry `g_{ij} = g_{ji}`.",
               "signature": "lemma christoffel_symm {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j = C.christoffel x k j i"
             },
@@ -19003,7 +19079,7 @@
               "text": "CoordinateMetric.christoffel_diag",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_diag",
               "kind": "lemma",
-              "line": 108,
+              "line": 114,
               "doc": "When the `k`-th row of the inverse metric has only a diagonal entry at a spacetime point, the contraction sum reduces to the single term `l = k`.",
               "signature": "lemma christoffel_diag {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (k i j : Fin 1 ⊕ Fin d) (hdiag : ∀ l : Fin 1 ⊕ Fin d, l ≠ k → C.ginvComp x k l = 0) :\n    C.christoffel x k i j =\n      (1 / 2) * (C.ginvComp x k k *\n        (∂_…"
             },
@@ -19011,7 +19087,7 @@
               "text": "CoordinateMetric.christoffel_differentiableAt",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_differentiableAt",
               "kind": "lemma",
-              "line": 119,
+              "line": 125,
               "doc": "The Christoffel symbols of a `C²` coordinate metric are differentiable at every interior point of its regular domain.",
               "signature": "lemma christoffel_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ a b, ContDiffAt ℝ 2 (fun y => C.gComp y a b) x)\n    (k i j : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y …"
             },
@@ -19019,7 +19095,7 @@
               "text": "CoordinateMetric.christoffel_congr_nhds",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_congr_nhds",
               "kind": "lemma",
-              "line": 135,
+              "line": 141,
               "doc": "Christoffel symbols at a spacetime point depend only on the covariant metric in a neighborhood of that point and the inverse metric there.",
               "signature": "lemma christoffel_congr_nhds {d : ℕ} {C₁ C₂ : CoordinateMetric d} (x : SpaceTime d)\n    (k i j : Fin 1 ⊕ Fin d) (hg : ∀ᶠ y in nhds x, C₁.g y = C₂.g y)\n    (hginv : C₁.ginv x = C₂.ginv x) :\n    C₁.christoffel x k i j = C₂.christoffel x k i j"
             },
@@ -19027,7 +19103,7 @@
               "text": "CoordinateMetric.christoffel_const",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_const",
               "kind": "lemma",
-              "line": 153,
+              "line": 159,
               "doc": "If the metric is constant in a neighborhood of a spacetime point, its Christoffel symbols vanish there.",
               "signature": "lemma christoffel_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j = 0"
             },
@@ -19035,7 +19111,7 @@
               "text": "CoordinateMetric.sum_christoffel_mul_g",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_christoffel_mul_g",
               "kind": "lemma",
-              "line": 176,
+              "line": 182,
               "doc": "Contraction of a Christoffel symbol with the covariant metric on the regular domain: `∑ a, Γ^a_{lp} g_{aq} = (1/2) (∂_l g_{pq} + ∂_p g_{lq} - ∂_q g_{lp})`.",
               "signature": "lemma sum_christoffel_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (l p q : Fin 1 ⊕ Fin d) :\n    (∑ a, C.christoffel x a l p * C.gComp x a q) =\n      (1 / 2) * (∂_ l (fun y => C.gComp y p q) x +\n        …"
             },
@@ -19043,7 +19119,7 @@
               "text": "CoordinateMetric.metric_compatibility",
               "fullName": "GeneralRelativity.CoordinateMetric.metric_compatibility",
               "kind": "lemma",
-              "line": 199,
+              "line": 205,
               "doc": "Metric compatibility (`∇_l g_{kj} = 0`) in component form on the regular domain: `∂_l g_{kj} = ∑ a, Γ^a_{lk} g_{aj} + ∑ a, Γ^a_{lj} g_{ka}`.",
               "signature": "lemma metric_compatibility {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (l k j : Fin 1 ⊕ Fin d) :\n    ∂_ l (fun y => C.gComp y k j) x =\n      (∑ a, C.christoffel x a l k * C.gComp x a j) +\n        ∑ a, C.chris…"
             },
@@ -19051,7 +19127,7 @@
               "text": "CoordinateMetric.metric_compatibility_nhds",
               "fullName": "GeneralRelativity.CoordinateMetric.metric_compatibility_nhds",
               "kind": "lemma",
-              "line": 215,
+              "line": 344,
               "doc": "Metric compatibility holds in a neighborhood of any interior point of the regular domain.",
               "signature": "lemma metric_compatibility_nhds {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x) (a b c : Fin 1 ⊕ Fin d) :\n    (fun y => ∂_ c (fun z => C.gComp z a b) y) =ᶠ[nhds x]\n      fun y => (∑ β, C.christoffel y β c …"
             }
@@ -19900,7 +19976,7 @@
               "text": "CoordinateMetric.einsteinComp",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp",
               "kind": "def",
-              "line": 77,
+              "line": 79,
               "doc": "Covariant components of the Einstein tensor of a metric on `SpaceTime d`: `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`, the trace reversal of the Ricci tensor.",
               "signature": "noncomputable def einsteinComp {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19908,7 +19984,7 @@
               "text": "CoordinateMetric.einsteinComp_def",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_def",
               "kind": "lemma",
-              "line": 83,
+              "line": 85,
               "doc": "The Einstein components as the trace-reversed Ricci components `G_{σν} = Ric_{σν} - (1/2) R g_{σν}`.",
               "signature": "lemma einsteinComp_def {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν = C.ricciComp x σ ν - (1 / 2) * C.ricciScalar x * C.gComp x σ ν"
             },
@@ -19916,7 +19992,7 @@
               "text": "CoordinateMetric.einsteinComp_eq_einsteinOfRiemannComp",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_eq_einsteinOfRiemannComp",
               "kind": "lemma",
-              "line": 90,
+              "line": 92,
               "doc": "The Einstein components are the trace reversal `Ric_{σν} - (1/2) R g_{σν}` of the packaged Riemann tensor, with the same inverse metric: `G_{σν} = ricciOfRiemannComp g^{·} R - (1/2) R g_{σν}`.",
               "signature": "lemma einsteinComp_eq_einsteinOfRiemannComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν =\n…"
             },
@@ -19924,7 +20000,7 @@
               "text": "CoordinateMetric.einsteinComp_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_symm",
               "kind": "lemma",
-              "line": 101,
+              "line": 103,
               "doc": "Symmetry of the Einstein components: `G_{σν} = G_{νσ}`. Symmetry of the Ricci components and of the metric are the two inputs.",
               "signature": "lemma einsteinComp_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν = C.einsteinComp x ν σ"
             },
@@ -19932,7 +20008,7 @@
               "text": "CoordinateMetric.einsteinTensor",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinTensor",
               "kind": "def",
-              "line": 109,
+              "line": 111,
               "doc": "The Einstein tensor of a regular `C²` coordinate metric, packaged as an `EinsteinTensor` so that the abstract Einstein API applies to it.",
               "signature": "noncomputable def einsteinTensor {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) : EinsteinTensor d"
             },
@@ -19940,7 +20016,7 @@
               "text": "CoordinateMetric.einsteinTensor_comp",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinTensor_comp",
               "kind": "lemma",
-              "line": 134,
+              "line": 136,
               "doc": "The components of the packaged coordinate Einstein tensor are `einsteinComp`.",
               "signature": "lemma einsteinTensor_comp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x) (σ ν : Fin 1 ⊕ Fin d) :\n    (C.einsteinTensor hdom hgC2).comp σ ν = C…"
             },
@@ -19948,7 +20024,7 @@
               "text": "CoordinateMetric.einsteinComp_const",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_const",
               "kind": "lemma",
-              "line": 143,
+              "line": 145,
               "doc": "If the metric is constant in a neighborhood of a spacetime point, its Einstein components vanish there.",
               "signature": "lemma einsteinComp_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) (σ ν : Fin 1 ⊕ Fin d) :\n    C.einsteinComp x σ ν = 0"
             },
@@ -19956,7 +20032,7 @@
               "text": "CoordinateMetric.einsteinComp_null_contraction",
               "fullName": "GeneralRelativity.CoordinateMetric.einsteinComp_null_contraction",
               "kind": "lemma",
-              "line": 152,
+              "line": 194,
               "doc": "Null contraction of the Einstein tensor: for a `g`-null vector `k` (i.e. `∑ σ ν, g_{σν} k^σ k^ν = 0`), the Einstein quadratic form agrees with the Ricci quadratic form, `∑ σ ν, k^σ k^ν G_{σν} = ∑ σ ν, k^σ k^ν Ric_{σν}`. This is the coordinate form of `G(k,k) = Ric(k,k)` used to pass from the weak energy condition to null convergence.",
               "signature": "lemma einsteinComp_null_contraction {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (k : Fin 1 ⊕ Fin d → ℝ)\n    (hnull : (∑ σ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.gComp x σ ν * k σ * k ν) = 0) :\n    (∑ σ : Fin 1 ⊕ Fin d, …"
             }
@@ -26137,7 +26213,7 @@
               "text": "Space.deriv",
               "fullName": "Space.deriv",
               "kind": "def",
-              "line": 71,
+              "line": 74,
               "doc": "Given a function `f : Space d → M` the derivative of `f` in direction `μ`.",
               "signature": "noncomputable def deriv {M d} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    (μ : Fin d) (f : Space d → M) : Space d → M"
             },
@@ -26224,7 +26300,7 @@
               "text": "distDeriv",
               "fullName": "Space.distDeriv",
               "kind": "def",
-              "line": 455,
+              "line": 492,
               "doc": "Given a distribution (function) `f : Space d →d[ℝ] M` the derivative of `f` in direction `μ`.",
               "signature": "noncomputable def distDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (μ : Fin d) : ((Space d) →d[ℝ] M) →ₗ[ℝ] (Space d) →d[ℝ] M where"
             }
@@ -32952,22 +33028,22 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 767,
+      "leanFiles": 774,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": true
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -33237,7 +33313,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 86,
+      "leanFiles": 88,
       "hasApiMap": false
     },
     {
@@ -33262,7 +33338,12 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 41,
+      "leanFiles": 42,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/Mathematics/ForMathlib/CStarAlgebra",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -33312,7 +33393,7 @@
     },
     {
       "path": "Physlib/Mathematics/Groups",
-      "leanFiles": 10,
+      "leanFiles": 11,
       "hasApiMap": false
     },
     {
@@ -33322,7 +33403,7 @@
     },
     {
       "path": "Physlib/Mathematics/Groups/SpecialUnitary",
-      "leanFiles": 9,
+      "leanFiles": 10,
       "hasApiMap": false
     },
     {
@@ -33417,7 +33498,7 @@
     },
     {
       "path": "Physlib/Particles",
-      "leanFiles": 73,
+      "leanFiles": 74,
       "hasApiMap": false
     },
     {
@@ -33492,7 +33573,7 @@
     },
     {
       "path": "Physlib/Particles/StandardModel",
-      "leanFiles": 17,
+      "leanFiles": 18,
       "hasApiMap": false
     },
     {
@@ -33517,7 +33598,7 @@
     },
     {
       "path": "Physlib/Particles/StandardModel/GaugeGroup",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": true
     },
     {
@@ -33567,7 +33648,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 53,
+      "leanFiles": 54,
       "hasApiMap": false
     },
     {
@@ -33577,7 +33658,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory/Classical",
-      "leanFiles": 10,
+      "leanFiles": 11,
       "hasApiMap": false
     },
     {
@@ -34012,7 +34093,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime",
-      "leanFiles": 60,
+      "leanFiles": 62,
       "hasApiMap": false
     },
     {
@@ -34022,7 +34103,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime/Space",
-      "leanFiles": 30,
+      "leanFiles": 32,
       "hasApiMap": true
     },
     {
@@ -34037,7 +34118,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime/Space/Integrals",
-      "leanFiles": 3,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
@@ -34172,7 +34253,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 900,
+      "leanFiles": 908,
       "hasApiMap": false
     },
     {
@@ -34437,6 +34518,11 @@
     },
     {
       "path": "PhyslibAlpha/Electromagnetism/TemperedDistributional",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/LatticeQFT",
       "leanFiles": 1,
       "hasApiMap": false
     },
@@ -35162,7 +35248,7 @@
     },
     {
       "path": "PhyslibAlpha/QFT",
-      "leanFiles": 3,
+      "leanFiles": 8,
       "hasApiMap": false
     },
     {
@@ -35173,6 +35259,11 @@
     {
       "path": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion",
       "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/QFT/Wick",
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
@@ -35232,7 +35323,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 69,
+      "leanFiles": 71,
       "hasApiMap": false
     },
     {
@@ -35267,7 +35358,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 33,
+      "leanFiles": 35,
       "hasApiMap": false
     },
     {
@@ -35282,7 +35373,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics",
-      "leanFiles": 13,
+      "leanFiles": 15,
       "hasApiMap": false
     },
     {
