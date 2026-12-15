@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "2c58c86ae3f45d089315ab51452fe61d19f3c651",
+  "revision": "9e41c325e7102c87ca15c8f293f622672c34a3e3",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -862,6 +862,20 @@
       "apiMaps": []
     },
     {
+      "path": "Mathematics.ForMathlib.Geometry",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.ForMathlib.Geometry.Manifold",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Mathematics.ForMathlib.HilbertSpace",
       "libraries": [
         "Physlib"
@@ -968,6 +982,13 @@
     },
     {
       "path": "Mathematics.Groups.SpecialUnitary.LieAlgebra.GellMann",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.Groups.Unitary",
       "libraries": [
         "Physlib"
       ],
@@ -2591,6 +2612,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.General.Metrics.Conformal",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.General.Metrics.Linearized",
       "libraries": [
         "PhyslibAlpha"
@@ -2668,6 +2696,20 @@
       "path": "Relativity.LorentzGroup.Restricted",
       "libraries": [
         "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.Modified",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.Modified.Nordstrom",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3334,6 +3376,7 @@
     "Physlib/Mathematics/ForMathlib/FDerivCurry.lean",
     "Physlib/Mathematics/ForMathlib/Fin.lean",
     "Physlib/Mathematics/ForMathlib/Fin/Involutions.lean",
+    "Physlib/Mathematics/ForMathlib/Geometry/Manifold/Sphere.lean",
     "Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean",
     "Physlib/Mathematics/ForMathlib/Hermitian.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean",
@@ -3374,6 +3417,7 @@
     "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/GellMann/SpecialCases.lean",
     "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/KillingForm.lean",
     "Physlib/Mathematics/Groups/SpecialUnitary/Manifold.lean",
+    "Physlib/Mathematics/Groups/Unitary/Manifold.lean",
     "Physlib/Mathematics/InnerProductSpace/Adjoint.lean",
     "Physlib/Mathematics/InnerProductSpace/Basic.lean",
     "Physlib/Mathematics/InnerProductSpace/Calculus.lean",
@@ -3461,6 +3505,7 @@
     "Physlib/Particles/StandardModel/Fermions/UpSinglet.lean",
     "Physlib/Particles/StandardModel/GaugeGroup/Basic.lean",
     "Physlib/Particles/StandardModel/GaugeGroup/GlobalGaugeGroup.lean",
+    "Physlib/Particles/StandardModel/GaugeGroup/Lie.lean",
     "Physlib/Particles/StandardModel/GaugeGroup/Unbroken.lean",
     "Physlib/Particles/StandardModel/HiggsBoson/Basic.lean",
     "Physlib/Particles/StandardModel/HiggsBoson/EffectivePotential.lean",
@@ -3855,6 +3900,8 @@
     "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
     "Physlib/SpaceAndTime/SpaceTime/LorentzAction.lean",
     "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean",
+    "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean",
+    "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/MatrixTaylorSeries.lean",
     "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Star.lean",
     "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/TaylorSeries.lean",
     "Physlib/SpaceAndTime/SpaceTime/SpaceTimeDerivAlgebra/Action.lean",
@@ -4241,6 +4288,7 @@
     "PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/Scalar.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Fin.lean",
+    "PhyslibAlpha/Mathematics/ForMathlib/Finset.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean",
     "PhyslibAlpha/Mathematics/Fourier/Integral.lean",
     "PhyslibAlpha/Mathematics/Fourier/Inversion.lean",
@@ -4701,11 +4749,23 @@
     "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean",
     "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean",
     "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean",
+    "PhyslibAlpha/QFT/Wick/Automorphism.lean",
+    "PhyslibAlpha/QFT/Wick/Contractions.lean",
+    "PhyslibAlpha/QFT/Wick/DiagramSum.lean",
+    "PhyslibAlpha/QFT/Wick/FourPoint.lean",
+    "PhyslibAlpha/QFT/Wick/Graph.lean",
+    "PhyslibAlpha/QFT/Wick/IntegratedWeight.lean",
+    "PhyslibAlpha/QFT/Wick/Interaction.lean",
     "PhyslibAlpha/QFT/Wick/Pairing.lean",
     "PhyslibAlpha/QFT/Wick/Partial.lean",
     "PhyslibAlpha/QFT/Wick/PartialWickEquiv.lean",
+    "PhyslibAlpha/QFT/Wick/Relabel.lean",
+    "PhyslibAlpha/QFT/Wick/Star.lean",
+    "PhyslibAlpha/QFT/Wick/Symmetry.lean",
+    "PhyslibAlpha/QFT/Wick/Vacuum.lean",
     "PhyslibAlpha/QFT/Wick/WickEquiv.lean",
     "PhyslibAlpha/QFT/Wick/WickTerms.lean",
+    "PhyslibAlpha/QFT/Wick/Word.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/Addition.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/Basic.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/ClebschGordanCircuit.lean",
@@ -4765,7 +4825,9 @@
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Einstein.lean",
+    "PhyslibAlpha/Relativity/General/CoordinateMetric/Hessian.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Kretschmann.lean",
+    "PhyslibAlpha/Relativity/General/CoordinateMetric/MinkowskiDalembertian.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Ricci.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/RicciScalar.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
@@ -4775,16 +4837,36 @@
     "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Conformal/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Conformal/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Conformal/Einstein.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Conformal/NullVector.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Conformal/Ricci.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Conformal/RicciScalar.lean",
     "PhyslibAlpha/Relativity/General/Metrics/CovariantRiemann.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/EinsteinVacuum.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/GaugeTransform.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/Linearity.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/NewtonianPerturbation.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/PlaneWave.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/RicciCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean",
     "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/CovariantRiemann.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/Kretschmann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/KretschmannValue.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean",
@@ -4804,6 +4886,7 @@
     "PhyslibAlpha/Relativity/LorentzGroup/Invariants/Reynolds.lean",
     "PhyslibAlpha/Relativity/LorentzMix.lean",
     "PhyslibAlpha/Relativity/MinkowskiMatrix.lean",
+    "PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean",
     "PhyslibAlpha/Relativity/PauliMatrices/Anticommuting.lean",
     "PhyslibAlpha/Relativity/PauliMatrices/SelfAdjoint.lean",
     "PhyslibAlpha/Relativity/Poincare/Basic.lean",
@@ -4831,11 +4914,14 @@
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/SphericalShell.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/Fields.lean",
+    "PhyslibAlpha/SpaceAndTime/SpaceTime/MinkowskiDalembertian.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Jacobi.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean",
-    "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Taylor.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeDerivAlgebra.lean",
+    "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean",
+    "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSlice.lean",
+    "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean",
     "PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean",
     "QuantumInfo.lean",
     "QuantumInfo/Capacity/Capacity.lean",
