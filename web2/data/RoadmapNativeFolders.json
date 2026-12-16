@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "9e41c325e7102c87ca15c8f293f622672c34a3e3",
+  "revision": "d3aebef3a7139d5d835342b63aef84b1150defaa",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2178,7 +2178,15 @@
     {
       "path": "QFT.Euclidean",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "QFT.Euclidean.DiracTwoDimension",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3429,6 +3437,7 @@
     "Physlib/Mathematics/Modules/ConjModule.lean",
     "Physlib/Mathematics/Modules/CrossProduct.lean",
     "Physlib/Mathematics/Modules/CrossProductMatrix.lean",
+    "Physlib/Mathematics/PositiveReal.lean",
     "Physlib/Mathematics/Projection/Compress.lean",
     "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
     "Physlib/Mathematics/SpecialFunctions/PhysHermite.lean",
@@ -4749,6 +4758,9 @@
     "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean",
     "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean",
     "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean",
+    "PhyslibAlpha/QFT/Euclidean/DiracTwoDimension/Basic.lean",
+    "PhyslibAlpha/QFT/Euclidean/DiracTwoDimension/CliffordAlgebra.lean",
+    "PhyslibAlpha/QFT/Euclidean/DiracTwoDimension/GammaMatrices.lean",
     "PhyslibAlpha/QFT/Wick/Automorphism.lean",
     "PhyslibAlpha/QFT/Wick/Contractions.lean",
     "PhyslibAlpha/QFT/Wick/DiagramSum.lean",

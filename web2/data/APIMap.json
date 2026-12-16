@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "9e41c325e7102c87ca15c8f293f622672c34a3e3",
-  "generatedAt": "2026-12-15T22:10:38.292Z",
+  "commit": "d3aebef3a7139d5d835342b63aef84b1150defaa",
+  "generatedAt": "2026-12-16T14:31:13.384Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -84,7 +84,7 @@
               "text": "ElectromagneticPotential",
               "fullName": "Electromagnetism.ElectromagneticPotential",
               "kind": "structure",
-              "line": 72,
+              "line": 71,
               "doc": "The electromagnetic potential is a tensor `A^μ`.",
               "signature": "structure ElectromagneticPotential (d : ℕ := 3) where\n  val : SpaceTime d → Lorentz.Vector d"
             }
@@ -391,7 +391,7 @@
               "text": "GlobalGaugeGroup",
               "fullName": "GlobalGaugeGroup",
               "kind": "abbrev",
-              "line": 62,
+              "line": 61,
               "doc": "A global gauge group, a closed subgroup of the general linear group `GL(κ, ℂ)`.",
               "signature": "abbrev GlobalGaugeGroup (κ : Type) [Fintype κ] [DecidableEq κ] : Type"
             }
@@ -406,7 +406,7 @@
               "text": "GlobalGaugeGroup.ofSubmonoid",
               "fullName": "GlobalGaugeGroup.ofSubmonoid",
               "kind": "def",
-              "line": 80,
+              "line": 79,
               "doc": "The global gauge group of invertible matrices `g` with `g` and `g⁻¹` in a closed submonoid `S`.",
               "signature": "def ofSubmonoid (S : Submonoid (Matrix κ κ ℂ)) (hS : IsClosed (S : Set (Matrix κ κ ℂ))) :\n    GlobalGaugeGroup κ where"
             },
@@ -414,7 +414,7 @@
               "text": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
               "fullName": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
               "kind": "lemma",
-              "line": 85,
+              "line": 84,
               "doc": null,
               "signature": "lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S : Set (Matrix κ κ ℂ))}\n    {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S ∧ (↑g⁻¹ : Matrix κ κ ℂ) ∈ S"
             },
@@ -422,7 +422,7 @@
               "text": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
               "fullName": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
               "kind": "lemma",
-              "line": 91,
+              "line": 90,
               "doc": "For unitary `S` stable under `†`, `g` lies in the group exactly when `g ∈ S`.",
               "signature": "lemma mem_ofSubmonoid_iff_of_star_mem {S : Submonoid (Matrix κ κ ℂ)}\n    {hS : IsClosed (S : Set (Matrix κ κ ℂ))} (hU : S ≤ unitaryGroup κ ℂ)\n    (hstar : ∀ A ∈ S, star A ∈ S) {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSub…"
             }
@@ -3606,7 +3606,7 @@
               "text": "geometricPotentialEnergy",
               "fullName": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy",
               "kind": "def",
-              "line": 51,
+              "line": 50,
               "doc": "The spring potential energy is half the spring constant times the squared distance from the equilibrium position at the origin.",
               "signature": "noncomputable def geometricPotentialEnergy (S : HarmonicOscillator) (q : ConfigurationSpace) : ℝ"
             },
@@ -3614,7 +3614,7 @@
               "text": "geometricPotentialEnergy_eq_potentialEnergy",
               "fullName": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy_eq_potentialEnergy",
               "kind": "lemma",
-              "line": 55,
+              "line": 54,
               "doc": "The physical displacement and the global coordinate give the same spring potential energy.",
               "signature": "lemma geometricPotentialEnergy_eq_potentialEnergy\n    (S : HarmonicOscillator) (q : ConfigurationSpace) :\n    S.geometricPotentialEnergy q = S.potentialEnergy q.val"
             }
@@ -5468,7 +5468,7 @@
               "text": "Particle",
               "fullName": "ClassicalMechanics.ReferenceFrame.Particle",
               "kind": "structure",
-              "line": 43,
+              "line": 40,
               "doc": "A point particle in `frame`.",
               "signature": "structure Particle (frame : ReferenceFrame d) where\n  mass : ℝ+\n  pos : ℝ → frame.Vector\n  pos_twice_differentiable : Differentiable ℝ pos ∧ Differentiable ℝ (deriv pos)"
             },
@@ -5476,7 +5476,7 @@
               "text": "velocity",
               "fullName": "ClassicalMechanics.ReferenceFrame.Particle.velocity",
               "kind": "def",
-              "line": 55,
+              "line": 52,
               "doc": "The particle's velocity.",
               "signature": "def velocity : ℝ → frame.Vector"
             },
@@ -5484,7 +5484,7 @@
               "text": "acceleration",
               "fullName": "ClassicalMechanics.ReferenceFrame.Particle.acceleration",
               "kind": "def",
-              "line": 59,
+              "line": 56,
               "doc": "The particle's acceleration.",
               "signature": "def acceleration  : ℝ → frame.Vector"
             }
@@ -5698,7 +5698,7 @@
               "text": "Particle.virial",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.virial",
               "kind": "def",
-              "line": 55,
+              "line": 54,
               "doc": "The scalar virial of a particle about its frame's origin.",
               "signature": "def Particle.virial {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ"
             },
@@ -5706,7 +5706,7 @@
               "text": "virial",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.virial",
               "kind": "def",
-              "line": 85,
+              "line": 84,
               "doc": "The sum of the scalar virials of the particles.",
               "signature": "def virial (t : ℝ) : ℝ"
             },
@@ -5714,7 +5714,7 @@
               "text": "forceVirial",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.forceVirial",
               "kind": "def",
-              "line": 89,
+              "line": 88,
               "doc": "The sum of particle positions paired with the net forces acting on them.",
               "signature": "def forceVirial (t : ℝ) : ℝ"
             },
@@ -5722,7 +5722,7 @@
               "text": "hasDerivAt_virial",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_virial",
               "kind": "lemma",
-              "line": 93,
+              "line": 92,
               "doc": "The total scalar virial changes at twice the kinetic energy plus the force virial.",
               "signature": "lemma hasDerivAt_virial (t : ℝ) :\n    HasDerivAt S.virial (2 * S.kineticEnergy t + S.forceVirial t) t"
             }
@@ -5737,7 +5737,7 @@
               "text": "Particle.momentOfInertia",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.momentOfInertia",
               "kind": "def",
-              "line": 54,
+              "line": 53,
               "doc": "The mass-weighted squared distance of a particle from its frame's origin.",
               "signature": "def Particle.momentOfInertia {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ"
             },
@@ -5745,7 +5745,7 @@
               "text": "momentOfInertia",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.momentOfInertia",
               "kind": "def",
-              "line": 75,
+              "line": 74,
               "doc": "The total mass-weighted squared distance to the inertial frame's origin.",
               "signature": "def momentOfInertia (t : ℝ) : ℝ"
             },
@@ -5753,7 +5753,7 @@
               "text": "hasDerivAt_momentOfInertia",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_momentOfInertia",
               "kind": "lemma",
-              "line": 79,
+              "line": 78,
               "doc": "The total mass-weighted squared radius changes at twice the scalar virial.",
               "signature": "lemma hasDerivAt_momentOfInertia (t : ℝ) :\n    HasDerivAt S.momentOfInertia (2 * S.virial t) t"
             },
@@ -5761,7 +5761,7 @@
               "text": "deriv_deriv_momentOfInertia",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.deriv_deriv_momentOfInertia",
               "kind": "lemma",
-              "line": 96,
+              "line": 95,
               "doc": "The Lagrange-Jacobi identity for a finite Newtonian particle system.",
               "signature": "lemma deriv_deriv_momentOfInertia (t : ℝ) :\n    deriv (deriv S.momentOfInertia) t = 4 * S.kineticEnergy t + 2 * S.forceVirial t"
             }
@@ -5776,7 +5776,7 @@
               "text": "Particle.kineticEnergy",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.kineticEnergy",
               "kind": "def",
-              "line": 52,
+              "line": 51,
               "doc": "The kinetic energy of a particle at time `t`.",
               "signature": "def Particle.kineticEnergy {system : NewtonianSystem d} (particle : system.Particle) (t : ℝ) : ℝ"
             },
@@ -5784,7 +5784,7 @@
               "text": "kineticEnergy",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
               "kind": "def",
-              "line": 56,
+              "line": 55,
               "doc": "The total kinetic energy of a Newtonian system at time `t`.",
               "signature": "def kineticEnergy (system : NewtonianSystem d) (t : ℝ) : ℝ"
             },
@@ -5792,7 +5792,7 @@
               "text": "Particle.hasDerivAt_kineticEnergy",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_kineticEnergy",
               "kind": "lemma",
-              "line": 69,
+              "line": 68,
               "doc": "The derivative of a particle's kinetic energy is its mass times the inner product of velocity and acceleration.",
               "signature": "lemma Particle.hasDerivAt_kineticEnergy {system : NewtonianSystem d} (p : system.Particle) (t : ℝ) :\n    HasDerivAt p.kineticEnergy (p.mass.val * ⟪p.velocity t, p.acceleration t⟫_ℝ) t"
             },
@@ -5800,7 +5800,7 @@
               "text": "kineticEnergy_eq_centerOfMass_add_relative",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_eq_centerOfMass_add_relative",
               "kind": "lemma",
-              "line": 83,
+              "line": 82,
               "doc": "The total kinetic energy is the sum of the translational kinetic energy of the center of mass and the kinetic energy of the particles relative to it.",
               "signature": "lemma kineticEnergy_eq_centerOfMass_add_relative (S : NewtonianSystem d) (t : ℝ) :\n    let v"
             }
@@ -6333,7 +6333,7 @@
             },
             {
               "title": "Density parameters, the standard model and the age",
-              "body": "The critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. A further\nfluid, such as dark energy, whose density has diluted by a factor g between the two times adds\nthe term Ω_x g to E(x)². [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)). [16]"
+              "body": "The critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. A further\nfluid, such as dark energy, whose density has diluted by a factor g between the two times adds\nthe term Ω_x g to E(x)². [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)); it is 2 / (3 H₀) for matter alone and\n1 / (2 H₀) for radiation alone. [16]"
             },
             {
               "title": "Energy conditions and acceleration",
@@ -6984,7 +6984,7 @@
               "text": "age",
               "fullName": "Cosmology.FLRW.FriedmannEquation.age",
               "kind": "def",
-              "line": 52,
+              "line": 58,
               "doc": "The age of the universe `t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x))` for a reduced Hubble function `E`: the time elapsed since `a = 0`, obtained by integrating `dt = da / (a H)` with `H = H₀ E(a / a₀)` (interval integral; no convergence is asserted here).",
               "signature": "noncomputable def age (H₀ : ℝ) (E : ℝ → ℝ) : ℝ"
             },
@@ -6992,9 +6992,25 @@
               "text": "age_eq",
               "fullName": "Cosmology.FLRW.FriedmannEquation.age_eq",
               "kind": "lemma",
-              "line": 56,
+              "line": 62,
               "doc": "The age is proportional to `1 / H₀`.",
               "signature": "lemma age_eq (H₀ : ℝ) (E : ℝ → ℝ) : age H₀ E = (1 / H₀) * age 1 E"
+            },
+            {
+              "text": "age_reducedHubble_einsteinDeSitter",
+              "fullName": "Cosmology.FLRW.FriedmannEquation.age_reducedHubble_einsteinDeSitter",
+              "kind": "lemma",
+              "line": 74,
+              "doc": "In a universe of matter alone (the Einstein-de Sitter universe), with reduced Hubble function `E(x) = x^(-3/2)`, the age of the universe is `t₀ = 2 / (3 H₀)`.",
+              "signature": "lemma age_reducedHubble_einsteinDeSitter (H₀ : ℝ) :\n    age H₀ (reducedHubble 0 1 0 0) = 2 / (3 * H₀)"
+            },
+            {
+              "text": "age_reducedHubble_radiation",
+              "fullName": "Cosmology.FLRW.FriedmannEquation.age_reducedHubble_radiation",
+              "kind": "lemma",
+              "line": 92,
+              "doc": "In a universe of radiation alone, with reduced Hubble function `E(x) = x⁻²`, the age of the universe is `t₀ = 1 / (2 H₀)`.",
+              "signature": "lemma age_reducedHubble_radiation (H₀ : ℝ) :\n    age H₀ (reducedHubble 0 0 1 0) = 1 / (2 * H₀)"
             }
           ],
           "exists": true
@@ -7820,7 +7836,7 @@
               "text": "ElectromagneticPotential",
               "fullName": "Electromagnetism.ElectromagneticPotential",
               "kind": "structure",
-              "line": 72,
+              "line": 71,
               "doc": "The electromagnetic potential is a tensor `A^μ`.",
               "signature": "structure ElectromagneticPotential (d : ℕ := 3) where\n  val : SpaceTime d → Lorentz.Vector d"
             },
@@ -7828,7 +7844,7 @@
               "text": "eq_of_val_eq",
               "fullName": "Electromagnetism.ElectromagneticPotential.eq_of_val_eq",
               "kind": "lemma",
-              "line": 88,
+              "line": 87,
               "doc": null,
               "signature": "lemma eq_of_val_eq (A B : ElectromagneticPotential d) (h : A.val = B.val) : A = B"
             },
@@ -7836,7 +7852,7 @@
               "text": "add_val",
               "fullName": "Electromagnetism.ElectromagneticPotential.add_val",
               "kind": "lemma",
-              "line": 114,
+              "line": 113,
               "doc": null,
               "signature": "lemma add_val {d} (A B : ElectromagneticPotential d) :\n    (A + B).val = A.val + B.val"
             },
@@ -7844,7 +7860,7 @@
               "text": "neg_val",
               "fullName": "Electromagnetism.ElectromagneticPotential.neg_val",
               "kind": "lemma",
-              "line": 125,
+              "line": 124,
               "doc": null,
               "signature": "lemma neg_val {d} (A : ElectromagneticPotential d) :\n    (- A).val = - A.val"
             },
@@ -7852,7 +7868,7 @@
               "text": "sub_val",
               "fullName": "Electromagnetism.ElectromagneticPotential.sub_val",
               "kind": "lemma",
-              "line": 136,
+              "line": 135,
               "doc": null,
               "signature": "lemma sub_val {d} (A B : ElectromagneticPotential d) :\n    (A - B).val = A.val - B.val"
             },
@@ -7860,7 +7876,7 @@
               "text": "smul_val",
               "fullName": "Electromagnetism.ElectromagneticPotential.smul_val",
               "kind": "lemma",
-              "line": 166,
+              "line": 165,
               "doc": null,
               "signature": "lemma smul_val {d} (r : ℝ) (A : ElectromagneticPotential d) :\n    (r • A).val = r • A.val"
             }
@@ -7906,7 +7922,7 @@
               "text": "ofScalarPotential",
               "fullName": "Electromagnetism.ElectromagneticPotential.ofScalarPotential",
               "kind": "def",
-              "line": 181,
+              "line": 180,
               "doc": "The electromagnetic potential from a scalar potential, where the vector potential is set to zero.",
               "signature": "noncomputable def ofScalarPotential {d} (c : SpeedOfLight)\n    (ϕ : Time → Space d → ℝ) : ElectromagneticPotential d where"
             },
@@ -7914,7 +7930,7 @@
               "text": "ofVectorPotential",
               "fullName": "Electromagnetism.ElectromagneticPotential.ofVectorPotential",
               "kind": "def",
-              "line": 195,
+              "line": 194,
               "doc": "The electromagnetic potential from a vector potential, where the scalar potential is set equal to zero.",
               "signature": "noncomputable def ofVectorPotential {d} (c : SpeedOfLight)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    ElectromagneticPotential d where"
             },
@@ -7922,7 +7938,7 @@
               "text": "ofPotentials",
               "fullName": "Electromagnetism.ElectromagneticPotential.ofPotentials",
               "kind": "def",
-              "line": 209,
+              "line": 208,
               "doc": "The creation of an electromagnetic potential from the non-relativistic potentials.",
               "signature": "noncomputable def ofPotentials {d} (c : SpeedOfLight) (ϕ : Time → Space d → ℝ)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    ElectromagneticPotential d where"
             },
@@ -7930,7 +7946,7 @@
               "text": "ofStaticScalarPotential",
               "fullName": "Electromagnetism.ElectromagneticPotential.ofStaticScalarPotential",
               "kind": "def",
-              "line": 189,
+              "line": 188,
               "doc": "The creation of an electromagnetic potential from a static scalar potential.",
               "signature": "noncomputable def ofStaticScalarPotential {d} (c : SpeedOfLight)\n    (ϕ : Space d → ℝ) : ElectromagneticPotential d"
             },
@@ -7938,7 +7954,7 @@
               "text": "ofStaticVectorPotential",
               "fullName": "Electromagnetism.ElectromagneticPotential.ofStaticVectorPotential",
               "kind": "def",
-              "line": 204,
+              "line": 203,
               "doc": "The creation of an electromagnetic potential from a static vector potential.",
               "signature": "noncomputable def ofStaticVectorPotential {d} (c : SpeedOfLight)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) : ElectromagneticPotential d"
             },
@@ -7946,7 +7962,7 @@
               "text": "ofStaticPotentials",
               "fullName": "Electromagnetism.ElectromagneticPotential.ofStaticPotentials",
               "kind": "def",
-              "line": 227,
+              "line": 226,
               "doc": "The creation of of an electromagnetic potential from static potentials.",
               "signature": "noncomputable def ofStaticPotentials {d} (c : SpeedOfLight) (ϕ : Space d → ℝ)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) : ElectromagneticPotential d"
             },
@@ -7954,7 +7970,7 @@
               "text": "ofPotentials_eq_add",
               "fullName": "Electromagnetism.ElectromagneticPotential.ofPotentials_eq_add",
               "kind": "lemma",
-              "line": 217,
+              "line": 216,
               "doc": null,
               "signature": "lemma ofPotentials_eq_add {d} (c : SpeedOfLight) (ϕ : Time → Space d → ℝ)\n    (A : Time → Space d → EuclideanSpace ℝ (Fin d)) :\n    ofPotentials c ϕ A = ofScalarPotential c ϕ + ofVectorPotential c A"
             }
@@ -11866,7 +11882,7 @@
               "text": "positionOperator",
               "fullName": "positionOperator",
               "kind": "def",
-              "line": 351,
+              "line": 350,
               "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ xᵢ`.",
               "signature": "def positionOperator : SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ"
             }
@@ -12685,7 +12701,7 @@
               "text": "positionCLM",
               "fullName": "QuantumMechanics.positionCLM",
               "kind": "def",
-              "line": 79,
+              "line": 78,
               "doc": "Component `i` of the position operator is the continuous linear map from `𝓢(Space d, ℂ)` to itself which maps `ψ` to `xᵢψ`.",
               "signature": "def positionCLM : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)"
             },
@@ -12697,7 +12713,7 @@
               "text": "positionCLM_apply",
               "fullName": "QuantumMechanics.positionCLM_apply",
               "kind": "lemma",
-              "line": 95,
+              "line": 94,
               "doc": null,
               "signature": "lemma positionCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐱 i ψ x = x i * ψ x"
             },
@@ -12705,7 +12721,7 @@
               "text": "positionSqCLM_eq",
               "fullName": "QuantumMechanics.positionSqCLM_eq",
               "kind": "lemma",
-              "line": 150,
+              "line": 149,
               "doc": null,
               "signature": "lemma positionSqCLM_eq {d : ℕ} (ε : ℝˣ) :\n    ∑ i, 𝐱 i ∘L 𝐱 i = 𝐫₀ ε 2 - ε.1 ^ 2 • ContinuousLinearMap.id ℂ 𝓢(Space d, ℂ)"
             },
@@ -12713,7 +12729,7 @@
               "text": "positionOperator",
               "fullName": "positionOperator",
               "kind": "def",
-              "line": 351,
+              "line": 350,
               "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ xᵢ`.",
               "signature": "def positionOperator : SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ"
             },
@@ -12725,7 +12741,7 @@
               "text": "positionOperator_hasDenseDomain",
               "fullName": "positionOperator_hasDenseDomain",
               "kind": "lemma",
-              "line": 357,
+              "line": 356,
               "doc": null,
               "signature": "lemma positionOperator_hasDenseDomain : (𝓧 μ i).HasDenseDomain"
             },
@@ -12733,7 +12749,7 @@
               "text": "positionOperator_isSelfAdjoint",
               "fullName": "positionOperator_isSelfAdjoint",
               "kind": "lemma",
-              "line": 360,
+              "line": 359,
               "doc": null,
               "signature": "lemma positionOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] : IsSelfAdjoint (𝓧 μ i)"
             },
@@ -12741,7 +12757,7 @@
               "text": "positionOperator_isUnbounded",
               "fullName": "positionOperator_isUnbounded",
               "kind": "lemma",
-              "line": 363,
+              "line": 362,
               "doc": null,
               "signature": "lemma positionOperator_isUnbounded [IsFiniteMeasureOnCompacts μ] : (𝓧 μ i).IsUnbounded"
             }
@@ -12756,7 +12772,7 @@
               "text": "radiusRegPowCLM",
               "fullName": "QuantumMechanics.radiusRegPowCLM",
               "kind": "def",
-              "line": 117,
+              "line": 116,
               "doc": "The radius operator to power `s`, regularized by `ε ≠ 0`, is the continuous linear map from `𝓢(Space d, ℂ)` to itself which maps `ψ` to `(‖x‖² + ε²)^(s/2) • ψ`.",
               "signature": "def radiusRegPowCLM {d : ℕ} (ε : ℝˣ) (s : ℝ) : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)"
             },
@@ -12768,7 +12784,7 @@
               "text": "radiusRegPowCLM_comp_eq",
               "fullName": "QuantumMechanics.radiusRegPowCLM_comp_eq",
               "kind": "lemma",
-              "line": 139,
+              "line": 138,
               "doc": null,
               "signature": "lemma radiusRegPowCLM_comp_eq {d : ℕ} (ε : ℝˣ) (s t : ℝ) :\n    𝐫₀[d] ε s ∘L 𝐫₀ ε t = 𝐫₀ ε (s+t)"
             },
@@ -12776,7 +12792,7 @@
               "text": "radiusPowLM",
               "fullName": "QuantumMechanics.radiusPowLM",
               "kind": "def",
-              "line": 161,
+              "line": 160,
               "doc": "The radius operator to power `s` is the linear map from `𝓢(Space d, ℂ)` to `Space d → ℂ` that maps `ψ` to `x ↦ ‖x‖ˢψ(x)` (which is 'nearly' Schwartz for general `s`).",
               "signature": "def radiusPowLM {d : ℕ} (s : ℝ) : 𝓢(Space d, ℂ) →ₗ[ℂ] Space d → ℂ where"
             },
@@ -12788,7 +12804,7 @@
               "text": "radiusPowLM_apply_memHS",
               "fullName": "QuantumMechanics.radiusPowLM_apply_memHS",
               "kind": "lemma",
-              "line": 199,
+              "line": 198,
               "doc": "`x ↦ ‖x‖ˢψ(x)` is square-integrable provided `s` is not too negative.",
               "signature": "lemma radiusPowLM_apply_memHS {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (a : ℕ)\n    (hψ : ψ ∈ PolyBddSchwartzMap d a) (h : 0 < d + 2 * (a + s)) :\n    MemHS (𝐫 s ψ)"
             },
@@ -12796,7 +12812,7 @@
               "text": "radiusRegPow_tendsto_radiusPow",
               "fullName": "QuantumMechanics.radiusRegPow_tendsto_radiusPow",
               "kind": "lemma",
-              "line": 285,
+              "line": 284,
               "doc": "`𝐫[ε,s] ψ` converges pointwise to `𝐫[s] ψ` as `ε → 0` except perhaps at `x = 0`.",
               "signature": "lemma radiusRegPow_tendsto_radiusPow {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) {x : Space d}\n    (hx : x ≠ 0) : Tendsto (fun ε ↦ 𝐫₀ ε s ψ x) nhdsZeroUnits (nhds (𝐫 s ψ x))"
             },
@@ -12804,7 +12820,7 @@
               "text": "radiusRegPowOperator",
               "fullName": "radiusRegPowOperator",
               "kind": "def",
-              "line": 372,
+              "line": 371,
               "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ (‖x‖² + ε²)^(s/2)`.",
               "signature": "def radiusRegPowOperator (ε : ℝˣ) (s : ℝ) :\n    SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ"
             },
@@ -12812,7 +12828,7 @@
               "text": "radiusRegPowOperator_isSelfAdjoint",
               "fullName": "radiusRegPowOperator_isSelfAdjoint",
               "kind": "lemma",
-              "line": 382,
+              "line": 381,
               "doc": null,
               "signature": "lemma radiusRegPowOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] (ε : ℝˣ) (s : ℝ) :\n    IsSelfAdjoint (𝓡₀ μ ε s)"
             },
@@ -12820,7 +12836,7 @@
               "text": "radiusPowOperator",
               "fullName": "radiusPowOperator",
               "kind": "def",
-              "line": 395,
+              "line": 394,
               "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ ‖x‖ˢ`.",
               "signature": "def radiusPowOperator (s : ℝ) : SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ"
             },
@@ -12828,7 +12844,7 @@
               "text": "radiusPowOperator_isSelfAdjoint",
               "fullName": "radiusPowOperator_isSelfAdjoint",
               "kind": "lemma",
-              "line": 404,
+              "line": 403,
               "doc": null,
               "signature": "lemma radiusPowOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] (s : ℝ) :\n    IsSelfAdjoint (𝓡 μ s)"
             },
@@ -12836,7 +12852,7 @@
               "text": "radiusPowOperator_domain_ge",
               "fullName": "radiusPowOperator_domain_ge",
               "kind": "lemma",
-              "line": 426,
+              "line": 425,
               "doc": null,
               "signature": "lemma radiusPowOperator_domain_ge {d : ℕ} (s : ℝ) :\n    PolyBddSchwartzSubmodule d ⌊1 - d / 2 - s⌋.toNat ≤ (radiusPowOperator volume s).domain"
             }
@@ -12851,7 +12867,7 @@
               "text": "momentumCLM",
               "fullName": "QuantumMechanics.momentumCLM",
               "kind": "def",
-              "line": 71,
+              "line": 69,
               "doc": "Component `i` of the momentum operator is the continuous linear map from `𝓢(Space d, ℂ)` to itself which maps `ψ` to `-iℏ ∂ᵢψ`.",
               "signature": "def momentumCLM : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)"
             },
@@ -12863,7 +12879,7 @@
               "text": "momentumCLM_apply",
               "fullName": "QuantumMechanics.momentumCLM_apply",
               "kind": "lemma",
-              "line": 84,
+              "line": 82,
               "doc": null,
               "signature": "lemma momentumCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐩 i ψ x = -I * ℏ * ∂[i] ψ x"
             },
@@ -12871,7 +12887,7 @@
               "text": "momentumOperator",
               "fullName": "QuantumMechanics.momentumOperator",
               "kind": "def",
-              "line": 99,
+              "line": 97,
               "doc": "The momentum operator as a LinearPMap with domain the Schwartz submodule.",
               "signature": "def momentumOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d where"
             },
@@ -12883,7 +12899,7 @@
               "text": "momentumOperator_apply",
               "fullName": "QuantumMechanics.momentumOperator_apply",
               "kind": "lemma",
-              "line": 106,
+              "line": 104,
               "doc": null,
               "signature": "lemma momentumOperator_apply (ψ : SchwartzSubmodule d) :\n    𝓟 i ψ = schwartzEquiv volume (𝐩 i ((schwartzEquiv volume).symm ψ))"
             },
@@ -12891,7 +12907,7 @@
               "text": "momentumOperator_hasDenseDomain",
               "fullName": "QuantumMechanics.momentumOperator_hasDenseDomain",
               "kind": "lemma",
-              "line": 116,
+              "line": 114,
               "doc": null,
               "signature": "lemma momentumOperator_hasDenseDomain : (𝓟 i).HasDenseDomain"
             },
@@ -12899,7 +12915,7 @@
               "text": "momentumOperator_isSymmetric",
               "fullName": "QuantumMechanics.momentumOperator_isSymmetric",
               "kind": "lemma",
-              "line": 118,
+              "line": 116,
               "doc": null,
               "signature": "lemma momentumOperator_isSymmetric : (𝓟 i).IsSymmetric"
             },
@@ -12907,7 +12923,7 @@
               "text": "momentumOperator_isUnbounded",
               "fullName": "QuantumMechanics.momentumOperator_isUnbounded",
               "kind": "lemma",
-              "line": 156,
+              "line": 154,
               "doc": null,
               "signature": "lemma momentumOperator_isUnbounded : (𝓟 i).IsUnbounded"
             },
@@ -12915,7 +12931,7 @@
               "text": "momentumSqOperator",
               "fullName": "QuantumMechanics.momentumSqOperator",
               "kind": "def",
-              "line": 162,
+              "line": 160,
               "doc": "The square of the momentum operator.",
               "signature": "def momentumSqOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d"
             },
@@ -12923,7 +12939,7 @@
               "text": "momentumSqOperator_domain_eq",
               "fullName": "QuantumMechanics.momentumSqOperator_domain_eq",
               "kind": "lemma",
-              "line": 168,
+              "line": 166,
               "doc": null,
               "signature": "lemma momentumSqOperator_domain_eq : momentumSqOperator.domain = SchwartzSubmodule d"
             }
@@ -25521,7 +25537,7 @@
               "text": "ReferenceFrame",
               "fullName": "ClassicalMechanics.ReferenceFrame",
               "kind": "structure",
-              "line": 52,
+              "line": 53,
               "doc": "A time origin and a time-indexed spatial origin and basis in `d`-dimensional space.",
               "signature": "structure ReferenceFrame (d : ℕ) where\n  timeOrigin : Time\n  origin : Time → Space d\n  origin_smooth : ContMDiff 𝓘(ℝ) (𝓡 d) ∞ origin\n  basis : Time → Module.Basis (Fin d) ℝ (EuclideanSpace ℝ (Fin d))\n  basis_smooth : ∀ i, ContMDiff 𝓘(ℝ)…"
             },
@@ -25568,7 +25584,7 @@
               "text": "ReferenceFrame.Orthonormal",
               "fullName": "ClassicalMechanics.ReferenceFrame.Orthonormal",
               "kind": "def",
-              "line": 75,
+              "line": 76,
               "doc": "Whether the frame's coordinate basis is orthonormal at every time.",
               "signature": "def Orthonormal : Prop"
             }
@@ -25583,7 +25599,7 @@
               "text": "ReferenceFrame.IsInertial",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial",
               "kind": "structure",
-              "line": 91,
+              "line": 92,
               "doc": "Whether a reference frame is related to its initial grid by uniform translation alone.",
               "signature": "structure IsInertial (frame : ReferenceFrame d) : Prop where\n  velocity_constant : frame.velocity.IsConst\n  basis_constant : frame.basis.IsConst"
             },
@@ -25604,7 +25620,7 @@
               "text": "IsInertial.velocity",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial.velocity",
               "kind": "def",
-              "line": 102,
+              "line": 103,
               "doc": "The time-independent velocity of an inertial frame's coordinate origin.",
               "signature": "def velocity : EuclideanSpace ℝ (Fin d)"
             }
@@ -25619,7 +25635,7 @@
               "text": "IsInertial.origin_vsub_eq",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial.origin_vsub_eq",
               "kind": "lemma",
-              "line": 106,
+              "line": 107,
               "doc": "The origin of an inertial frame moves by elapsed time times its constant velocity.",
               "signature": "lemma origin_vsub_eq (t₁ t₂ : Time) :\n    frame.origin t₂ -ᵥ frame.origin t₁ = (t₂ -ᵥ t₁) • h.velocity"
             }
@@ -25634,7 +25650,7 @@
               "text": "ReferenceFrame.Vector",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector",
               "kind": "structure",
-              "line": 148,
+              "line": 149,
               "doc": "The `d` real components used to express a vector quantity relative to `frame`.",
               "signature": "structure Vector (frame : ReferenceFrame d) where\n  components : Fin d → ℝ"
             },
@@ -25645,7 +25661,7 @@
               "text": "componentEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.componentEquiv",
               "kind": "def",
-              "line": 157,
+              "line": 158,
               "doc": "Equivalence between frame vectors and coordinate components",
               "signature": "def componentEquiv : frame.Vector ≃ (Fin d → ℝ)"
             },
@@ -25653,7 +25669,7 @@
               "text": "componentLinearEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.componentLinearEquiv",
               "kind": "def",
-              "line": 170,
+              "line": 171,
               "doc": "Linear equivalence between frame vectors and coordinate components.",
               "signature": "def componentLinearEquiv : frame.Vector ≃ₗ[ℝ] (Fin d → ℝ)"
             }
@@ -25683,7 +25699,7 @@
               "text": "Vector.dispEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.dispEquiv",
               "kind": "def",
-              "line": 178,
+              "line": 179,
               "doc": "Equivalence between frame vectors and geometric displacements in space, defined by the frame's basis at time coordinate `t`.",
               "signature": "def dispEquiv (t : ℝ) : frame.Vector ≃ₗ[ℝ] EuclideanSpace ℝ (Fin d)"
             },
@@ -25691,7 +25707,7 @@
               "text": "Vector.dispIsometry",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.dispIsometry",
               "kind": "def",
-              "line": 204,
+              "line": 205,
               "doc": "The linear isometry from frame vectors to geometric displacements at time `t`.",
               "signature": "def dispIsometry (t : ℝ) : frame.Vector ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin d)"
             }
@@ -25732,7 +25748,7 @@
               "text": "norm_euclidean_if_orthonormal",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.norm_euclidean_if_orthonormal",
               "kind": "lemma",
-              "line": 218,
+              "line": 219,
               "doc": "In an orthonormal frame, the squared norm is the sum of squared components.",
               "signature": "lemma norm_euclidean_if_orthonormal : frame.Orthonormal →\n    ∀ v : frame.Vector, ‖v‖^2 = ∑ i, (v.components i)^2"
             },
@@ -25740,7 +25756,7 @@
               "text": "inner_euclidean_if_orthonormal",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal",
               "kind": "lemma",
-              "line": 208,
+              "line": 209,
               "doc": "In an orthonormal frame, the inner product is the sum of component products.",
               "signature": "lemma inner_euclidean_if_orthonormal : frame.Orthonormal →\n    ∀ v w : frame.Vector, ⟪v, w⟫ = ∑ i, v.components i * w.components i"
             }
@@ -25758,7 +25774,7 @@
               "text": "ReferenceFrame.timeEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.timeEquiv",
               "kind": "def",
-              "line": 71,
+              "line": 72,
               "doc": "Convert a frame's real-valued time coordinate into an instant in affine time.",
               "signature": "def timeEquiv : ℝ ≃ᵃ[ℝ] Time"
             }
@@ -25773,7 +25789,7 @@
               "text": "IsInertial.of_relative_motion",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial.of_relative_motion",
               "kind": "lemma",
-              "line": 118,
+              "line": 119,
               "doc": "A frame with fixed axes moving uniformly relative to an inertial frame is inertial, with velocity given by addition of the ambient velocities.",
               "signature": "lemma of_relative_motion {other : ReferenceFrame d} {u : EuclideanSpace ℝ (Fin d)}\n    (hrel : ∀ t₁ t₂, (other.origin t₂ -ᵥ frame.origin t₂) -\n      (other.origin t₁ -ᵥ frame.origin t₁) = (t₂ -ᵥ t₁) • u)\n    (hbasis : ∀ t₁ t₂, other.basis …"
             }
@@ -26375,7 +26391,7 @@
               "text": "distCurl",
               "fullName": "Space.distCurl",
               "kind": "def",
-              "line": 841,
+              "line": 839,
               "doc": "The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.",
               "signature": "noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →ₗ[ℝ]\n    (Space) →d[ℝ] (EuclideanSpace ℝ (Fin 3)) where"
             }
@@ -26791,7 +26807,7 @@
               "text": "timeSlice",
               "fullName": "SpaceTime.timeSlice",
               "kind": "def",
-              "line": 36,
+              "line": 35,
               "doc": "The timeslice of a function `SpaceTime d → M` forming a function `Time → Space d → M`.",
               "signature": "def timeSlice {d : ℕ} {M : Type} (c : SpeedOfLight := 1) :\n    (SpaceTime d → M) ≃ (Time → Space d → M) where"
             },
@@ -26799,7 +26815,7 @@
               "text": "timeSliceLinearEquiv",
               "fullName": "SpaceTime.timeSliceLinearEquiv",
               "kind": "def",
-              "line": 88,
+              "line": 87,
               "doc": "The timeslice of a function `SpaceTime d → M` forming a function `Time → Space d → M`, as a linear equivalence.",
               "signature": "def timeSliceLinearEquiv {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]\n    (c : SpeedOfLight := 1) :\n    (SpaceTime d → M) ≃ₗ[ℝ] (Time → Space d → M) where"
             },
@@ -26807,7 +26823,7 @@
               "text": "timeSliceOfDist",
               "fullName": "SpaceTime.timeSliceOfDist",
               "kind": "def",
-              "line": 122,
+              "line": 121,
               "doc": "The time slice of a distribution on `SpaceTime d` to form a distribution on `Time × Space d`.",
               "signature": "noncomputable def timeSliceOfDist {F} [NormedAddCommGroup F] [NormedSpace ℝ F]\n    (c : SpeedOfLight := 1) :\n    Distribution (⟨Set.univ (α := SpaceTime d), isOpen_univ⟩) F ⊤ ≃L[ℝ]\n    Distribution (⟨Set.univ (α := Time × Space d), isOpen_…"
             },
@@ -26815,7 +26831,7 @@
               "text": "timeSliceOfTempDist",
               "fullName": "SpaceTime.timeSliceOfTempDist",
               "kind": "def",
-              "line": 146,
+              "line": 145,
               "doc": "The time slice of a tempered distribution on `SpaceTime d` to form a distribution on `Time × Space d`.",
               "signature": "noncomputable def timeSliceOfTempDist {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]\n    (c : SpeedOfLight := 1) :\n    ((SpaceTime d) →d[ℝ] M) ≃L[ℝ] ((Time × Space d) →d[ℝ] M) where"
             }
@@ -33211,7 +33227,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 779,
+      "leanFiles": 780,
       "hasApiMap": false
     },
     {
@@ -33496,7 +33512,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 90,
+      "leanFiles": 91,
       "hasApiMap": false
     },
     {
@@ -34451,7 +34467,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 947,
+      "leanFiles": 950,
       "hasApiMap": false
     },
     {
@@ -35446,7 +35462,7 @@
     },
     {
       "path": "PhyslibAlpha/QFT",
-      "leanFiles": 20,
+      "leanFiles": 23,
       "hasApiMap": false
     },
     {
@@ -35456,6 +35472,16 @@
     },
     {
       "path": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion",
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/QFT/Euclidean",
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/QFT/Euclidean/DiracTwoDimension",
       "leanFiles": 3,
       "hasApiMap": false
     },
