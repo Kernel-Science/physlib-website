@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "d3aebef3a7139d5d835342b63aef84b1150defaa",
+  "revision": "c3f8e020ec214c527a5e400cdc9d28bf67cf5cde",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3393,6 +3393,7 @@
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
     "Physlib/Mathematics/ForMathlib/Integration/Basic.lean",
     "Physlib/Mathematics/ForMathlib/IsConst.lean",

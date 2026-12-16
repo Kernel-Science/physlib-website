@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "d3aebef3a7139d5d835342b63aef84b1150defaa",
-  "generatedAt": "2026-12-16T14:31:13.384Z",
+  "commit": "c3f8e020ec214c527a5e400cdc9d28bf67cf5cde",
+  "generatedAt": "2026-12-16T22:55:58.883Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -33227,7 +33227,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 780,
+      "leanFiles": 781,
       "hasApiMap": false
     },
     {
@@ -33512,7 +33512,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 91,
+      "leanFiles": 92,
       "hasApiMap": false
     },
     {
@@ -33537,7 +33537,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 43,
+      "leanFiles": 44,
       "hasApiMap": false
     },
     {
@@ -33572,12 +33572,12 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace",
-      "leanFiles": 7,
+      "leanFiles": 8,
       "hasApiMap": false
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
