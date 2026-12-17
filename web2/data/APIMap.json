@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "c3f8e020ec214c527a5e400cdc9d28bf67cf5cde",
-  "generatedAt": "2026-12-16T22:55:58.883Z",
+  "commit": "46d554400d624434db20552d97d811e7e0d33ca5",
+  "generatedAt": "2026-12-17T09:00:50.655Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -23,7 +23,7 @@
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] U(1) is the group\nof unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of two global\ngauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] U(1) is the group\nof unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of two global\ngauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nOn four-dimensional spacetime, taking the Taylor series at x defines a group homomorphism J\nfrom the smooth gauge transformations of the geometric formulation to G_J. The jet J(U) has\nvalue U(x) at x and Maurer–Cartan form ω_μ(J(U)) = J((∂_μ U) U⁻¹). [29]\n\nEach component A_μ of a smooth gauge potential gives a Lie algebra jet J(A_μ). Transforming\nthe potential by U and then taking its jet gives the same result as transforming the jet by\nJ(U): J(A_μ) ↦ J(U) J(A_μ) J(U)⁻¹ − ω_μ(J(U)). The same law holds for a connection on the\ntrivial bundle via its potential on the identity section. [30]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
             }
           ]
         }
@@ -710,6 +710,84 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 29,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.gaugeJetAt",
+              "fullName": "GlobalGaugeGroup.gaugeJetAt",
+              "kind": "def",
+              "line": 105,
+              "doc": "The jet at a spacetime point of a smooth local gauge transformation, as a homomorphism from smooth local gauge transformations to the jet gauge group.",
+              "signature": "noncomputable def gaugeJetAt (x₀ : SpaceTime) :\n    G.smoothLocalGaugeTransforms 3 →* G.gaugeJetGroup where"
+            },
+            {
+              "text": "GlobalGaugeGroup.evalGaugeJet_gaugeJetAt",
+              "fullName": "GlobalGaugeGroup.evalGaugeJet_gaugeJetAt",
+              "kind": "lemma",
+              "line": 139,
+              "doc": "Evaluating the jet of a smooth local gauge transformation at the base point recovers its value at that point.",
+              "signature": "lemma evalGaugeJet_gaugeJetAt (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3) :\n    G.evalGaugeJet (G.gaugeJetAt x₀ U) = U.1 x₀"
+            },
+            {
+              "text": "GlobalGaugeGroup.maurerCartan_gaugeJetAt",
+              "fullName": "GlobalGaugeGroup.maurerCartan_gaugeJetAt",
+              "kind": "lemma",
+              "line": 145,
+              "doc": "The Maurer–Cartan form of the jet of a smooth local gauge transformation is the Taylor series of its right logarithmic derivative.",
+              "signature": "lemma maurerCartan_gaugeJetAt (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3)\n    (μ : Fin 1 ⊕ Fin 3) :\n    (G.maurerCartan (G.gaugeJetAt x₀ U) μ : Matrix κ κ SpaceTimeAlgebra) =\n      taylorSeriesMatrix x₀ fun x =>\n        (rightLog…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 30,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.GaugePotential.jetAt",
+              "fullName": "GlobalGaugeGroup.GaugePotential.jetAt",
+              "kind": "def",
+              "line": 172,
+              "doc": "The Lie algebra jet at a spacetime point of a smooth gauge potential in a coordinate direction, obtained by taking the entrywise Taylor series of its component.",
+              "signature": "noncomputable def GaugePotential.jetAt (A : G.GaugePotential 3) (x₀ : SpaceTime)\n    (μ : Fin 1 ⊕ Fin 3) : G.jetLieSubalgebra"
+            },
+            {
+              "text": "GlobalGaugeGroup.GaugePotential.jetAt_smul",
+              "fullName": "GlobalGaugeGroup.GaugePotential.jetAt_smul",
+              "kind": "lemma",
+              "line": 201,
+              "doc": "Taking the jet at a spacetime point intertwines the geometric gauge action on potentials with the adjoint action and Maurer–Cartan shift on Lie algebra jets.",
+              "signature": "lemma GaugePotential.jetAt_smul (U : G.smoothLocalGaugeTransforms 3) (A : G.GaugePotential 3)\n    (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (U • A).jetAt x₀ μ =\n      G.adjointJ (G.gaugeJetAt x₀ U) (A.jetAt x₀ μ) -\n        G.maurerCartan …"
+            },
+            {
+              "text": "GlobalGaugeGroup.GaugePotential.neg_I_smul_jetAt_smul",
+              "fullName": "GlobalGaugeGroup.GaugePotential.neg_I_smul_jetAt_smul",
+              "kind": "lemma",
+              "line": 223,
+              "doc": "In the physics convention `a = −i A`, taking the jet intertwines the gauge action with `J(U) a_μ J(U)⁻¹ + i ω_μ(J(U))`.",
+              "signature": "lemma GaugePotential.neg_I_smul_jetAt_smul (U : G.smoothLocalGaugeTransforms 3)\n    (A : G.GaugePotential 3) (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (-Complex.I) • ((U • A).jetAt x₀ μ : Matrix κ κ SpaceTimeAlgebra) =\n      ((G.gaugeJetA…"
+            },
+            {
+              "text": "GlobalGaugeGroup.TrivialConnection.jetAt",
+              "fullName": "GlobalGaugeGroup.TrivialConnection.jetAt",
+              "kind": "def",
+              "line": 235,
+              "doc": "The Lie algebra jet at a spacetime point of a smooth trivial-bundle connection in a coordinate direction, defined via its potential on the identity section.",
+              "signature": "noncomputable def TrivialConnection.jetAt (c : G.TrivialConnection 3) (x₀ : SpaceTime)\n    (μ : Fin 1 ⊕ Fin 3) : G.jetLieSubalgebra"
+            },
+            {
+              "text": "GlobalGaugeGroup.TrivialConnection.jetAt_smul",
+              "fullName": "GlobalGaugeGroup.TrivialConnection.jetAt_smul",
+              "kind": "lemma",
+              "line": 241,
+              "doc": "Taking the jet at a spacetime point intertwines the gauge action on trivial-bundle connections with the adjoint action and Maurer–Cartan shift on Lie algebra jets.",
+              "signature": "lemma TrivialConnection.jetAt_smul (U : G.smoothLocalGaugeTransforms 3)\n    (c : G.TrivialConnection 3) (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (U • c).jetAt x₀ μ =\n      G.adjointJ (G.gaugeJetAt x₀ U) (c.jetAt x₀ μ) -\n        G.maurerC…"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -720,7 +798,7 @@
         },
         {
           "index": 2,
-          "text": "Wikipedia, Mathematical descriptions of the electromagnetic field, Gauge freedom, https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field#Gauge_freedom",
+          "text": "Wikipedia, Mathematical descriptions of the electromagnetic field, [Gauge freedom](https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field#Gauge_freedom)",
           "apiMap": null
         },
         {
@@ -730,17 +808,17 @@
         },
         {
           "index": 4,
-          "text": "Wikipedia, Gauge theory, https://en.wikipedia.org/wiki/Gauge_theory",
+          "text": "Wikipedia, Gauge theory, <https://en.wikipedia.org/wiki/Gauge_theory>",
           "apiMap": null
         },
         {
           "index": 5,
-          "text": "Physlib GitHub issue #859, https://github.com/leanprover-community/physlib/issues/859",
+          "text": "Physlib GitHub issue #859, <https://github.com/leanprover-community/physlib/issues/859>",
           "apiMap": null
         },
         {
           "index": 6,
-          "text": "Physlib GitHub issue #1978, https://github.com/leanprover-community/physlib/issues/1978",
+          "text": "Physlib GitHub issue #1978, <https://github.com/leanprover-community/physlib/issues/1978>",
           "apiMap": null
         }
       ],
@@ -923,6 +1001,20 @@
           "done": true,
           "citations": [
             14
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            29
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            30
           ],
           "alpha": true
         },
@@ -28564,7 +28656,7 @@
               "text": "energyVariance_eq_meanSquareEnergy_sub_meanEnergy_sq",
               "fullName": "CanonicalEnsemble.energyVariance_eq_meanSquareEnergy_sub_meanEnergy_sq",
               "kind": "theorem",
-              "line": 387,
+              "line": 422,
               "doc": "The identity Var(E) = ⟨E²⟩ - ⟨E⟩².",
               "signature": "theorem energyVariance_eq_meanSquareEnergy_sub_meanEnergy_sq\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature) [IsProbabilityMeasure (𝓒.μProd kB T)]\n    (hE_int : Integrable 𝓒.energy (𝓒.μProd kB T))\n    (hE2_int : Integrable (fun i => (\ud835…"
             }
@@ -28640,7 +28732,7 @@
               "text": "helmholtzFreeEnergy_eq_meanEnergy_sub_temp_mul_thermodynamicEntropy",
               "fullName": "CanonicalEnsemble.helmholtzFreeEnergy_eq_meanEnergy_sub_temp_mul_thermodynamicEntropy",
               "kind": "theorem",
-              "line": 174,
+              "line": 209,
               "doc": "The Helmholtz free energy `F` is related to the mean energy `U` and the absolute thermodynamic entropy `S` by the identity `F = U - TS`. This theorem shows that the statistically-defined quantities in this framework correctly satisfy this principle of thermodynamics.",
               "signature": "theorem helmholtzFreeEnergy_eq_meanEnergy_sub_temp_mul_thermodynamicEntropy\n    (T : Temperature) (hT : 0 < T.val)\n    [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (hE : Integrable 𝓒.energy (𝓒.μProd kB T)) :\n    𝓒.helmholtzFreeEn…"
             }
@@ -28655,7 +28747,7 @@
               "text": "meanEnergy_eq_neg_deriv_log_Z_of_beta",
               "fullName": "CanonicalEnsemble.meanEnergy_eq_neg_deriv_log_Z_of_beta",
               "kind": "theorem",
-              "line": 362,
+              "line": 397,
               "doc": "The mean energy can also be expressed as the negative derivative of the logarithm of the *physical* partition function with respect to β. This follows from the fact that the physical and mathematical partition functions differ only by a constant factor, which vanishes upon differentiation.",
               "signature": "theorem meanEnergy_eq_neg_deriv_log_Z_of_beta\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature)\n    (hT_pos : 0 < T.val) [IsFiniteMeasure (𝓒.μBolt kB T)] [NeZero 𝓒.μ]\n    (h_fin :\n        ∀ β > 0,\n          IsFiniteMeasure (𝓒.μBolt kB (T…"
             }
@@ -28670,7 +28762,7 @@
               "text": "heatCapacity",
               "fullName": "CanonicalEnsemble.heatCapacity",
               "kind": "def",
-              "line": 418,
+              "line": 453,
               "doc": "The heat capacity (at constant volume) C_V = ∂U/∂T (as a derivWithin on T > 0).",
               "signature": "noncomputable def heatCapacity (𝓒 : CanonicalEnsemble ι) (T : Temperature) : ℝ"
             },
@@ -28678,7 +28770,7 @@
               "text": "fluctuation_dissipation_energy_parametric",
               "fullName": "CanonicalEnsemble.fluctuation_dissipation_energy_parametric",
               "kind": "theorem",
-              "line": 442,
+              "line": 477,
               "doc": "Parametric FDT: C_V = Var(E)/(kB T²), assuming Var(E) = - dU/dβ.",
               "signature": "theorem fluctuation_dissipation_energy_parametric\n    (𝓒 : CanonicalEnsemble ι) (T : Temperature) (hT_pos : 0 < T.val)\n    (h_Var_eq_neg_dUdβ :\n      𝓒.energyVariance kB T = - derivWithin (𝓒.meanEnergyBeta kB) (Set.Ioi 0) (T.β kB : ℝ))\n…"
             }
@@ -33227,7 +33319,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 781,
+      "leanFiles": 787,
       "hasApiMap": false
     },
     {
@@ -33512,7 +33604,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 92,
+      "leanFiles": 93,
       "hasApiMap": false
     },
     {
@@ -33537,7 +33629,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 44,
+      "leanFiles": 45,
       "hasApiMap": false
     },
     {
@@ -33572,12 +33664,12 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace",
-      "leanFiles": 8,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass",
-      "leanFiles": 6,
+      "leanFiles": 7,
       "hasApiMap": false
     },
     {
@@ -33862,7 +33954,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory",
-      "leanFiles": 54,
+      "leanFiles": 59,
       "hasApiMap": false
     },
     {
@@ -33872,7 +33964,7 @@
     },
     {
       "path": "Physlib/ProbabilisticTheory/Classical",
-      "leanFiles": 11,
+      "leanFiles": 13,
       "hasApiMap": false
     },
     {
@@ -33893,6 +33985,11 @@
     {
       "path": "Physlib/ProbabilisticTheory/LocalNet/Interaction",
       "leanFiles": 2,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/ProbabilisticTheory/Measurement",
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -34467,17 +34564,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 950,
+      "leanFiles": 951,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 150,
+      "leanFiles": 151,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 83,
+      "leanFiles": 84,
       "hasApiMap": false
     },
     {
@@ -34502,7 +34599,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 30,
+      "leanFiles": 31,
       "hasApiMap": false
     },
     {

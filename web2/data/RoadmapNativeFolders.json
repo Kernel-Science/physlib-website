@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "c3f8e020ec214c527a5e400cdc9d28bf67cf5cde",
+  "revision": "46d554400d624434db20552d97d811e7e0d33ca5",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2083,6 +2083,7 @@
     {
       "path": "ProbabilisticTheory.Measurement",
       "libraries": [
+        "Physlib",
         "PhyslibAlpha"
       ],
       "apiMaps": []
@@ -3391,6 +3392,7 @@
     "Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Complete.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
@@ -3567,7 +3569,9 @@
     "Physlib/ProbabilisticTheory/Channel/Effect.lean",
     "Physlib/ProbabilisticTheory/Channel/Norm.lean",
     "Physlib/ProbabilisticTheory/Channel/Reversible.lean",
+    "Physlib/ProbabilisticTheory/Classical/ApproxObservables.lean",
     "Physlib/ProbabilisticTheory/Classical/Basic.lean",
+    "Physlib/ProbabilisticTheory/Classical/Channel.lean",
     "Physlib/ProbabilisticTheory/Classical/CompletelyPositive.lean",
     "Physlib/ProbabilisticTheory/Classical/Dirac.lean",
     "Physlib/ProbabilisticTheory/Classical/Effect.lean",
@@ -3587,6 +3591,9 @@
     "Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean",
     "Physlib/ProbabilisticTheory/LocalNet/Interaction/Sum.lean",
     "Physlib/ProbabilisticTheory/LocalNet/QuasilocalOrder.lean",
+    "Physlib/ProbabilisticTheory/Measurement/Basic.lean",
+    "Physlib/ProbabilisticTheory/Measurement/Distribution.lean",
+    "Physlib/ProbabilisticTheory/Measurement/POVM.lean",
     "Physlib/ProbabilisticTheory/OrderUnit/Archimedean.lean",
     "Physlib/ProbabilisticTheory/OrderUnit/Basic.lean",
     "Physlib/ProbabilisticTheory/OrderUnit/Cone.lean",
@@ -4012,6 +4019,7 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
