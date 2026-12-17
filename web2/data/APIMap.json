@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "46d554400d624434db20552d97d811e7e0d33ca5",
-  "generatedAt": "2026-12-17T09:00:50.655Z",
+  "commit": "c908233a1ec6867f687cbdd0d8e06ef8979dcad3",
+  "generatedAt": "2026-12-17T19:47:12.479Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -6425,7 +6425,7 @@
             },
             {
               "title": "Density parameters, the standard model and the age",
-              "body": "The critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. A further\nfluid, such as dark energy, whose density has diluted by a factor g between the two times adds\nthe term Ω_x g to E(x)². [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)); it is 2 / (3 H₀) for matter alone and\n1 / (2 H₀) for radiation alone. [16]"
+              "body": "The critical density of an FLRW model is ρ_cr = 3 H² / (8πG), and the density parameters are\nΩ = ρ / ρ_cr for a cosmic fluid in the model, Ω_K = −k c² / (H² a²), k being the curvature parameter\nof its spatial geometry, and Ω_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant\nas a fluid; folding the cosmological constant into the fluid adds Ω_Λ to its density parameter. [14]\nFor a solution of the Friedmann equations, the first-order equation is the closure relation\nΩ + Ω_Λ + Ω_K = 1 at the times of its interval at which H ≠ 0. [6]\n\nThe standard cosmological model has reduced Hubble function\nE(x)² = Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻², or Ω_Λ + Ω_m (1 + z)³ + Ω_r (1 + z)⁴ + Ω_K (1 + z)² in\nthe redshift z with x = 1 / (1 + z), with H = H₀ E(a / a₀) for a solution of the Friedmann\nequations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two\ntimes of its interval, and with radiation–matter and matter–Λ equality scale factors. A further\nfluid, such as dark energy, whose density has diluted by a factor g between the two times adds\nthe term Ω_x g to E(x)². [15] The age\nof the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)); it is 2 / (3 H₀) for matter alone and\n1 / (2 H₀) for radiation alone. [16]"
             },
             {
               "title": "Energy conditions and acceleration",
@@ -7013,15 +7013,23 @@
               "text": "reducedHubble",
               "fullName": "Cosmology.FLRW.FriedmannEquation.reducedHubble",
               "kind": "def",
-              "line": 68,
+              "line": 70,
               "doc": "The reduced Hubble function `E(x) = √(Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` of the standard cosmological model: the Hubble parameter in units of its value `H₀` at the reference time, as a function of the scale factor `x = a / a₀` in units of its reference value. The four terms are the shares of the cosmological constant, matter, radiation and curvature at the reference time, each diluted by its o…",
               "signature": "noncomputable def reducedHubble (ΩΛ Ωm Ωr ΩK x : ℝ) : ℝ"
+            },
+            {
+              "text": "reducedHubble_one_div_one_add",
+              "fullName": "Cosmology.FLRW.FriedmannEquation.reducedHubble_one_div_one_add",
+              "kind": "lemma",
+              "line": 75,
+              "doc": "The reduced Hubble function in terms of the redshift `z`: at the scale factor `x = 1 / (1 + z)` it is `E = √(Ω_Λ + Ω_m (1 + z)³ + Ω_r (1 + z)⁴ + Ω_K (1 + z)²)`.",
+              "signature": "lemma reducedHubble_one_div_one_add (ΩΛ Ωm Ωr ΩK : ℝ) {z : ℝ} (hz : -1 < z) :\n    reducedHubble ΩΛ Ωm Ωr ΩK (1 / (1 + z)) =\n      √(ΩΛ + Ωm * (1 + z) ^ 3 + Ωr * (1 + z) ^ 4 + ΩK * (1 + z) ^ 2)"
             },
             {
               "text": "FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters",
               "fullName": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters",
               "kind": "lemma",
-              "line": 161,
+              "line": 177,
               "doc": "For a solution of the Friedmann equations whose density is that of matter plus that of radiation, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0` at which `ρ_m(t) = ρ_m(t₀) (a(t₀) / a(t))³` and `ρ_r(t) = ρ_r(t₀) (a(t₀) / a(t))⁴`. Then `H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` with `x = a(t) / a(t₀)` and the density parameters taken at `t₀`.",
               "signature": "lemma sq_hubbleConstant_eq_mul_densityParameters (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : hubbleConstant U.a t₀ ≠ 0)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.…"
             },
@@ -7029,7 +7037,7 @@
               "text": "FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add",
               "fullName": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add",
               "kind": "lemma",
-              "line": 127,
+              "line": 143,
               "doc": "For a solution of the Friedmann equations whose density is that of matter, radiation and one further fluid `F_x`, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0` at which `ρ_m(t) = ρ_m(t₀) (a(t₀) / a(t))³`, `ρ_r(t) = ρ_r(t₀) (a(t₀) / a(t))⁴` and `ρ_x(t) = ρ_x(t₀) g`, where `g` is the factor by which the further fluid has diluted (for example `g = x^(-3(1 + w))` for a c…",
               "signature": "lemma sq_hubbleConstant_eq_mul_densityParameters_add {Fx : CosmicFluid} {g : ℝ}\n    (h : U.FriedmannSolution F Λ G c) (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s + Fx.ρ s)\n    {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I) (hH₀ : hubbleConstant U.a …"
             },
@@ -7037,7 +7045,7 @@
               "text": "FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble",
               "fullName": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble",
               "kind": "lemma",
-              "line": 175,
+              "line": 191,
               "doc": "`H² = H₀² E(a / a₀)²`, under the hypotheses of `sq_hubbleConstant_eq_mul_densityParameters`.",
               "signature": "lemma sq_hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : hubbleConstant U.a t₀ ≠ 0)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.a t₀ / U…"
             },
@@ -7045,7 +7053,7 @@
               "text": "FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble",
               "fullName": "Cosmology.FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble",
               "kind": "lemma",
-              "line": 197,
+              "line": 213,
               "doc": "`H = H₀ E(a / a₀)` for `0 < H₀` and `0 ≤ H`, under the hypotheses of `sq_hubbleConstant_eq_reducedHubble`.",
               "signature": "lemma hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : 0 < hubbleConstant U.a t₀) (hH : 0 ≤ hubbleConstant U.a t)\n    (hm : F…"
             },
@@ -7053,7 +7061,7 @@
               "text": "equalityScaleFactorRadiationMatter",
               "fullName": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter",
               "kind": "def",
-              "line": 79,
+              "line": 95,
               "doc": "The radiation-matter equality scale factor `a_eq = Ω_r / Ω_m`: the value of `x = a / a₀` at which the matter and radiation terms of `E²` are equal; radiation dominates before it.",
               "signature": "noncomputable def equalityScaleFactorRadiationMatter (Ωr Ωm : ℝ) : ℝ"
             },
@@ -7061,7 +7069,7 @@
               "text": "equalityScaleFactorMatterLambda",
               "fullName": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda",
               "kind": "def",
-              "line": 84,
+              "line": 100,
               "doc": "The matter-Λ equality scale factor `a_Λ = (Ω_m / Ω_Λ)^(1/3)`: the value of `x = a / a₀` at which the matter term of `E²` equals `Ω_Λ`; the cosmological constant dominates after it.",
               "signature": "noncomputable def equalityScaleFactorMatterLambda (Ωm ΩΛ : ℝ) : ℝ"
             }
@@ -20690,7 +20698,7 @@
               "text": "restricted",
               "fullName": "LorentzGroup.restricted",
               "kind": "def",
-              "line": 26,
+              "line": 25,
               "doc": "The restricted Lorentz group comprises the proper and orthochronous elements of the Lorentz group.",
               "signature": "def restricted (d : ℕ) : Subgroup (LorentzGroup d) where"
             }
@@ -26745,7 +26753,7 @@
               "text": "deriv",
               "fullName": "SpaceTime.deriv",
               "kind": "def",
-              "line": 88,
+              "line": 92,
               "doc": "The derivative of a function `SpaceTime d → ℝ` along the `μ` coordinate.",
               "signature": "noncomputable def deriv {M : Type} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]\n    {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → M) : SpaceTime d → M"
             },
@@ -26753,7 +26761,7 @@
               "text": "derivOfTensor",
               "fullName": "SpaceTime.derivOfTensor",
               "kind": "def",
-              "line": 672,
+              "line": 796,
               "doc": "The derivative of a tensor, as a tensor.",
               "signature": "def derivOfTensor (f : SpaceTime d → M) :\n    SpaceTime d → Lorentz.CoVector d ⊗[ℝ] M"
             }
@@ -26768,7 +26776,7 @@
               "text": "derivOfManifold",
               "fullName": "SpaceTime.derivOfManifold",
               "kind": "def",
-              "line": 103,
+              "line": 107,
               "doc": "The derivative of a function from `SpaceTime d` to a manifold along the `μ` coordinate, as a tangent vector at the value of the function.",
               "signature": "noncomputable def derivOfManifold {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N) :…"
             },
@@ -26776,7 +26784,7 @@
               "text": "derivOfManifold_eq",
               "fullName": "SpaceTime.derivOfManifold_eq",
               "kind": "lemma",
-              "line": 110,
+              "line": 114,
               "doc": null,
               "signature": "lemma derivOfManifold_eq {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [TopologicalSpace H] (I : ModelWithCorners ℝ E H) [TopologicalSpace N]\n    [ChartedSpace H N] {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → N)\n    (y : S…"
             }
@@ -26794,7 +26802,7 @@
               "text": "derivOfDistTensor",
               "fullName": "SpaceTime.derivOfDistTensor",
               "kind": "def",
-              "line": 747,
+              "line": 871,
               "doc": "The derivative of a tensor, as a tensor for distributions.",
               "signature": "def derivOfDistTensor {M d} [NormedAddCommGroup M]\n    [InnerProductSpace ℝ M] [FiniteDimensional ℝ M] :\n    ((SpaceTime d) →d[ℝ] M) →ₗ[ℝ] ((SpaceTime d) →d[ℝ] Lorentz.CoVector d ⊗[ℝ] M) where"
             }
@@ -33319,7 +33327,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 787,
+      "leanFiles": 789,
       "hasApiMap": false
     },
     {
@@ -33604,7 +33612,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 93,
+      "leanFiles": 94,
       "hasApiMap": false
     },
     {
@@ -33629,7 +33637,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 45,
+      "leanFiles": 46,
       "hasApiMap": false
     },
     {
@@ -34219,7 +34227,7 @@
     },
     {
       "path": "Physlib/Relativity",
-      "leanFiles": 115,
+      "leanFiles": 116,
       "hasApiMap": false
     },
     {
@@ -34259,7 +34267,7 @@
     },
     {
       "path": "Physlib/Relativity/LorentzGroup",
-      "leanFiles": 12,
+      "leanFiles": 13,
       "hasApiMap": true
     },
     {
@@ -34274,7 +34282,7 @@
     },
     {
       "path": "Physlib/Relativity/LorentzGroup/Restricted",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -34564,7 +34572,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 951,
+      "leanFiles": 970,
       "hasApiMap": false
     },
     {
@@ -34699,12 +34707,17 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics",
-      "leanFiles": 48,
+      "leanFiles": 54,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics/CentralForce",
       "leanFiles": 4,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/ClassicalMechanics/ChargedParticle",
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
@@ -35644,7 +35657,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 94,
+      "leanFiles": 107,
       "hasApiMap": false
     },
     {
@@ -35679,7 +35692,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 57,
+      "leanFiles": 70,
       "hasApiMap": false
     },
     {
@@ -35694,7 +35707,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics",
-      "leanFiles": 35,
+      "leanFiles": 48,
       "hasApiMap": false
     },
     {
@@ -35710,6 +35723,11 @@
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics/Spherical",
       "leanFiles": 14,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal",
+      "leanFiles": 13,
       "hasApiMap": false
     },
     {

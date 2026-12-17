@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "46d554400d624434db20552d97d811e7e0d33ca5",
+  "revision": "c908233a1ec6867f687cbdd0d8e06ef8979dcad3",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -204,6 +204,13 @@
     },
     {
       "path": "ClassicalMechanics.CentralForce",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "ClassicalMechanics.ChargedParticle",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -2642,6 +2649,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.General.Metrics.Spheroidal",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.General.Ricci",
       "libraries": [
         "PhyslibAlpha"
@@ -3414,6 +3428,7 @@
     "Physlib/Mathematics/ForMathlib/SchurTriangulation.lean",
     "Physlib/Mathematics/ForMathlib/SesquilinearForm.lean",
     "Physlib/Mathematics/ForMathlib/SimpleFunc.lean",
+    "Physlib/Mathematics/ForMathlib/SpecialOrthogonal.lean",
     "Physlib/Mathematics/ForMathlib/TestFunction.lean",
     "Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean",
     "Physlib/Mathematics/ForMathlib/Trigonometry/Tanh.lean",
@@ -3795,6 +3810,7 @@
     "Physlib/Relativity/LorentzGroup/Orthochronous/Basic.lean",
     "Physlib/Relativity/LorentzGroup/Proper.lean",
     "Physlib/Relativity/LorentzGroup/Restricted/Basic.lean",
+    "Physlib/Relativity/LorentzGroup/Restricted/Connected.lean",
     "Physlib/Relativity/LorentzGroup/Restricted/FromBoostRotation.lean",
     "Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean",
     "Physlib/Relativity/LorentzGroup/Rotations.lean",
@@ -4149,6 +4165,12 @@
     "PhyslibAlpha/ClassicalMechanics/CentralForce/Basic.lean",
     "PhyslibAlpha/ClassicalMechanics/CentralForce/ConservedQuantities.lean",
     "PhyslibAlpha/ClassicalMechanics/CentralForce/LiouvilleIntegrable.lean",
+    "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Basic.lean",
+    "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean",
+    "PhyslibAlpha/ClassicalMechanics/ChargedParticle/EquationOfMotion.lean",
+    "PhyslibAlpha/ClassicalMechanics/ChargedParticle/KineticEnergy.lean",
+    "PhyslibAlpha/ClassicalMechanics/ChargedParticle/LorentzForce.lean",
+    "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Momentum.lean",
     "PhyslibAlpha/ClassicalMechanics/CoupledSpringPotential.lean",
     "PhyslibAlpha/ClassicalMechanics/LiouvilleIntegrable/Basic.lean",
     "PhyslibAlpha/ClassicalMechanics/MomentMap/Basic.lean",
@@ -4892,6 +4914,19 @@
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelDeriv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelTable.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Coordinates.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/CovariantRiemann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Derivatives.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Kretschmann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/KretschmannValue.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RiemannCurv.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
     "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
