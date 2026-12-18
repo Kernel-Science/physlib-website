@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "c908233a1ec6867f687cbdd0d8e06ef8979dcad3",
-  "generatedAt": "2026-12-17T19:47:12.479Z",
+  "commit": "89a0d0ed01963471a81a67301b1824564a0d71d5",
+  "generatedAt": "2026-12-18T08:42:04.058Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -501,43 +501,43 @@
         },
         {
           "index": 19,
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.GaugeTransform",
-              "fullName": "GlobalGaugeGroup.GaugeTransform",
+              "text": "GaugeTheory.GaugeTransform",
+              "fullName": "GaugeTheory.GaugeTransform",
               "kind": "structure",
-              "line": 103,
+              "line": 76,
               "doc": "A gauge transformation of a principal `G`-bundle `P → B`: a continuous, fiber-preserving map of the total space that commutes with the right action of `G`.",
-              "signature": "structure GaugeTransform (G : GlobalGaugeGroup κ) {B : Type*} [TopologicalSpace B]\n    (P : B → Type*) [TopologicalSpace (TotalSpace G.toSubgroup P)]\n    [∀ b, TopologicalSpace (P b)] [FiberBundle G.toSubgroup P]\n    [∀ b, MulAction G.toSu…"
+              "signature": "structure GaugeTransform (G : Type*) [Group G] [TopologicalSpace G]\n    {B : Type*} [TopologicalSpace B]\n    (P : B → Type*) [TopologicalSpace (TotalSpace G P)]\n    [∀ b, TopologicalSpace (P b)] [FiberBundle G P]\n    [∀ b, MulAction Gᵐᵒᵖ (…"
             }
           ],
           "exists": true
         },
         {
           "index": 20,
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.GaugeTransform.instGroup",
-              "fullName": "GlobalGaugeGroup.GaugeTransform.instGroup",
+              "text": "GaugeTheory.GaugeTransform.instGroup",
+              "fullName": "GaugeTheory.GaugeTransform.instGroup",
               "kind": "instance",
-              "line": 246,
+              "line": 216,
               "doc": "Gauge transformations of a principal `G`-bundle form a group under composition, with inverses constructed via the adjoint-equivariant map.",
-              "signature": "noncomputable instance instGroup : Group (G.GaugeTransform P) where"
+              "signature": "noncomputable instance instGroup : Group (GaugeTransform G P) where"
             }
           ],
           "exists": true
         },
         {
           "index": 21,
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean",
           "declarations": [
             {
               "text": "GlobalGaugeGroup.TrivialBundle",
               "fullName": "GlobalGaugeGroup.TrivialBundle",
               "kind": "abbrev",
-              "line": 320,
+              "line": 78,
               "doc": "The trivial principal `G`-bundle `SpaceTime d × G` over spacetime, whose fiber over each point is a copy of the global gauge group `G`.",
               "signature": "abbrev TrivialBundle (G : GlobalGaugeGroup κ) (d : ℕ) : SpaceTime d → Type"
             }
@@ -567,23 +567,23 @@
         },
         {
           "index": 23,
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.GaugeTransform.ofContinuousMap",
-              "fullName": "GlobalGaugeGroup.GaugeTransform.ofContinuousMap",
+              "text": "GaugeTheory.GaugeTransform.ofContinuousMap",
+              "fullName": "GaugeTheory.GaugeTransform.ofContinuousMap",
               "kind": "def",
-              "line": 330,
-              "doc": "The gauge transformation of the trivial principal bundle determined by a continuous local gauge transformation `U : C(SpaceTime d, G.toSubgroup)`, acting by left multiplication `(x, p) ↦ (x, U x * p)` in each fiber.",
-              "signature": "def ofContinuousMap (U : C(SpaceTime d, G.toSubgroup)) :\n    G.GaugeTransform (G.TrivialBundle d) where"
+              "line": 296,
+              "doc": "The gauge transformation of the trivial principal bundle `Bundle.Trivial B G` determined by a continuous map `U : C(B, G)`, acting by left multiplication `(b, p) ↦ (b, U b * p)` in each fiber.",
+              "signature": "def ofContinuousMap (U : C(B, G)) : GaugeTransform G (Bundle.Trivial B G) where"
             },
             {
-              "text": "GlobalGaugeGroup.GaugeTransform.trivialEquiv",
-              "fullName": "GlobalGaugeGroup.GaugeTransform.trivialEquiv",
+              "text": "GaugeTheory.GaugeTransform.trivialEquiv",
+              "fullName": "GaugeTheory.GaugeTransform.trivialEquiv",
               "kind": "def",
-              "line": 353,
-              "doc": "The group isomorphism between gauge transformations of the trivial principal bundle over spacetime and continuous local gauge transformations `C(SpaceTime d, G.toSubgroup)`.",
-              "signature": "noncomputable def trivialEquiv :\n    G.GaugeTransform (G.TrivialBundle d) ≃* C(SpaceTime d, G.toSubgroup) where"
+              "line": 317,
+              "doc": "The group isomorphism between gauge transformations of the trivial principal bundle `Bundle.Trivial B G` and continuous maps `C(B, G)`.",
+              "signature": "noncomputable def trivialEquiv :\n    GaugeTransform G (Bundle.Trivial B G) ≃* C(B, G) where"
             }
           ],
           "exists": true
@@ -598,7 +598,7 @@
               "kind": "lemma",
               "line": 213,
               "doc": "Evaluating the transformed connection on the image velocity recovers the original form. This characterizes inverse pullback on the whole bundle, not only on the identity section.",
-              "signature": "lemma TrivialConnection.smul_form (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) (z : TotalSpace G.toSubgroup (G.TrivialBundle d))\n    (v : SpaceTime d) (X : G.lieAlgebra) :\n    (U • c).form (GaugeTransform.ofContinuo…"
+              "signature": "lemma TrivialConnection.smul_form (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) (z : TotalSpace G.toSubgroup (G.TrivialBundle d))\n    (v : SpaceTime d) (X : G.lieAlgebra) :\n    (U • c).form (G.toGaugeTransform d U z)…"
             },
             {
               "text": "GlobalGaugeGroup.TrivialConnection.potential_smul",
@@ -28595,7 +28595,7 @@
               "text": "physicalProbability",
               "fullName": "CanonicalEnsemble.physicalProbability",
               "kind": "def",
-              "line": 733,
+              "line": 737,
               "doc": "The dimensionless physical probability density. This is is the probability density w.r.t. the measure, obtained by dividing the phase space measure by the fundamental unit `h^dof`, making the probability density `ρ_phys = ρ_math * h^dof` dimensionless.",
               "signature": "noncomputable def physicalProbability (T : Temperature) (i : ι) : ℝ"
             }
@@ -28618,7 +28618,7 @@
               "text": "partitionFunction",
               "fullName": "CanonicalEnsemble.partitionFunction",
               "kind": "def",
-              "line": 615,
+              "line": 619,
               "doc": "The dimensionless thermodynamic partition function, `Z = Z_math / h^dof`.",
               "signature": "noncomputable def partitionFunction (T : Temperature) : ℝ"
             }
@@ -28679,7 +28679,7 @@
               "text": "helmholtzFreeEnergy",
               "fullName": "CanonicalEnsemble.helmholtzFreeEnergy",
               "kind": "def",
-              "line": 686,
+              "line": 690,
               "doc": "The Helmholtz free energy, `F = -k_B T log(Z)`. This is the central quantity from which other thermodynamic properties are derived.",
               "signature": "noncomputable def helmholtzFreeEnergy (T : Temperature) : ℝ"
             }
@@ -28694,7 +28694,7 @@
               "text": "differentialEntropy",
               "fullName": "CanonicalEnsemble.differentialEntropy",
               "kind": "def",
-              "line": 574,
+              "line": 578,
               "doc": "The (differential) entropy of the canonical ensemble. In the continuous case, this quantity is not absolute but depends on the choice of units for the measure. It can be negative. See `thermodynamicEntropy` for the absolute physical quantity.",
               "signature": "noncomputable def differentialEntropy (T : Temperature) : ℝ"
             },
@@ -28702,7 +28702,7 @@
               "text": "thermodynamicEntropy",
               "fullName": "CanonicalEnsemble.thermodynamicEntropy",
               "kind": "def",
-              "line": 806,
+              "line": 810,
               "doc": "The absolute thermodynamic entropy, defined from its statistical mechanical foundation as the Gibbs-Shannon entropy of the dimensionless physical probability distribution. This corresponds to Landau & Lifshitz, Statistical Physics, §7, Eq. 7.12.",
               "signature": "noncomputable def thermodynamicEntropy (T : Temperature) : ℝ"
             }
@@ -28725,7 +28725,7 @@
               "text": "thermodynamicEntropy_eq_shannonEntropy",
               "fullName": "CanonicalEnsemble.thermodynamicEntropy_eq_shannonEntropy",
               "kind": "theorem",
-              "line": 283,
+              "line": 297,
               "doc": "In the finite, nonempty case the thermodynamic and Shannon entropies coincide. All semi-classical correction factors vanish (`dof = 0`, `phaseSpaceUnit = 1`), so the absolute thermodynamic entropy reduces to the discrete Shannon form.",
               "signature": "theorem thermodynamicEntropy_eq_shannonEntropy [MeasurableSingletonClass ι] [IsFinite 𝓒]\n    (T : Temperature) :\n    𝓒.thermodynamicEntropy kB T = 𝓒.shannonEntropy kB T"
             }
@@ -28793,7 +28793,7 @@
               "text": "fluctuation_dissipation_theorem_finite",
               "fullName": "CanonicalEnsemble.fluctuation_dissipation_theorem_finite",
               "kind": "theorem",
-              "line": 474,
+              "line": 488,
               "doc": "FDT for finite canonical ensembles: C_V = Var(E) / (k_B T²).",
               "signature": "theorem fluctuation_dissipation_theorem_finite\n    [MeasurableSingletonClass ι] [𝓒.IsFinite] (T : Temperature) (hT_pos : 0 < T.val) :\n    𝓒.heatCapacity kB T = 𝓒.energyVariance kB T / ((kB : ℝ) * (T.val : ℝ)^2)"
             }
@@ -34572,17 +34572,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 970,
+      "leanFiles": 973,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 151,
+      "leanFiles": 152,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 84,
+      "leanFiles": 85,
       "hasApiMap": false
     },
     {
@@ -34653,6 +34653,11 @@
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace",
       "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -34847,7 +34852,12 @@
     },
     {
       "path": "PhyslibAlpha/LatticeQFT",
-      "leanFiles": 1,
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/LatticeQFT/OpenSquareLattice",
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {

@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "c908233a1ec6867f687cbdd0d8e06ef8979dcad3",
+  "revision": "89a0d0ed01963471a81a67301b1824564a0d71d5",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -114,6 +114,13 @@
     },
     {
       "path": "ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "ClassicalFieldTheory.GaugeTheory.PrincipalBundle",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -728,6 +735,13 @@
       "apiMaps": [
         "Physlib"
       ]
+    },
+    {
+      "path": "LatticeQFT.OpenSquareLattice",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
     },
     {
       "path": "Mathematics",
@@ -4034,13 +4048,13 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
-    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/OneParameter.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/MaurerCartan.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean",
@@ -4094,6 +4108,7 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/OfMatrixRep.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Pi.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/Basic.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/CausalPropagator.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/Localization.lean",
@@ -4287,6 +4302,8 @@
     "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
+    "PhyslibAlpha/LatticeQFT/OpenSquareLattice/Basic.lean",
+    "PhyslibAlpha/LatticeQFT/OpenSquareLattice/SpanningTree.lean",
     "PhyslibAlpha/LatticeQFT/WilsonLoop.lean",
     "PhyslibAlpha/Mathematics/AlgebraGeneration.lean",
     "PhyslibAlpha/Mathematics/AlgebraRepresentation.lean",
