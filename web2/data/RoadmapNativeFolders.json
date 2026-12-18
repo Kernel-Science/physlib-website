@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "89a0d0ed01963471a81a67301b1824564a0d71d5",
+  "revision": "03270954a7a16e80d0dbfba187a356c941bddad2",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -961,6 +961,20 @@
     },
     {
       "path": "Mathematics.Geometry",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.Geometry.Manifold",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.Geometry.Manifold.LieGroup",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -3840,6 +3854,7 @@
     "Physlib/Relativity/SL2C/SelfAdjoint.lean",
     "Physlib/Relativity/Special/ProperTime.lean",
     "Physlib/Relativity/Special/TwinParadox/Basic.lean",
+    "Physlib/Relativity/Special/TwinParadox/Smooth.lean",
     "Physlib/Relativity/SpeedOfLight.lean",
     "Physlib/Relativity/Tensors/Basic.lean",
     "Physlib/Relativity/Tensors/ComplexTensor/Basic.lean",
@@ -4299,7 +4314,13 @@
     "PhyslibAlpha/CondensedMatter/TightBindingChain/Open/Uncertainty.lean",
     "PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean",
     "PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean",
+    "PhyslibAlpha/Cosmology/FLRW/Basic.lean",
+    "PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean",
+    "PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean",
+    "PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean",
     "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
+    "PhyslibAlpha/Cosmology/FLRW/PerfectFluidStressEnergy.lean",
+    "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/Basic.lean",
@@ -4353,6 +4374,7 @@
     "PhyslibAlpha/Mathematics/Fourier/Marginal.lean",
     "PhyslibAlpha/Mathematics/Fourier/SchwartzDecay.lean",
     "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
+    "PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/Adjoint.lean",
     "PhyslibAlpha/Mathematics/Geometry/Simplex.lean",
     "PhyslibAlpha/Mathematics/Geometry/Sphere/Fourier.lean",
     "PhyslibAlpha/Mathematics/Geometry/Sphere/Polar.lean",
