@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "03270954a7a16e80d0dbfba187a356c941bddad2",
+  "revision": "77df206755b5bb3e631f2d59d7ad2127ff4a9881",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -723,6 +723,20 @@
       "path": "FluidDynamics.ThermodynamicCauchyFlow",
       "libraries": [
         "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "KineticTheory",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "KineticTheory.VelocityDistribution",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3126,6 +3140,13 @@
       ]
     },
     {
+      "path": "StatisticalMechanics.CanonicalEnsemble.SpecificCases",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "StatisticalMechanics.MicroCanonicalEnsemble",
       "libraries": [
         "Physlib"
@@ -3991,7 +4012,8 @@
     "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
     "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
     "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
-    "Physlib/StatisticalMechanics/CanonicalEnsemble/TwoState.lean",
+    "Physlib/StatisticalMechanics/CanonicalEnsemble/SpecificCases/Paramagnet.lean",
+    "Physlib/StatisticalMechanics/CanonicalEnsemble/SpecificCases/TwoState.lean",
     "Physlib/StatisticalMechanics/MicroCanonicalEnsemble/Basic.lean",
     "Physlib/StatisticalMechanics/MicroCanonicalEnsemble/IdealGas.lean",
     "Physlib/StatisticalMechanics/MicroCanonicalEnsemble/ThermoQuantities.lean",
@@ -4323,7 +4345,11 @@
     "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
+    "PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean",
+    "PhyslibAlpha/KineticTheory/VelocityDistribution/Gaussian.lean",
+    "PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/Basic.lean",
+    "PhyslibAlpha/LatticeQFT/OpenSquareLattice/HodgeDecomposition.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/SpanningTree.lean",
     "PhyslibAlpha/LatticeQFT/WilsonLoop.lean",
     "PhyslibAlpha/Mathematics/AlgebraGeneration.lean",
