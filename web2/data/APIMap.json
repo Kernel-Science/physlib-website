@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "8af70c435a859848281452494c6a483405cf372d",
-  "generatedAt": "2026-12-20T19:21:32.141Z",
+  "commit": "e1f73e7052ed8495ef7c1da026e0f58576355ec7",
+  "generatedAt": "2026-12-21T09:26:12.782Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -1861,7 +1861,7 @@
               "text": "Time.contMDiff_iff_contDiff_vadd",
               "fullName": "Time.contMDiff_iff_contDiff_vadd",
               "kind": "lemma",
-              "line": 80,
+              "line": 82,
               "doc": "A curve `γ : Time → F` into a normed space is `C^n` iff the coordinate curve `τ ↦ γ (τ +ᵥ t₀)` is `C^n`.",
               "signature": "lemma contMDiff_iff_contDiff_vadd (γ : Time → F) (t₀ : Time) (n : ℕ∞ω) :\n    ContMDiff 𝓘(ℝ, ℝ) 𝓘(ℝ, F) n γ ↔ ContDiff ℝ n (fun τ : ℝ ↦ γ (τ +ᵥ t₀))"
             },
@@ -1869,7 +1869,7 @@
               "text": "Time.tangentMap_eq_deriv_vadd",
               "fullName": "Time.tangentMap_eq_deriv_vadd",
               "kind": "lemma",
-              "line": 138,
+              "line": 140,
               "doc": "The tangent map of a curve into a normed space sends `⟨s +ᵥ t₀, 1⟩` to the point and the ordinary derivative of the coordinate curve.",
               "signature": "lemma tangentMap_eq_deriv_vadd (γ : Time → F) (t₀ : Time) (s : ℝ) :\n    tangentMap 𝓘(ℝ, ℝ) 𝓘(ℝ, F) γ ⟨s +ᵥ t₀, (1 : ℝ)⟩ =\n      ⟨γ (s +ᵥ t₀), deriv (fun τ : ℝ ↦ γ (τ +ᵥ t₀)) s⟩"
             }
@@ -3917,7 +3917,7 @@
             },
             {
               "title": "Equations of motion",
-              "body": "On a normed space, a smooth curve is a critical point of the action over [t₀, t₁] with\nt₀ ≠ t₁ if and only if the Euler–Lagrange equations hold. [5] A smooth curve is a critical point\nof the action if and only if the Euler–Lagrange equations hold in every chart {4}. [TODO]\nLagrangians L(q, q̇, t) written in generalised coordinates are Lagrangian systems {5}. [TODO]"
+              "body": "On a normed space, a smooth curve is a critical point of the action over [t₀, t₁] with\nt₀ ≠ t₁ if and only if the Euler–Lagrange equations hold. [5] At interior times, a critical\npoint of the action satisfies the Euler–Lagrange equations in the coordinates of a chart containing\nit, for any Lagrangian system on the model space equal to the chart Lagrangian nearby {4}. [7] A smooth curve\nsatisfying the Euler–Lagrange equations in every chart is a critical point of the action. [TODO]\nLagrangians L(q, q̇, t) written in generalised coordinates are Lagrangian systems {5}. [TODO]"
             },
             {
               "title": "Symmetries and conservation laws",
@@ -3949,9 +3949,17 @@
               "text": "Variation",
               "fullName": "ClassicalMechanics.Variation",
               "kind": "structure",
-              "line": 55,
+              "line": 60,
               "doc": "A smooth variation of `γ` on `[t₀, t₁]` fixing `γ t₀` and `γ t₁`.",
               "signature": "structure Variation (γ : Time → M) (t₀ t₁ : Time) where\n  toFun : C^∞⟮𝓘(ℝ, ℝ).prod 𝓘(ℝ, ℝ), ℝ × Time; I, M⟯\n  apply_zero : ∀ s ∈ Set.Icc 0 (t₁ -ᵥ t₀), toFun (0, s +ᵥ t₀) = γ (s +ᵥ t₀)\n  apply_left : ∀ s, toFun (s, t₀) = γ t₀\n  apply_righ…"
+            },
+            {
+              "text": "Variation.exists_chart_bump",
+              "fullName": "ClassicalMechanics.Variation.exists_chart_bump",
+              "kind": "lemma",
+              "line": 167,
+              "doc": "There is a variation of the motion `γ` whose generalised coordinates are those of `γ` plus `σ s • ψ τ • w`, with `w` in the coordinate space `E`. The time profile `ψ` vanishes near the endpoints. The amplitude `σ s` is `s` to first order and at most `ε` in size, keeping the motion in the chart at `x` (`hNε`).",
+              "signature": "lemma exists_chart_bump [I.Boundaryless] {γ : Time → M} {t₀ t₁ : Time} (x : M)\n    (hγ : ContMDiff 𝓘(ℝ, ℝ) I ∞ γ) {ψ : ℝ → ℝ} (hψ : ContDiff ℝ ∞ ψ)\n    (hs : tsupport ψ ⊆ Ioo 0 (t₁ -ᵥ t₀))\n    (hx : ∀ τ ∈ tsupport ψ, γ (τ +ᵥ t₀) ∈ (extCha…"
             }
           ],
           "exists": true
@@ -3979,8 +3987,8 @@
               "text": "LagrangianSystem.action_eq_integral_coord",
               "fullName": "ClassicalMechanics.LagrangianSystem.action_eq_integral_coord",
               "kind": "lemma",
-              "line": 135,
-              "doc": "The action is the integral over `[0, t₁ -ᵥ t₀]` of `S.coord t₀ (s, q s, q' s)`, where `q τ = γ (τ +ᵥ t₀)` and `q' = deriv q`.",
+              "line": 141,
+              "doc": "The action of a motion in a vector space `E` is `∫ L (s, q s, q̇ s) ds`, with `s` the time since `t₀`, `q s = γ (s +ᵥ t₀)` and `L = S.coord t₀`.",
               "signature": "lemma action_eq_integral_coord (S : LagrangianSystem 𝓘(ℝ, E) ⟨E⟩) (γ : Time → E) (t₀ t₁ : Time) :\n    S.action γ t₀ t₁ = ∫ s in Set.Icc 0 (t₁ -ᵥ t₀),\n      S.coord t₀ (s, γ (s +ᵥ t₀), deriv (fun τ : ℝ ↦ γ (τ +ᵥ t₀)) s)"
             }
           ],
@@ -3994,16 +4002,16 @@
               "text": "LagrangianSystem.IsCriticalPoint",
               "fullName": "ClassicalMechanics.LagrangianSystem.IsCriticalPoint",
               "kind": "def",
-              "line": 70,
-              "doc": "`γ` is smooth and every variation of `γ` fixing the endpoints has zero first variation of the action, i.e. `d/ds S[γ_s]` vanishes at `s = 0` (Hamilton's principle).",
+              "line": 88,
+              "doc": "Hamilton's principle `δS = 0`: `γ` is smooth, and every variation fixing the endpoints leaves the action over `[t₀, t₁]` unchanged to first order.",
               "signature": "def IsCriticalPoint (γ : Time → M) (t₀ t₁ : Time) : Prop"
             },
             {
               "text": "LagrangianSystem.isCriticalPoint_iff_eulerLagrange",
               "fullName": "ClassicalMechanics.LagrangianSystem.isCriticalPoint_iff_eulerLagrange",
               "kind": "lemma",
-              "line": 134,
-              "doc": "For `t₁ -ᵥ t₀ ≠ 0`, `γ` is a critical point iff `q σ = γ (σ +ᵥ t₀)` is smooth and `eulerLagrange S t₀ q = 0` on `[0, t₁ -ᵥ t₀]`.",
+              "line": 154,
+              "doc": "For `t₀ ≠ t₁`, a motion in a vector space `E` is a critical point of the action iff it is smooth and solves the Euler-Lagrange equations.",
               "signature": "lemma isCriticalPoint_iff_eulerLagrange (ht : t₁ -ᵥ t₀ ≠ 0) :\n    S.IsCriticalPoint γ t₀ t₁ ↔ ContDiff ℝ ∞ (fun σ : ℝ ↦ γ (σ +ᵥ t₀)) ∧\n      ∀ τ ∈ Icc 0 (t₁ -ᵥ t₀), eulerLagrange S t₀ (fun σ : ℝ ↦ γ (σ +ᵥ t₀)) τ = 0"
             }
           ],
@@ -4017,17 +4025,48 @@
               "text": "LagrangianSystem.chartLagrangian",
               "fullName": "ClassicalMechanics.LagrangianSystem.chartLagrangian",
               "kind": "def",
-              "line": 61,
-              "doc": "The Lagrangian in the chart `φ = extChartAt I x`, with time coordinate based at `t₀`: `L (t, q, q̇) = S (t +ᵥ t₀, d(φ.symm) (q, q̇))`, with generalised coordinates `q` and velocities `q̇`. It is meaningful only for `q` in the target of `φ`.",
+              "line": 64,
+              "doc": "The Lagrangian `L (t, q, q̇)` in the chart at `x`, with `q` and `q̇` in the coordinate space `E` and `t` the time since `t₀`. It is meaningful only for `q` in the chart target.",
               "signature": "noncomputable def chartLagrangian (S : LagrangianSystem I M) (x : M) (t₀ : Time) :\n    ℝ × E × E → ℝ"
             },
             {
               "text": "LagrangianSystem.contDiffAt_chartLagrangian",
               "fullName": "ClassicalMechanics.LagrangianSystem.contDiffAt_chartLagrangian",
               "kind": "lemma",
-              "line": 67,
-              "doc": "The chart Lagrangian is smooth over the target of the chart.",
+              "line": 70,
+              "doc": "The Lagrangian in a chart is smooth in `(t, q, q̇)` for `q` in the chart target.",
               "signature": "lemma contDiffAt_chartLagrangian [I.Boundaryless] (S : LagrangianSystem I M)\n    (x : M) (t₀ : Time) {p : ℝ × E × E} (hp : p.2.1 ∈ (extChartAt I x).target) :\n    ContDiffAt ℝ ∞ (S.chartLagrangian x t₀) p"
+            },
+            {
+              "text": "LagrangianSystem.exists_lagrangianSystem_coord_eq",
+              "fullName": "ClassicalMechanics.LagrangianSystem.exists_lagrangianSystem_coord_eq",
+              "kind": "lemma",
+              "line": 109,
+              "doc": "For coordinates `q` near a compact set `K`, the Lagrangian of `S` in the chart at `x` is that of a system whose configuration space is the space `E` of generalised coordinates.",
+              "signature": "lemma exists_lagrangianSystem_coord_eq [I.Boundaryless] [FiniteDimensional ℝ E]\n    (S : LagrangianSystem I M) (x : M) (t₀ : Time) {K : Set E} (hK : IsCompact K)\n    (hKx : K ⊆ (extChartAt I x).target) :\n    ∃ (S' : LagrangianSystem 𝓘(ℝ, …"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 7,
+          "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
+          "declarations": [
+            {
+              "text": "LagrangianSystem.eulerLagrange_eq_zero_of_isCriticalPoint_chart",
+              "fullName": "ClassicalMechanics.LagrangianSystem.eulerLagrange_eq_zero_of_isCriticalPoint_chart",
+              "kind": "lemma",
+              "line": 283,
+              "doc": "Euler-Lagrange equations in generalised coordinates: the coordinates `q` of a critical point satisfy `∂L/∂q - d/dt ∂L/∂q̇ = 0` at any time `τ₀` strictly between the endpoints. `L` is the Lagrangian of a system `S'` on the coordinate space `E`, equal to that of `S` in the chart near `q τ₀`; `exists_lagrangianSystem_coord_eq` supplies one.",
+              "signature": "lemma eulerLagrange_eq_zero_of_isCriticalPoint_chart [I.Boundaryless] [FiniteDimensional ℝ E]\n    (S : LagrangianSystem I M) {γ : Time → M} {t₀ t₁ : Time}\n    (hc : S.IsCriticalPoint γ t₀ t₁) (x : M) {τ₀ : ℝ} (hτ : τ₀ ∈ Ioo 0 (t₁ -ᵥ t₀))\n …"
+            },
+            {
+              "text": "LagrangianSystem.exists_eulerLagrange_eq_zero_of_isCriticalPoint_chart",
+              "fullName": "ClassicalMechanics.LagrangianSystem.exists_eulerLagrange_eq_zero_of_isCriticalPoint_chart",
+              "kind": "lemma",
+              "line": 330,
+              "doc": "`eulerLagrange_eq_zero_of_isCriticalPoint_chart` with the system `S'` on the coordinate space `E` constructed.",
+              "signature": "lemma exists_eulerLagrange_eq_zero_of_isCriticalPoint_chart [I.Boundaryless]\n    [FiniteDimensional ℝ E] (S : LagrangianSystem I M) {γ : Time → M} {t₀ t₁ : Time}\n    (hc : S.IsCriticalPoint γ t₀ t₁) (x : M) {τ₀ : ℝ} (hτ : τ₀ ∈ Ioo 0 (t₁ -ᵥ…"
             }
           ],
           "exists": true
@@ -4100,6 +4139,13 @@
           "done": true,
           "citations": [
             5
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            7
           ],
           "alpha": true
         },
@@ -28810,7 +28856,7 @@
               "text": "thermodynamicEntropy_eq_shannonEntropy",
               "fullName": "CanonicalEnsemble.thermodynamicEntropy_eq_shannonEntropy",
               "kind": "theorem",
-              "line": 332,
+              "line": 353,
               "doc": "In the finite, nonempty case the thermodynamic and Shannon entropies coincide. All semi-classical correction factors vanish (`dof = 0`, `phaseSpaceUnit = 1`), so the absolute thermodynamic entropy reduces to the discrete Shannon form.",
               "signature": "theorem thermodynamicEntropy_eq_shannonEntropy [MeasurableSingletonClass ι] [IsFinite 𝓒]\n    (T : Temperature) :\n    𝓒.thermodynamicEntropy kB T = 𝓒.shannonEntropy kB T"
             }
@@ -28878,7 +28924,7 @@
               "text": "fluctuation_dissipation_theorem_finite",
               "fullName": "CanonicalEnsemble.fluctuation_dissipation_theorem_finite",
               "kind": "theorem",
-              "line": 523,
+              "line": 544,
               "doc": "FDT for finite canonical ensembles: C_V = Var(E) / (k_B T²).",
               "signature": "theorem fluctuation_dissipation_theorem_finite\n    [MeasurableSingletonClass ι] [𝓒.IsFinite] (T : Temperature) (hT_pos : 0 < T.val) :\n    𝓒.heatCapacity kB T = 𝓒.energyVariance kB T / ((kB : ℝ) * (T.val : ℝ)^2)"
             }
@@ -33412,7 +33458,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 791,
+      "leanFiles": 794,
       "hasApiMap": false
     },
     {
@@ -33697,7 +33743,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 94,
+      "leanFiles": 97,
       "hasApiMap": false
     },
     {
@@ -33722,7 +33768,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 46,
+      "leanFiles": 49,
       "hasApiMap": false
     },
     {
@@ -33757,12 +33803,12 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace",
-      "leanFiles": 9,
+      "leanFiles": 11,
       "hasApiMap": false
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass",
-      "leanFiles": 7,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {

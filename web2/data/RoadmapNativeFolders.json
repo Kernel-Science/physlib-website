@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "8af70c435a859848281452494c6a483405cf372d",
+  "revision": "e1f73e7052ed8495ef7c1da026e0f58576355ec7",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3444,6 +3444,7 @@
     "Physlib/Mathematics/ForMathlib/Cutoff.lean",
     "Physlib/Mathematics/ForMathlib/DataStructures/Matrix/LieTrace.lean",
     "Physlib/Mathematics/ForMathlib/Distribution.lean",
+    "Physlib/Mathematics/ForMathlib/DyadicApprox.lean",
     "Physlib/Mathematics/ForMathlib/Exponential.lean",
     "Physlib/Mathematics/ForMathlib/FDerivCurry.lean",
     "Physlib/Mathematics/ForMathlib/Fin.lean",
@@ -3456,11 +3457,14 @@
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Complete.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Duality.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
     "Physlib/Mathematics/ForMathlib/Integration/Basic.lean",
+    "Physlib/Mathematics/ForMathlib/IsCompact.lean",
     "Physlib/Mathematics/ForMathlib/IsConst.lean",
     "Physlib/Mathematics/ForMathlib/LinearMaps.lean",
     "Physlib/Mathematics/ForMathlib/LinearPMap.lean",
@@ -3476,7 +3480,6 @@
     "Physlib/Mathematics/ForMathlib/Representation.lean",
     "Physlib/Mathematics/ForMathlib/SchurTriangulation.lean",
     "Physlib/Mathematics/ForMathlib/SesquilinearForm.lean",
-    "Physlib/Mathematics/ForMathlib/SimpleFunc.lean",
     "Physlib/Mathematics/ForMathlib/SpecialOrthogonal.lean",
     "Physlib/Mathematics/ForMathlib/TestFunction.lean",
     "Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean",
