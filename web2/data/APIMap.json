@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "e1f73e7052ed8495ef7c1da026e0f58576355ec7",
-  "generatedAt": "2026-12-21T09:26:12.782Z",
+  "commit": "59d21b47568dcf9d492447bbf58a6a1c700e6b71",
+  "generatedAt": "2026-12-21T11:56:41.749Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
