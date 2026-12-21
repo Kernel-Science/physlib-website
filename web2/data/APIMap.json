@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "59d21b47568dcf9d492447bbf58a6a1c700e6b71",
-  "generatedAt": "2026-12-21T11:56:41.749Z",
+  "commit": "4509749d8045756834e28886bab1a46fa0771516",
+  "generatedAt": "2026-12-21T23:18:09.522Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -33458,7 +33458,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 794,
+      "leanFiles": 796,
       "hasApiMap": false
     },
     {
@@ -33933,12 +33933,17 @@
     },
     {
       "path": "Physlib/Optics",
-      "leanFiles": 4,
+      "leanFiles": 6,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/Optics/Interface",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
       "path": "Physlib/Optics/Polarization",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -34708,7 +34713,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 984,
+      "leanFiles": 1007,
       "hasApiMap": false
     },
     {
@@ -35008,7 +35013,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics",
-      "leanFiles": 166,
+      "leanFiles": 169,
       "hasApiMap": false
     },
     {
@@ -35183,7 +35188,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/TauCeti",
-      "leanFiles": 43,
+      "leanFiles": 46,
       "hasApiMap": false
     },
     {
@@ -35259,6 +35264,26 @@
     {
       "path": "PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/Kernel",
       "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Geometry",
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Geometry/Manifold",
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Geometry/Manifold/ContMDiff",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/TauCeti/Geometry/Manifold/FiberBundle",
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -35823,7 +35848,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 107,
+      "leanFiles": 124,
       "hasApiMap": false
     },
     {
@@ -35858,7 +35883,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 70,
+      "leanFiles": 82,
       "hasApiMap": false
     },
     {
@@ -35873,7 +35898,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics",
-      "leanFiles": 48,
+      "leanFiles": 60,
       "hasApiMap": false
     },
     {
@@ -35883,6 +35908,11 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics/Linearized",
+      "leanFiles": 12,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal",
       "leanFiles": 12,
       "hasApiMap": false
     },
@@ -35952,6 +35982,16 @@
       "hasApiMap": false
     },
     {
+      "path": "PhyslibAlpha/Relativity/Special",
+      "leanFiles": 5,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/Special/ChargedParticle",
+      "leanFiles": 5,
+      "hasApiMap": false
+    },
+    {
       "path": "PhyslibAlpha/Relativity/Tensors",
       "leanFiles": 10,
       "hasApiMap": false
@@ -35988,12 +36028,17 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 18,
+      "leanFiles": 21,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space",
-      "leanFiles": 7,
+      "leanFiles": 10,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/SpaceAndTime/Space/Derivatives",
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
