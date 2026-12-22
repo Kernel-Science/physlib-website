@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "00ceb5498b4b14866a4df70bcd3937ca9b22b18f",
+  "revision": "326d2d7e62ab0923b55bc39e9ccebe1d0cf3c767",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -699,7 +699,8 @@
     {
       "path": "FluidDynamics",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": [
         "Physlib"
@@ -722,7 +723,8 @@
     {
       "path": "FluidDynamics.FluidFlow",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -735,6 +737,13 @@
     },
     {
       "path": "KineticTheory",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "KineticTheory.Maxwellian",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -2747,6 +2756,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.General.Metrics.Toroidal",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.General.Ricci",
       "libraries": [
         "PhyslibAlpha"
@@ -2871,6 +2887,13 @@
       "path": "Relativity.Special.TwinParadox",
       "libraries": [
         "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.Special.Worldline",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3138,7 +3161,8 @@
     {
       "path": "SpaceAndTime.TimeAndSpace",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": [
         "Physlib"
@@ -4298,6 +4322,7 @@
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMassCocycle.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/GaussianKernel.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean",
+    "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InvNormKernel.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/Basic.lean",
     "PhyslibAlpha/ClassicalMechanics/NortonDome/Determinism.lean",
@@ -4412,6 +4437,13 @@
     "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
+    "PhyslibAlpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean",
+    "PhyslibAlpha/FluidDynamics/FluidFlow/MaterialDerivative.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/BiMaxwellian.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/VelocityEnsemble.lean",
+    "PhyslibAlpha/KineticTheory/ThermalSpeed.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Gaussian.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean",
@@ -5074,6 +5106,19 @@
     "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RiemannCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelTable.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Coordinates.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/CovariantRiemann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Derivatives.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Kretschmann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/KretschmannValue.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
     "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Ricci/Scalar.lean",
@@ -5103,6 +5148,7 @@
     "PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean",
     "PhyslibAlpha/Relativity/Special/ChargedParticle/FourVelocity.lean",
     "PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean",
+    "PhyslibAlpha/Relativity/Special/Worldline/Basic.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean",
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean",
@@ -5134,6 +5180,7 @@
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSlice.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean",
     "PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean",
+    "PhyslibAlpha/SpaceAndTime/TimeAndSpace/FixedTime.lean",
     "QuantumInfo.lean",
     "QuantumInfo/Capacity/Capacity.lean",
     "QuantumInfo/Capacity/Capacity_doc.lean",

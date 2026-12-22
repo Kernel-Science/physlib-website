@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "00ceb5498b4b14866a4df70bcd3937ca9b22b18f",
-  "generatedAt": "2026-12-22T09:35:03.952Z",
+  "commit": "326d2d7e62ab0923b55bc39e9ccebe1d0cf3c767",
+  "generatedAt": "2026-12-22T21:22:31.323Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -330,7 +330,7 @@
               "text": "GlobalGaugeGroup.evalLie",
               "fullName": "GlobalGaugeGroup.evalLie",
               "kind": "def",
-              "line": 88,
+              "line": 87,
               "doc": "Evaluation of a Lie algebra jet at the base point, the entrywise constant coefficient.",
               "signature": "noncomputable def evalLie : G.jetLieSubalgebra →ₗ⁅ℝ⁆ G.lieSubalgebra where"
             },
@@ -338,7 +338,7 @@
               "text": "GlobalGaugeGroup.ofConstantLie",
               "fullName": "GlobalGaugeGroup.ofConstantLie",
               "kind": "def",
-              "line": 102,
+              "line": 101,
               "doc": "A constant Lie algebra element as a Lie algebra jet, the entrywise constant embedding.",
               "signature": "noncomputable def ofConstantLie : G.lieSubalgebra →ₗ⁅ℝ⁆ G.jetLieSubalgebra where"
             },
@@ -346,7 +346,7 @@
               "text": "GlobalGaugeGroup.evalLie_ofConstantLie",
               "fullName": "GlobalGaugeGroup.evalLie_ofConstantLie",
               "kind": "lemma",
-              "line": 117,
+              "line": 116,
               "doc": "Evaluating the constant Lie algebra jet of `a` at the base point gives back `a`.",
               "signature": "lemma evalLie_ofConstantLie (a : G.lieSubalgebra) : G.evalLie (G.ofConstantLie a) = a"
             }
@@ -361,7 +361,7 @@
               "text": "GlobalGaugeGroup.maurerCartan_cocycle",
               "fullName": "GlobalGaugeGroup.maurerCartan_cocycle",
               "kind": "lemma",
-              "line": 393,
+              "line": 392,
               "doc": "The Maurer–Cartan form is a cocycle for the adjoint action, `ω_μ(U V) = ω_μ(U) + U ω_μ(V) U⁻¹`.",
               "signature": "lemma maurerCartan_cocycle (U V : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin 3) :\n    G.maurerCartan (U * V) μ = G.maurerCartan U μ + G.adjointJ U (G.maurerCartan V μ)"
             }
@@ -376,7 +376,7 @@
               "text": "GlobalGaugeGroup.maurerCartan_structure",
               "fullName": "GlobalGaugeGroup.maurerCartan_structure",
               "kind": "lemma",
-              "line": 399,
+              "line": 398,
               "doc": "The Maurer–Cartan structure equation `∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν]` in the Lie algebra jets.",
               "signature": "lemma maurerCartan_structure (U : G.gaugeJetGroup) (μ ν : Fin 1 ⊕ Fin 3) :\n    G.derivJ μ (G.maurerCartan U ν) - G.derivJ ν (G.maurerCartan U μ) =\n      ⁅G.maurerCartan U μ, G.maurerCartan U ν⁆"
             }
@@ -391,7 +391,7 @@
               "text": "GlobalGaugeGroup",
               "fullName": "GlobalGaugeGroup",
               "kind": "abbrev",
-              "line": 61,
+              "line": 60,
               "doc": "A global gauge group, a closed subgroup of the general linear group `GL(κ, ℂ)`.",
               "signature": "abbrev GlobalGaugeGroup (κ : Type) [Fintype κ] [DecidableEq κ] : Type"
             }
@@ -406,7 +406,7 @@
               "text": "GlobalGaugeGroup.ofSubmonoid",
               "fullName": "GlobalGaugeGroup.ofSubmonoid",
               "kind": "def",
-              "line": 79,
+              "line": 78,
               "doc": "The global gauge group of invertible matrices `g` with `g` and `g⁻¹` in a closed submonoid `S`.",
               "signature": "def ofSubmonoid (S : Submonoid (Matrix κ κ ℂ)) (hS : IsClosed (S : Set (Matrix κ κ ℂ))) :\n    GlobalGaugeGroup κ where"
             },
@@ -414,7 +414,7 @@
               "text": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
               "fullName": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
               "kind": "lemma",
-              "line": 84,
+              "line": 83,
               "doc": null,
               "signature": "lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S : Set (Matrix κ κ ℂ))}\n    {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S ∧ (↑g⁻¹ : Matrix κ κ ℂ) ∈ S"
             },
@@ -422,7 +422,7 @@
               "text": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
               "fullName": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
               "kind": "lemma",
-              "line": 90,
+              "line": 89,
               "doc": "For unitary `S` stable under `†`, `g` lies in the group exactly when `g ∈ S`.",
               "signature": "lemma mem_ofSubmonoid_iff_of_star_mem {S : Submonoid (Matrix κ κ ℂ)}\n    {hS : IsClosed (S : Set (Matrix κ κ ℂ))} (hU : S ≤ unitaryGroup κ ℂ)\n    (hstar : ∀ A ∈ S, star A ∈ S) {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSub…"
             }
@@ -437,7 +437,7 @@
               "text": "GlobalGaugeGroup.SU",
               "fullName": "GlobalGaugeGroup.SU",
               "kind": "def",
-              "line": 59,
+              "line": 60,
               "doc": "The global gauge group `SU(n)`, the unitary `n × n` complex matrices of determinant one.",
               "signature": "def SU (n : ℕ) : GlobalGaugeGroup (Fin n)"
             },
@@ -445,7 +445,7 @@
               "text": "GlobalGaugeGroup.mem_SU_iff",
               "fullName": "GlobalGaugeGroup.mem_SU_iff",
               "kind": "lemma",
-              "line": 63,
+              "line": 64,
               "doc": "An invertible matrix lies in `SU(n)` exactly when it is unitary of determinant one.",
               "signature": "lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SU n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ"
             },
@@ -453,7 +453,7 @@
               "text": "GlobalGaugeGroup.SU.star_mul_self_val",
               "fullName": "GlobalGaugeGroup.SU.star_mul_self_val",
               "kind": "lemma",
-              "line": 69,
+              "line": 70,
               "doc": "The elements of `SU(n)` are unitary, `g† g = 1`.",
               "signature": "lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}\n    (hg : g ∈ (SU n).toSubgroup) : star (g : Matrix (Fin n) (Fin n) ℂ) * g = 1"
             },
@@ -461,7 +461,7 @@
               "text": "GlobalGaugeGroup.SU.groupEquiv",
               "fullName": "GlobalGaugeGroup.SU.groupEquiv",
               "kind": "def",
-              "line": 80,
+              "line": 81,
               "doc": "The isomorphism taking each special unitary matrix to the same matrix in `SU(n)`.",
               "signature": "def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup"
             }
@@ -657,7 +657,7 @@
               "text": "GlobalGaugeGroup.U1",
               "fullName": "GlobalGaugeGroup.U1",
               "kind": "def",
-              "line": 49,
+              "line": 50,
               "doc": "The global gauge group `U(1)`, the unitary `1 × 1` complex matrices.",
               "signature": "def U1 : GlobalGaugeGroup (Fin 1)"
             },
@@ -665,7 +665,7 @@
               "text": "GlobalGaugeGroup.mem_U1_iff_mem_unitaryGroup",
               "fullName": "GlobalGaugeGroup.mem_U1_iff_mem_unitaryGroup",
               "kind": "lemma",
-              "line": 53,
+              "line": 54,
               "doc": "An invertible `1 × 1` complex matrix lies in `U(1)` exactly when it is unitary.",
               "signature": "lemma mem_U1_iff_mem_unitaryGroup {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.toSubgroup ↔ (g : Matrix (Fin 1) (Fin 1) ℂ) ∈ unitaryGroup (Fin 1) ℂ"
             },
@@ -673,7 +673,7 @@
               "text": "GlobalGaugeGroup.U1.groupEquiv",
               "fullName": "GlobalGaugeGroup.U1.groupEquiv",
               "kind": "def",
-              "line": 65,
+              "line": 66,
               "doc": "The phases are the elements of the global gauge group `U(1)`, as scalar `1 × 1` matrices.",
               "signature": "noncomputable def U1.groupEquiv : unitary ℂ ≃* U1.toSubgroup where"
             }
@@ -4573,7 +4573,7 @@
               "text": "binarySignedSweptArea_eq_of_gravity",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_gravity",
               "kind": "lemma",
-              "line": 225,
+              "line": 223,
               "doc": "On a collision-free interval, the area swept per unit time is half the signed specific angular momentum.",
               "signature": "lemma binarySignedSweptArea_eq_of_gravity {a b u v : ℝ}\n    (hsep : ∀ t ∈ Icc a b, (e 1).pos t ≠ (e 0).pos t) (hu : u ∈ Icc a b) (hv : v ∈ Icc a b) :\n    system.binarySignedSweptArea e u v =\n      (v - u) * (system.binarySpecificAngularMom…"
             },
@@ -4581,7 +4581,7 @@
               "text": "binarySignedSweptArea_eq_of_eq_duration",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_eq_duration",
               "kind": "lemma",
-              "line": 241,
+              "line": 239,
               "doc": "Kepler's second law for a binary. Equal time intervals of the same collision-free motion sweep out equal signed areas.",
               "signature": "lemma binarySignedSweptArea_eq_of_eq_duration {a b u v u' v' : ℝ}\n    (hsep : ∀ t ∈ Icc a b, (e 1).pos t ≠ (e 0).pos t)\n    (hu : u ∈ Icc a b) (hv : v ∈ Icc a b) (hu' : u' ∈ Icc a b) (hv' : v' ∈ Icc a b)\n    (hduration : v - u = v' - u') :…"
             }
@@ -5927,7 +5927,7 @@
               "text": "pairGravity",
               "fullName": "ClassicalMechanics.ReferenceFrame.pairGravity",
               "kind": "def",
-              "line": 69,
+              "line": 68,
               "doc": "The Newtonian force exerted by one particle on another in the given frame.",
               "signature": "def pairGravity (source target : particles) (hne : source ≠ target) :\n    frame.InternalForce particles where"
             },
@@ -5935,7 +5935,7 @@
               "text": "pairGravity_reverse",
               "fullName": "ClassicalMechanics.ReferenceFrame.pairGravity_reverse",
               "kind": "lemma",
-              "line": 77,
+              "line": 76,
               "doc": "Exchanging source and target gives the equal and opposite force.",
               "signature": "lemma pairGravity_reverse (source target : particles) (hne : source ≠ target) :\n    (pairGravity G particles source target hne).reverse =\n      pairGravity G particles target source hne.symm"
             }
@@ -5950,7 +5950,7 @@
               "text": "centerOfMass_eq_of_two_particles",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_two_particles",
               "kind": "lemma",
-              "line": 84,
+              "line": 82,
               "doc": "The center of mass of two labelled particles, in the system's frame coordinates.",
               "signature": "lemma centerOfMass_eq_of_two_particles (t : ℝ) :\n    system.centerOfMass t = ((e 0).mass.val + (e 1).mass.val)⁻¹ •\n      ((e 0).mass.val • (e 0).pos t + (e 1).mass.val • (e 1).pos t)"
             }
@@ -5965,7 +5965,7 @@
               "text": "hasDerivAt_deriv_relativePosition_of_gravity",
               "fullName": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_relativePosition_of_gravity",
               "kind": "lemma",
-              "line": 129,
+              "line": 127,
               "doc": "At a collision-free time the relative displacement of two mutually gravitating particles satisfies the Kepler equation with gravitational parameter `G` times their total mass.",
               "signature": "lemma hasDerivAt_deriv_relativePosition_of_gravity\n    (hi : system.internalForces = gravityForces G system.particles)\n    (he : system.externalForces = 0) {t : ℝ} (hne : (e 1).pos t ≠ (e 0).pos t) :\n    let r"
             }
@@ -8412,7 +8412,7 @@
               "text": "kineticTerm",
               "fullName": "Electromagnetism.ElectromagneticPotential.kineticTerm",
               "kind": "def",
-              "line": 87,
+              "line": 88,
               "doc": "The kinetic energy from an electromagnetic potential.",
               "signature": "noncomputable def kineticTerm {d} (𝓕 : FreeSpace) (A : ElectromagneticPotential d) :\n    SpaceTime d → ℝ"
             },
@@ -8420,7 +8420,7 @@
               "text": "gradKineticTerm",
               "fullName": "Electromagnetism.ElectromagneticPotential.gradKineticTerm",
               "kind": "def",
-              "line": 379,
+              "line": 380,
               "doc": "The variational gradient of the kinetic term of an electromagnetic potential.",
               "signature": "noncomputable def gradKineticTerm {d} (𝓕 : FreeSpace) (A : ElectromagneticPotential d) :\n    SpaceTime d → Lorentz.Vector d"
             }
@@ -8435,7 +8435,7 @@
               "text": "gradKineticTerm",
               "fullName": "Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm",
               "kind": "def",
-              "line": 64,
+              "line": 65,
               "doc": "The gradient of the kinetic term for an Electromagnetic potential which is a distribution.",
               "signature": "noncomputable def gradKineticTerm {d} (𝓕 : FreeSpace) :\n    TempDistElectromagneticPotential d →ₗ[ℝ] (SpaceTime d) →d[ℝ] Lorentz.Vector d where"
             }
@@ -18996,7 +18996,7 @@
               "text": "coordDeriv",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv",
               "kind": "def",
-              "line": 82,
+              "line": 79,
               "doc": "The partial derivative of a scalar field along a coordinate axis: Mathlib's line derivative along the coordinate direction `Pi.single μ 1`, i.e. the derivative of the single-variable slice `s ↦ f (Function.update x μ s)` at `x μ`.",
               "signature": "noncomputable def coordDeriv {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) : ℝ"
             },
@@ -19004,7 +19004,7 @@
               "text": "coordDeriv_eq_deriv_update",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_eq_deriv_update",
               "kind": "lemma",
-              "line": 87,
+              "line": 84,
               "doc": "The coordinate derivative is the derivative of the single-variable slice `s ↦ f (Function.update x μ s)` at `x μ`.",
               "signature": "lemma coordDeriv_eq_deriv_update {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) :\n    coordDeriv μ f x = deriv (fun s : ℝ => f (Function.update x μ s)) (x μ)"
             },
@@ -19012,7 +19012,7 @@
               "text": "coordDeriv_of_hasDerivAt",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_of_hasDerivAt",
               "kind": "lemma",
-              "line": 101,
+              "line": 98,
               "doc": "If the coordinate slice `s ↦ f (Function.update x μ s)` has derivative `d` at `x μ`, then `coordDeriv μ f x = d`.",
               "signature": "lemma coordDeriv_of_hasDerivAt {n : ℕ} (μ : Fin n) {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} {d : ℝ}\n    (h : HasDerivAt (fun s => f (Function.update x μ s)) d (x μ)) :\n    coordDeriv μ f x = d"
             },
@@ -19020,7 +19020,7 @@
               "text": "coordDeriv_const",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_const",
               "kind": "lemma",
-              "line": 115,
+              "line": 112,
               "doc": "The coordinate partial derivative of a constant field vanishes.",
               "signature": "lemma coordDeriv_const {n : ℕ} (μ : Fin n) (c : ℝ) (x : Fin n → ℝ) :\n    coordDeriv μ (fun _ => c) x = 0"
             },
@@ -19028,7 +19028,7 @@
               "text": "coordDeriv_congr",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_congr",
               "kind": "lemma",
-              "line": 121,
+              "line": 118,
               "doc": "`coordDeriv` depends only on the pointwise values of the field.",
               "signature": "lemma coordDeriv_congr {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (h : ∀ y, f y = g y) : coordDeriv μ f x = coordDeriv μ g x"
             },
@@ -19036,7 +19036,7 @@
               "text": "coordDeriv_congr_nhds",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_congr_nhds",
               "kind": "lemma",
-              "line": 134,
+              "line": 131,
               "doc": "Agreement of partial derivatives for locally equal functions on a neighborhood of `x`.",
               "signature": "lemma coordDeriv_congr_nhds {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hfg : f =ᶠ[nhds x] g) : coordDeriv μ f x = coordDeriv μ g x"
             },
@@ -19044,7 +19044,7 @@
               "text": "coordDeriv_eq_fderiv",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_eq_fderiv",
               "kind": "lemma",
-              "line": 140,
+              "line": 137,
               "doc": "Partial derivative along axis `μ` equals directional Fréchet derivative along `Pi.single μ 1`.",
               "signature": "lemma coordDeriv_eq_fderiv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} {μ : Fin n}\n    (hf : DifferentiableAt ℝ f x) :\n    coordDeriv μ f x = fderiv ℝ f x (Pi.single μ 1)"
             },
@@ -19052,7 +19052,7 @@
               "text": "coordDeriv_comm",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_comm",
               "kind": "lemma",
-              "line": 147,
+              "line": 144,
               "doc": "Schwarz symmetry of mixed second coordinate partial derivatives for `ContDiffAt ℝ 2` fields.",
               "signature": "lemma coordDeriv_comm {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ ν : Fin n)\n    (hf : ContDiffAt ℝ 2 f x) :\n    coordDeriv μ (coordDeriv ν f) x = coordDeriv ν (coordDeriv μ f) x"
             },
@@ -19060,7 +19060,7 @@
               "text": "coordDeriv_add",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_add",
               "kind": "lemma",
-              "line": 177,
+              "line": 174,
               "doc": "Linearity of `coordDeriv` under pointwise addition of differentiable coordinate slices.",
               "signature": "lemma coordDeriv_add {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordD…"
             },
@@ -19068,7 +19068,7 @@
               "text": "coordDeriv_sub",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_sub",
               "kind": "lemma",
-              "line": 185,
+              "line": 182,
               "doc": "Linearity of `coordDeriv` under pointwise subtraction of differentiable coordinate slices.",
               "signature": "lemma coordDeriv_sub {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordD…"
             },
@@ -19076,7 +19076,7 @@
               "text": "coordDeriv_const_mul",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_const_mul",
               "kind": "lemma",
-              "line": 193,
+              "line": 190,
               "doc": "Linearity of `coordDeriv` under constant scalar multiplication.",
               "signature": "lemma coordDeriv_const_mul {n : ℕ} (μ : Fin n) (c : ℝ) {f : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ) :\n    coordDeriv μ (fun y => c * f y) x = c * coordDeriv μ f x"
             },
@@ -19084,7 +19084,7 @@
               "text": "coordDeriv_sum",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_sum",
               "kind": "lemma",
-              "line": 199,
+              "line": 196,
               "doc": "Linearity of `coordDeriv` over finite `Fin m` sums of differentiable slices.",
               "signature": "lemma coordDeriv_sum {n m : ℕ} (μ : Fin n) (F : Fin m → (Fin n → ℝ) → ℝ) (x : Fin n → ℝ)\n    (hF : ∀ k, DifferentiableAt ℝ (fun s => F k (Function.update x μ s)) (x μ)) :\n    coordDeriv μ (fun y => ∑ k : Fin m, F k y) x = ∑ k : Fin m, coor…"
             },
@@ -19092,7 +19092,7 @@
               "text": "coordDeriv_mul",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_mul",
               "kind": "lemma",
-              "line": 240,
+              "line": 237,
               "doc": "Leibniz rule for `coordDeriv` under pointwise multiplication of differentiable slices.",
               "signature": "lemma coordDeriv_mul {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordD…"
             },
@@ -19100,7 +19100,7 @@
               "text": "coordDeriv_div",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_div",
               "kind": "lemma",
-              "line": 249,
+              "line": 246,
               "doc": "Quotient rule for `coordDeriv` under pointwise division of differentiable slices.",
               "signature": "lemma coordDeriv_div {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) (hg0 : g x ≠…"
             },
@@ -19108,7 +19108,7 @@
               "text": "contDiffAt_coordDeriv",
               "fullName": "GeneralRelativity.CoordinateCurvature.contDiffAt_coordDeriv",
               "kind": "lemma",
-              "line": 209,
+              "line": 206,
               "doc": "A `C³` scalar field has `C²` coordinate partial derivatives.",
               "signature": "lemma contDiffAt_coordDeriv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : ContDiffAt ℝ 3 f x) : ContDiffAt ℝ 2 (coordDeriv μ f) x"
             },
@@ -19116,7 +19116,7 @@
               "text": "coordDeriv_differentiableAt",
               "fullName": "GeneralRelativity.CoordinateCurvature.coordDeriv_differentiableAt",
               "kind": "lemma",
-              "line": 221,
+              "line": 218,
               "doc": "A `C²` scalar field has differentiable coordinate partial derivatives.",
               "signature": "lemma coordDeriv_differentiableAt {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (fun y => coordDeriv μ f y) x"
             }
@@ -19131,7 +19131,7 @@
               "text": "SpaceTime.deriv_congr_nhds",
               "fullName": "SpaceTime.deriv_congr_nhds",
               "kind": "lemma",
-              "line": 75,
+              "line": 73,
               "doc": "Two scalar fields that agree in a neighborhood of a spacetime point have equal partial derivatives there.",
               "signature": "lemma deriv_congr_nhds {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hfg : f =ᶠ[nhds x] g) :\n    ∂_ μ f x = ∂_ μ g x"
             },
@@ -19139,7 +19139,7 @@
               "text": "SpaceTime.deriv_const_at",
               "fullName": "SpaceTime.deriv_const_at",
               "kind": "lemma",
-              "line": 81,
+              "line": 79,
               "doc": "The spacetime partial derivative of a constant scalar field vanishes at every point.",
               "signature": "lemma deriv_const_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (c : ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun _ : SpaceTime d => c) x = 0"
             },
@@ -19147,7 +19147,7 @@
               "text": "SpaceTime.deriv_add_at",
               "fullName": "SpaceTime.deriv_add_at",
               "kind": "lemma",
-              "line": 86,
+              "line": 84,
               "doc": "Pointwise additivity of `SpaceTime.deriv` for differentiable scalar fields.",
               "signature": "lemma deriv_add_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y + g y) x = ∂_ μ f x + ∂_ μ g x"
             },
@@ -19155,7 +19155,7 @@
               "text": "SpaceTime.deriv_mul_at",
               "fullName": "SpaceTime.deriv_mul_at",
               "kind": "lemma",
-              "line": 92,
+              "line": 90,
               "doc": "Pointwise Leibniz product rule for `SpaceTime.deriv` on differentiable scalar fields.",
               "signature": "lemma deriv_mul_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y * g y) x = ∂_ μ f x * g x + f x * ∂_ μ g x"
             },
@@ -19163,7 +19163,7 @@
               "text": "SpaceTime.deriv_sum_at",
               "fullName": "SpaceTime.deriv_sum_at",
               "kind": "lemma",
-              "line": 116,
+              "line": 114,
               "doc": "Pointwise linearity of `SpaceTime.deriv` over finite sums of differentiable scalar fields.",
               "signature": "lemma deriv_sum_at {d : ℕ} {ι : Type*} [Fintype ι] (μ : Fin 1 ⊕ Fin d)\n    (F : ι → SpaceTime d → ℝ) {x : SpaceTime d}\n    (hF : ∀ i, DifferentiableAt ℝ (F i) x) :\n    ∂_ μ (fun y => ∑ i, F i y) x = ∑ i, ∂_ μ (F i) x"
             },
@@ -19171,7 +19171,7 @@
               "text": "SpaceTime.deriv_differentiableAt",
               "fullName": "SpaceTime.deriv_differentiableAt",
               "kind": "lemma",
-              "line": 225,
+              "line": 223,
               "doc": "A scalar field that is `C²` at a spacetime point has differentiable first partial derivatives there.",
               "signature": "lemma deriv_differentiableAt {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (∂_ μ f) x"
             },
@@ -19179,7 +19179,7 @@
               "text": "SpaceTime.deriv_comm_at",
               "fullName": "SpaceTime.deriv_comm_at",
               "kind": "lemma",
-              "line": 246,
+              "line": 244,
               "doc": "Local Schwarz symmetry of mixed second spacetime partial derivatives for a locally `C²` scalar field: `∂_μ ∂_ν f = ∂_ν ∂_μ f`.",
               "signature": "lemma deriv_comm_at {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    ∂_ μ (∂_ ν f) x = ∂_ ν (∂_ μ f) x"
             }
@@ -19225,7 +19225,7 @@
               "text": "DifferentiableAt.matrix_det",
               "fullName": "DifferentiableAt.matrix_det",
               "kind": "lemma",
-              "line": 63,
+              "line": 66,
               "doc": "If every entry of a matrix-valued map is differentiable at a point, then its determinant is differentiable at that point.",
               "signature": "lemma matrix_det {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x) :\n    DifferentiableAt ℝ (fun y …"
             },
@@ -19233,7 +19233,7 @@
               "text": "DifferentiableAt.matrix_adjugate",
               "fullName": "DifferentiableAt.matrix_adjugate",
               "kind": "lemma",
-              "line": 75,
+              "line": 78,
               "doc": "If every entry of a matrix-valued map is differentiable at a point, then every entry of its adjugate is differentiable at that point.",
               "signature": "lemma matrix_adjugate {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x) (a b : ι) :\n    Differentia…"
             },
@@ -19241,7 +19241,7 @@
               "text": "DifferentiableAt.matrix_inv",
               "fullName": "DifferentiableAt.matrix_inv",
               "kind": "lemma",
-              "line": 91,
+              "line": 94,
               "doc": "If every entry of a matrix-valued map is differentiable at a nonsingular point, then every entry of its matrix inverse is differentiable at that point.",
               "signature": "lemma matrix_inv {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x)\n    (hdet_ne : (M x).det ≠ 0) (a…"
             }
@@ -19256,7 +19256,7 @@
               "text": "IsReindexing.inv_eq_of_rightInverse",
               "fullName": "TensorSpecies.Tensor.IsReindexing.inv_eq_of_rightInverse",
               "kind": "lemma",
-              "line": 56,
+              "line": 60,
               "doc": "Evaluate `IsReindexing.inv` from an explicit injective permutation and its right inverse.",
               "signature": "lemma inv_eq_of_rightInverse {C : Type} {n : ℕ} {c₁ c₂ : Fin n → C} (f g : Fin n → Fin n)\n    (hinj : ∀ a b : Fin n, f a = f b → a = b)\n    (hfg : ∀ i : Fin n, f (g i) = i) {hf : IsReindexing c₁ c₂ f} (i : Fin n) :\n    IsReindexing.inv f h…"
             },
@@ -19264,7 +19264,7 @@
               "text": "IsReindexing.inv_swap",
               "fullName": "TensorSpecies.Tensor.IsReindexing.inv_swap",
               "kind": "lemma",
-              "line": 63,
+              "line": 67,
               "doc": "The inverse of the rank-two swap `![1, 0]` is the swap itself.",
               "signature": "lemma inv_swap {C : Type} {c₁ c₂ : Fin 2 → C} {hf : IsReindexing c₁ c₂ ![1, 0]} (i : Fin 2) :\n    IsReindexing.inv ![1, 0] hf i = ![1, 0] i"
             },
@@ -19272,7 +19272,7 @@
               "text": "IsReindexing.inv_cycle3",
               "fullName": "TensorSpecies.Tensor.IsReindexing.inv_cycle3",
               "kind": "lemma",
-              "line": 68,
+              "line": 72,
               "doc": "The inverse of the cyclic last-three-slot permutation `![0, 3, 1, 2]` is `![0, 2, 3, 1]`.",
               "signature": "lemma inv_cycle3 {C : Type} {c₁ c₂ : Fin 4 → C} {hf : IsReindexing c₁ c₂ ![0, 3, 1, 2]}\n    (i : Fin 4) : IsReindexing.inv ![0, 3, 1, 2] hf i = ![0, 2, 3, 1] i"
             }
@@ -19287,7 +19287,7 @@
               "text": "GeneralizedKronecker.generalizedKroneckerDelta_eq_zero_of_lt",
               "fullName": "GeneralizedKronecker.generalizedKroneckerDelta_eq_zero_of_lt",
               "kind": "lemma",
-              "line": 91,
+              "line": 88,
               "doc": "Pigeonhole vanishing of the generalized Kronecker delta: in dimension `n < k`, any `k`-index generalized Kronecker delta vanishes identically.",
               "signature": "lemma generalizedKroneckerDelta_eq_zero_of_lt {n k : ℕ} (h : n < k) (a b : Fin k → Fin n) :\n    KroneckerDelta.generalizedKroneckerDelta a b = 0"
             },
@@ -19295,7 +19295,7 @@
               "text": "GeneralizedKronecker.generalizedKroneckerDelta_five_eq_sum_perm",
               "fullName": "GeneralizedKronecker.generalizedKroneckerDelta_five_eq_sum_perm",
               "kind": "lemma",
-              "line": 99,
+              "line": 96,
               "doc": "Reindexing a 5-index generalized Kronecker delta `δ^{i a b c d}_{j e f g h}` by permutation inversion isolates the fiber condition `p 0 ↦ j` from the four tensor contraction indices.",
               "signature": "lemma generalizedKroneckerDelta_five_eq_sum_perm {n : ℕ} (i j a b c d e f g h : Fin n) :\n    KroneckerDelta.generalizedKroneckerDelta ![i, a, b, c, d] ![j, e, f, g, h] =\n      ∑ p : Perm (Fin 5), (Perm.sign p : ℤ) *\n        (if ![i, a, b, …"
             }
@@ -19333,7 +19333,7 @@
               "text": "CoordinateMetric",
               "fullName": "GeneralRelativity.CoordinateMetric",
               "kind": "structure",
-              "line": 104,
+              "line": 102,
               "doc": "A spacetime metric tensor field `g_{μν}` and its inverse `g^{μν}` on a coordinate chart `SpaceTime d` that are symmetric and mutual inverses on the regular coordinate patch `domain`. Carrying `ginv` explicitly alongside `domain` allows closed-form inverse metrics (such as diagonal or constant metrics) to be used directly on open chart domains where the metric is nondegenerate, without inverting…",
               "signature": "structure CoordinateMetric (d : ℕ := 3) where\n  g : SpaceTime d → ℝT[d, .down, .down]\n  ginv : SpaceTime d → ℝT[d, .up, .up]\n  domain : Set (SpaceTime d)\n  symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ\n  inv_left : ∀ x ∈ domain,\n    permT id (IsRei…"
             },
@@ -19341,7 +19341,7 @@
               "text": "CoordinateMetric.gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.gComp",
               "kind": "def",
-              "line": 134,
+              "line": 132,
               "doc": "Standard-basis covariant metric component `g_{μν}` at a spacetime point.",
               "signature": "noncomputable def gComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19349,7 +19349,7 @@
               "text": "CoordinateMetric.ginvComp",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvComp",
               "kind": "def",
-              "line": 139,
+              "line": 137,
               "doc": "Standard-basis contravariant inverse metric component `g^{μν}` at a spacetime point.",
               "signature": "noncomputable def ginvComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19357,7 +19357,7 @@
               "text": "CoordinateMetric.gMatrix",
               "fullName": "GeneralRelativity.CoordinateMetric.gMatrix",
               "kind": "def",
-              "line": 158,
+              "line": 156,
               "doc": "Matrix of covariant metric components `g_{μν}` at a spacetime point.",
               "signature": "noncomputable def gMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
             },
@@ -19365,7 +19365,7 @@
               "text": "CoordinateMetric.ginvMatrix",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix",
               "kind": "def",
-              "line": 163,
+              "line": 161,
               "doc": "Matrix of contravariant inverse metric components `g^{μν}` at a spacetime point.",
               "signature": "noncomputable def ginvMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
             },
@@ -19373,7 +19373,7 @@
               "text": "CoordinateMetric.gComp_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.gComp_symm",
               "kind": "lemma",
-              "line": 168,
+              "line": 166,
               "doc": "Symmetry of covariant metric components: `g_{μν} = g_{νμ}`.",
               "signature": "lemma gComp_symm {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d) :\n    C.gComp x μ ν = C.gComp x ν μ"
             },
@@ -19381,7 +19381,7 @@
               "text": "CoordinateMetric.ofInvLeft",
               "fullName": "GeneralRelativity.CoordinateMetric.ofInvLeft",
               "kind": "def",
-              "line": 221,
+              "line": 219,
               "doc": "Construct a coordinate metric from the covariant metric, its inverse, symmetry, and the left-inverse contraction `g_{μρ} g^{ρν} = δ_μ^ν` on `domain`, which also determines the right-inverse contraction `g^{μρ} g_{ρν} = δ^μ_ν`.",
               "signature": "noncomputable def ofInvLeft {d : ℕ}\n    (g : SpaceTime d → ℝT[d, .down, .down])\n    (ginv : SpaceTime d → ℝT[d, .up, .up])\n    (domain : Set (SpaceTime d))\n    (symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ)\n    (inv_left : ∀ x ∈ domain,\n      perm…"
             },
@@ -19389,7 +19389,7 @@
               "text": "CoordinateMetric.const",
               "fullName": "GeneralRelativity.CoordinateMetric.const",
               "kind": "def",
-              "line": 254,
+              "line": 252,
               "doc": "Constant symmetric invertible metric field defined everywhere on `SpaceTime d`.",
               "signature": "noncomputable def const {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT[d, .up, .up])\n    (hsymm : {G | μ ν = G | ν μ}ᵀ)\n    (hinv : permT id (IsReindexing.auto) {G | μ ρ ⊗ Ginv | ρ ν}ᵀ =\n      unitTensor (S := realLorentzTensor d) .up) : Coo…"
             },
@@ -19397,7 +19397,7 @@
               "text": "CoordinateMetric.minkowski",
               "fullName": "GeneralRelativity.CoordinateMetric.minkowski",
               "kind": "def",
-              "line": 263,
+              "line": 261,
               "doc": "The `(1 + d)`-dimensional flat Minkowski spacetime metric field built directly from `realLorentzTensor.coMetric d` (`η' d`) and `realLorentzTensor.contrMetric d` (`η d`) on `SpaceTime d` with global regular domain `Set.univ`.",
               "signature": "noncomputable def minkowski (d : ℕ := 3) : CoordinateMetric d"
             },
@@ -19405,7 +19405,7 @@
               "text": "CoordinateMetric.sum_g_mul_ginv",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_g_mul_ginv",
               "kind": "lemma",
-              "line": 308,
+              "line": 306,
               "doc": "Componentwise metric-inverse contraction on the regular domain: `∑ ρ, g_{μρ} g^{ρν} = δ_μ^ν`.",
               "signature": "lemma sum_g_mul_ginv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.gComp x μ ρ * C.ginvComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -19413,7 +19413,7 @@
               "text": "CoordinateMetric.sum_ginv_mul_g",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginv_mul_g",
               "kind": "lemma",
-              "line": 319,
+              "line": 317,
               "doc": "Componentwise inverse-metric contraction on the regular domain: `∑ ρ, g^{μρ} g_{ρν} = δ^μ_ν`.",
               "signature": "lemma sum_ginv_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.ginvComp x μ ρ * C.gComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -19421,7 +19421,7 @@
               "text": "CoordinateMetric.sum_ginvComp_mul_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp",
               "kind": "lemma",
-              "line": 330,
+              "line": 328,
               "doc": "The inverse-metric contraction of the metric components is the spacetime dimension: `∑ μ ν, g^{μν} g_{μν} = 1 + d`, the trace of the metric.",
               "signature": "lemma sum_ginvComp_mul_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) :\n    (∑ μ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.ginvComp x μ ν * C.gComp x μ ν) = (d : ℝ) + 1"
             },
@@ -19429,7 +19429,7 @@
               "text": "CoordinateMetric.ginvMatrix_eq_inv",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix_eq_inv",
               "kind": "lemma",
-              "line": 400,
+              "line": 398,
               "doc": "On the regular domain, the inverse metric matrix equals the matrix inverse of `gMatrix`.",
               "signature": "lemma ginvMatrix_eq_inv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    C.ginvMatrix x = (C.gMatrix x)⁻¹"
             },
@@ -19437,7 +19437,7 @@
               "text": "CoordinateMetric.ginv_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.ginv_symm",
               "kind": "lemma",
-              "line": 411,
+              "line": 409,
               "doc": "Symmetry of the inverse metric tensor on the regular domain: `g^{μν} = g^{νμ}`.",
               "signature": "lemma ginv_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    {C.ginv x | μ ν = C.ginv x | ν μ}ᵀ"
             },
@@ -19445,7 +19445,7 @@
               "text": "CoordinateMetric.ginvComp_differentiableAt",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvComp_differentiableAt",
               "kind": "lemma",
-              "line": 421,
+              "line": 419,
               "doc": "For a coordinate metric whose components are differentiable at an interior point of its regular domain, the inverse metric components are also differentiable at that point.",
               "signature": "lemma ginvComp_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgD : ∀ a b, DifferentiableAt ℝ (fun y => C.gComp y a b) x)\n    (a b : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y =>…"
             },
@@ -19453,7 +19453,7 @@
               "text": "CoordinateMetric.contract_ginvComp_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.contract_ginvComp_gComp",
               "kind": "lemma",
-              "line": 393,
+              "line": 391,
               "doc": "Lowering the components of `v` with the metric and raising them again with the inverse metric returns `v`: `∑ l, g^{ρl} (∑ a, g_{la} v^a) = v^ρ`. This is the component form of `g^{ρl} g_{la} = δ^ρ_a`.",
               "signature": "lemma contract_ginvComp_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (ρ : Fin 1 ⊕ Fin d) (v : Fin 1 ⊕ Fin d → ℝ) :\n    (∑ l, C.ginvComp x ρ l * (∑ a, C.gComp x l a * v a)) = v ρ"
             }
@@ -19468,7 +19468,7 @@
               "text": "CoordinateMetric.christoffel",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel",
               "kind": "def",
-              "line": 83,
+              "line": 82,
               "doc": "Levi-Civita Christoffel symbols of the second kind for a coordinate metric on `SpaceTime d`: `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.",
               "signature": "noncomputable def christoffel {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19476,7 +19476,7 @@
               "text": "CoordinateMetric.christoffel_formula",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_formula",
               "kind": "lemma",
-              "line": 91,
+              "line": 90,
               "doc": "Explicit formula for the Christoffel symbols of a coordinate metric: `Γ^k_{ij} = (1/2) g^{kl} (∂_i g_{jl} + ∂_j g_{il} - ∂_l g_{ij})`.",
               "signature": "lemma christoffel_formula {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j =\n      (1 / 2) * ∑ l, C.ginvComp x k l *\n        (∂_ i (fun y => C.gComp y j l) x + ∂_ j (fun y => C.gCom…"
             },
@@ -19484,7 +19484,7 @@
               "text": "CoordinateMetric.christoffel_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_symm",
               "kind": "lemma",
-              "line": 101,
+              "line": 100,
               "doc": "Symmetry of the Christoffel symbols in the lower indices (`Γ^k_{ij} = Γ^k_{ji}`), following from metric symmetry `g_{ij} = g_{ji}`.",
               "signature": "lemma christoffel_symm {d : ℕ} (C : CoordinateMetric d)\n    (x : SpaceTime d) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j = C.christoffel x k j i"
             },
@@ -19492,7 +19492,7 @@
               "text": "CoordinateMetric.christoffel_diag",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_diag",
               "kind": "lemma",
-              "line": 114,
+              "line": 113,
               "doc": "When the `k`-th row of the inverse metric has only a diagonal entry at a spacetime point, the contraction sum reduces to the single term `l = k`.",
               "signature": "lemma christoffel_diag {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (k i j : Fin 1 ⊕ Fin d) (hdiag : ∀ l : Fin 1 ⊕ Fin d, l ≠ k → C.ginvComp x k l = 0) :\n    C.christoffel x k i j =\n      (1 / 2) * (C.ginvComp x k k *\n        (∂_…"
             },
@@ -19500,7 +19500,7 @@
               "text": "CoordinateMetric.christoffel_differentiableAt",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_differentiableAt",
               "kind": "lemma",
-              "line": 125,
+              "line": 124,
               "doc": "The Christoffel symbols of a `C²` coordinate metric are differentiable at every interior point of its regular domain.",
               "signature": "lemma christoffel_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgC2 : ∀ a b, ContDiffAt ℝ 2 (fun y => C.gComp y a b) x)\n    (k i j : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y …"
             },
@@ -19508,7 +19508,7 @@
               "text": "CoordinateMetric.christoffel_congr_nhds",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_congr_nhds",
               "kind": "lemma",
-              "line": 141,
+              "line": 140,
               "doc": "Christoffel symbols at a spacetime point depend only on the covariant metric in a neighborhood of that point and the inverse metric there.",
               "signature": "lemma christoffel_congr_nhds {d : ℕ} {C₁ C₂ : CoordinateMetric d} (x : SpaceTime d)\n    (k i j : Fin 1 ⊕ Fin d) (hg : ∀ᶠ y in nhds x, C₁.g y = C₂.g y)\n    (hginv : C₁.ginv x = C₂.ginv x) :\n    C₁.christoffel x k i j = C₂.christoffel x k i j"
             },
@@ -19516,7 +19516,7 @@
               "text": "CoordinateMetric.christoffel_const",
               "fullName": "GeneralRelativity.CoordinateMetric.christoffel_const",
               "kind": "lemma",
-              "line": 159,
+              "line": 158,
               "doc": "If the metric is constant in a neighborhood of a spacetime point, its Christoffel symbols vanish there.",
               "signature": "lemma christoffel_const {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (hg : ∀ᶠ y in nhds x, C.g y = C.g x) (k i j : Fin 1 ⊕ Fin d) :\n    C.christoffel x k i j = 0"
             },
@@ -19524,7 +19524,7 @@
               "text": "CoordinateMetric.sum_christoffel_mul_g",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_christoffel_mul_g",
               "kind": "lemma",
-              "line": 182,
+              "line": 181,
               "doc": "Contraction of a Christoffel symbol with the covariant metric on the regular domain: `∑ a, Γ^a_{lp} g_{aq} = (1/2) (∂_l g_{pq} + ∂_p g_{lq} - ∂_q g_{lp})`.",
               "signature": "lemma sum_christoffel_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (l p q : Fin 1 ⊕ Fin d) :\n    (∑ a, C.christoffel x a l p * C.gComp x a q) =\n      (1 / 2) * (∂_ l (fun y => C.gComp y p q) x +\n        …"
             },
@@ -19532,7 +19532,7 @@
               "text": "CoordinateMetric.metric_compatibility",
               "fullName": "GeneralRelativity.CoordinateMetric.metric_compatibility",
               "kind": "lemma",
-              "line": 205,
+              "line": 204,
               "doc": "Metric compatibility (`∇_l g_{kj} = 0`) in component form on the regular domain: `∂_l g_{kj} = ∑ a, Γ^a_{lk} g_{aj} + ∑ a, Γ^a_{lj} g_{ka}`.",
               "signature": "lemma metric_compatibility {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (l k j : Fin 1 ⊕ Fin d) :\n    ∂_ l (fun y => C.gComp y k j) x =\n      (∑ a, C.christoffel x a l k * C.gComp x a j) +\n        ∑ a, C.chris…"
             },
@@ -19540,7 +19540,7 @@
               "text": "CoordinateMetric.metric_compatibility_nhds",
               "fullName": "GeneralRelativity.CoordinateMetric.metric_compatibility_nhds",
               "kind": "lemma",
-              "line": 344,
+              "line": 343,
               "doc": "Metric compatibility holds in a neighborhood of any interior point of the regular domain.",
               "signature": "lemma metric_compatibility_nhds {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x) (a b c : Fin 1 ⊕ Fin d) :\n    (fun y => ∂_ c (fun z => C.gComp z a b) y) =ᶠ[nhds x]\n      fun y => (∑ β, C.christoffel y β c …"
             }
@@ -19847,7 +19847,7 @@
               "text": "GeneralRelativity.riemannOfConnection",
               "fullName": "GeneralRelativity.riemannOfConnection",
               "kind": "def",
-              "line": 83,
+              "line": 82,
               "doc": "The mixed-index `(1, 3)` Riemann curvature tensor of a general affine connection given its connection coefficients and their coordinate partial derivatives, without requiring a metric.",
               "signature": "noncomputable def riemannOfConnection {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ) :\n    ℝT[d, .up, .down, .down, .down]"
             },
@@ -19855,7 +19855,7 @@
               "text": "GeneralRelativity.riemannOfConnectionComp",
               "fullName": "GeneralRelativity.riemannOfConnectionComp",
               "kind": "def",
-              "line": 74,
+              "line": 73,
               "doc": "Component formula for the mixed-index Riemann curvature tensor of an affine connection with coefficients `Γ^ρ_{νσ}` and coordinate partial derivatives `∂_α Γ^ρ_{νσ}`: `R^ρ_{σμν} = ∂_μ Γ^ρ_{νσ} - ∂_ν Γ^ρ_{μσ} + Γ^ρ_{μλ} Γ^λ_{νσ} - Γ^ρ_{νλ} Γ^λ_{μσ}`.",
               "signature": "noncomputable def riemannOfConnectionComp {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19863,7 +19863,7 @@
               "text": "GeneralRelativity.riemannOfConnectionComp_formula",
               "fullName": "GeneralRelativity.riemannOfConnectionComp_formula",
               "kind": "lemma",
-              "line": 91,
+              "line": 90,
               "doc": "Explicit component formula for `riemannOfConnectionComp`.",
               "signature": "lemma riemannOfConnectionComp_formula {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    rieman…"
             },
@@ -19871,7 +19871,7 @@
               "text": "GeneralRelativity.riemannOfConnectionComp_skew_last",
               "fullName": "GeneralRelativity.riemannOfConnectionComp_skew_last",
               "kind": "lemma",
-              "line": 126,
+              "line": 125,
               "doc": "Antisymmetry of `riemannOfConnectionComp` in its last two curvature indices, `R^ρ_{σμν} = -R^ρ_{σνμ}`.",
               "signature": "lemma riemannOfConnectionComp_skew_last {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    riem…"
             },
@@ -19879,7 +19879,7 @@
               "text": "GeneralRelativity.riemannOfConnectionComp_first_bianchi",
               "fullName": "GeneralRelativity.riemannOfConnectionComp_first_bianchi",
               "kind": "lemma",
-              "line": 153,
+              "line": 152,
               "doc": "First (algebraic) Bianchi identity `R^ρ_{σμν} + R^ρ_{μνσ} + R^ρ_{νσμ} = 0` for any torsion-free connection whose coefficients and partial derivatives are symmetric in their lower two indices.",
               "signature": "lemma riemannOfConnectionComp_first_bianchi {d : ℕ}\n    (Γ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (dΓ : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ)\n    (ρ σ μ ν : Fin 1 ⊕ Fin d)\n    (h…"
             },
@@ -19887,7 +19887,7 @@
               "text": "GeneralRelativity.riemannOfConnectionComp_congr",
               "fullName": "GeneralRelativity.riemannOfConnectionComp_congr",
               "kind": "lemma",
-              "line": 112,
+              "line": 111,
               "doc": "`riemannOfConnectionComp` depends only on the connection coefficients and the two partial derivatives `∂_μ Γ^ρ_{νσ}` and `∂_ν Γ^ρ_{μσ}`.",
               "signature": "lemma riemannOfConnectionComp_congr {d : ℕ}\n    {Γ Γ' : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ}\n    {dΓ dΓ' : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ}\n    (ρ σ μ ν : Fin 1 ⊕ Fin d)\n    (hΓ…"
             },
@@ -19895,7 +19895,7 @@
               "text": "GeneralRelativity.riemannOfConnectionComp_zero",
               "fullName": "GeneralRelativity.riemannOfConnectionComp_zero",
               "kind": "lemma",
-              "line": 195,
+              "line": 194,
               "doc": "Vanishing curvature components when both the connection coefficients and their partial derivatives vanish.",
               "signature": "lemma riemannOfConnectionComp_zero {d : ℕ} (ρ σ μ ν : Fin 1 ⊕ Fin d) :\n    riemannOfConnectionComp (fun _ _ _ => 0) (fun _ _ _ _ => 0) ρ σ μ ν = 0"
             }
@@ -19910,7 +19910,7 @@
               "text": "RicciTensor",
               "fullName": "GeneralRelativity.RicciTensor",
               "kind": "structure",
-              "line": 64,
+              "line": 66,
               "doc": "All-covariant `(0, 2)` Ricci curvature tensor in `(1 + d)` spacetime dimensions, carrying symmetry in its two indices: `Ric_{σν} = Ric_{νσ}`.",
               "signature": "structure RicciTensor (d : ℕ := 3) where\n  tensor : ℝT[d, .down, .down]\n  symm : {tensor | σ ν = tensor | ν σ}ᵀ"
             },
@@ -19918,7 +19918,7 @@
               "text": "RicciTensor.comp",
               "fullName": "GeneralRelativity.RicciTensor.comp",
               "kind": "def",
-              "line": 77,
+              "line": 79,
               "doc": "Covariant component `Ric_{σν}` in the standard basis.",
               "signature": "noncomputable def comp {d : ℕ} (S : RicciTensor d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19926,7 +19926,7 @@
               "text": "RicciTensor.comp_symm",
               "fullName": "GeneralRelativity.RicciTensor.comp_symm",
               "kind": "lemma",
-              "line": 104,
+              "line": 106,
               "doc": "Component form of symmetry: `Ric_{σν} = Ric_{νσ}`.",
               "signature": "lemma comp_symm {d : ℕ} (S : RicciTensor d) (σ ν : Fin 1 ⊕ Fin d) :\n    S.comp σ ν = S.comp ν σ"
             },
@@ -19934,7 +19934,7 @@
               "text": "RicciTensor.flat",
               "fullName": "GeneralRelativity.RicciTensor.flat",
               "kind": "def",
-              "line": 126,
+              "line": 128,
               "doc": "The zero Ricci curvature tensor of flat spacetime.",
               "signature": "def flat (d : ℕ := 3) : RicciTensor d where"
             },
@@ -19942,7 +19942,7 @@
               "text": "RicciTensor.ext",
               "fullName": "GeneralRelativity.RicciTensor.ext",
               "kind": "lemma",
-              "line": 110,
+              "line": 112,
               "doc": "Two covariant Ricci tensors are equal when their underlying curvature tensors agree.",
               "signature": "lemma ext {S T : RicciTensor d} (h : S.tensor = T.tensor) : S = T"
             }
@@ -20217,7 +20217,7 @@
               "text": "EinsteinTensor",
               "fullName": "GeneralRelativity.EinsteinTensor",
               "kind": "structure",
-              "line": 66,
+              "line": 68,
               "doc": "All-covariant `(0, 2)` Einstein curvature tensor `G_{σν} = Ric_{σν} - (1/2) R g_{σν}` in `(1 + d)` spacetime dimensions, carrying symmetry in its two indices: `G_{σν} = G_{νσ}`.",
               "signature": "structure EinsteinTensor (d : ℕ := 3) where\n  tensor : ℝT[d, .down, .down]\n  symm : {tensor | σ ν = tensor | ν σ}ᵀ"
             },
@@ -20225,7 +20225,7 @@
               "text": "EinsteinTensor.comp",
               "fullName": "GeneralRelativity.EinsteinTensor.comp",
               "kind": "def",
-              "line": 79,
+              "line": 81,
               "doc": "Covariant component `G_{σν}` in the standard basis.",
               "signature": "noncomputable def comp {d : ℕ} (S : EinsteinTensor d) (σ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -20233,7 +20233,7 @@
               "text": "EinsteinTensor.comp_symm",
               "fullName": "GeneralRelativity.EinsteinTensor.comp_symm",
               "kind": "lemma",
-              "line": 106,
+              "line": 108,
               "doc": "Component form of symmetry: `G_{σν} = G_{νσ}`.",
               "signature": "lemma comp_symm {d : ℕ} (S : EinsteinTensor d) (σ ν : Fin 1 ⊕ Fin d) :\n    S.comp σ ν = S.comp ν σ"
             },
@@ -20241,7 +20241,7 @@
               "text": "EinsteinTensor.flat",
               "fullName": "GeneralRelativity.EinsteinTensor.flat",
               "kind": "def",
-              "line": 128,
+              "line": 130,
               "doc": "The zero Einstein curvature tensor of flat spacetime.",
               "signature": "def flat (d : ℕ := 3) : EinsteinTensor d where"
             },
@@ -20249,7 +20249,7 @@
               "text": "EinsteinTensor.ext",
               "fullName": "GeneralRelativity.EinsteinTensor.ext",
               "kind": "lemma",
-              "line": 112,
+              "line": 114,
               "doc": "Two covariant Einstein tensors are equal when their underlying curvature tensors agree.",
               "signature": "lemma ext {S T : EinsteinTensor d} (h : S.tensor = T.tensor) : S = T"
             }
@@ -21554,7 +21554,7 @@
               "text": "actTestFunction",
               "fullName": "PoincareGroup.actTestFunction",
               "kind": "def",
-              "line": 87,
+              "line": 89,
               "doc": "The action of the Poincaré group on test functions.",
               "signature": "def actTestFunction (g : PoincareGroup d) :\n    𝓓((⊤ : Opens (SpaceTime d)), F) →L[ℝ] 𝓓((⊤ : Opens (SpaceTime d)), F)"
             },
@@ -21562,7 +21562,7 @@
               "text": "actTestFunction_apply",
               "fullName": "PoincareGroup.actTestFunction_apply",
               "kind": "lemma",
-              "line": 94,
+              "line": 96,
               "doc": "The value of a transformed test function.",
               "signature": "lemma actTestFunction_apply (g : PoincareGroup d) (φ : 𝓓((⊤ : Opens (SpaceTime d)), F))\n    (x : SpaceTime d) : actTestFunction g φ x = φ (g⁻¹ • x)"
             },
@@ -21570,7 +21570,7 @@
               "text": "actTestFunction_one",
               "fullName": "PoincareGroup.actTestFunction_one",
               "kind": "lemma",
-              "line": 106,
+              "line": 108,
               "doc": "The identity acts trivially on test functions.",
               "signature": "lemma actTestFunction_one (φ : 𝓓((⊤ : Opens (SpaceTime d)), F)) :\n    actTestFunction (1 : PoincareGroup d) φ = φ"
             },
@@ -21578,7 +21578,7 @@
               "text": "actTestFunction_mul",
               "fullName": "PoincareGroup.actTestFunction_mul",
               "kind": "lemma",
-              "line": 112,
+              "line": 114,
               "doc": "The action on test functions is a left action.",
               "signature": "lemma actTestFunction_mul (g h : PoincareGroup d) (φ : 𝓓((⊤ : Opens (SpaceTime d)), F)) :\n    actTestFunction (g * h) φ = actTestFunction g (actTestFunction h φ)"
             },
@@ -21586,7 +21586,7 @@
               "text": "tsupport_actTestFunction",
               "fullName": "PoincareGroup.tsupport_actTestFunction",
               "kind": "lemma",
-              "line": 118,
+              "line": 120,
               "doc": "The support of a transformed test function is the image of the support.",
               "signature": "lemma tsupport_actTestFunction (g : PoincareGroup d) (φ : 𝓓((⊤ : Opens (SpaceTime d)), F)) :\n    tsupport (actTestFunction g φ) = g • tsupport φ"
             }
@@ -21601,7 +21601,7 @@
               "text": "actDist",
               "fullName": "PoincareGroup.actDist",
               "kind": "def",
-              "line": 129,
+              "line": 131,
               "doc": "The action of the Poincaré group on distributions: `(g • T) φ = T (g⁻¹ • φ)`.",
               "signature": "def actDist (g : PoincareGroup d) : DistributionField d V →L[ℝ] DistributionField d V"
             },
@@ -21609,7 +21609,7 @@
               "text": "actDist_apply",
               "fullName": "PoincareGroup.actDist_apply",
               "kind": "lemma",
-              "line": 133,
+              "line": 135,
               "doc": "The value of a transformed distribution.",
               "signature": "lemma actDist_apply (g : PoincareGroup d) (T : DistributionField d V)\n    (φ : 𝓓((⊤ : Opens (SpaceTime d)), ℝ)) : actDist g T φ = T (actTestFunction g⁻¹ φ)"
             },
@@ -21617,7 +21617,7 @@
               "text": "actDist_one",
               "fullName": "PoincareGroup.actDist_one",
               "kind": "lemma",
-              "line": 137,
+              "line": 139,
               "doc": "The identity acts trivially on distributions.",
               "signature": "lemma actDist_one (T : DistributionField d V) : actDist (1 : PoincareGroup d) T = T"
             },
@@ -21625,7 +21625,7 @@
               "text": "actDist_mul",
               "fullName": "PoincareGroup.actDist_mul",
               "kind": "lemma",
-              "line": 142,
+              "line": 144,
               "doc": "The action on distributions is a left action.",
               "signature": "lemma actDist_mul (g h : PoincareGroup d) (T : DistributionField d V) :\n    actDist (g * h) T = actDist g (actDist h T)"
             }
@@ -21640,7 +21640,7 @@
               "text": "isVanishingOn_actDist",
               "fullName": "PoincareGroup.isVanishingOn_actDist",
               "kind": "lemma",
-              "line": 148,
+              "line": 150,
               "doc": "A transformed distribution vanishes outside the image of the set.",
               "signature": "lemma isVanishingOn_actDist (g : PoincareGroup d) {T : DistributionField d V}\n    {U : Set (SpaceTime d)} (hT : Distribution.IsVanishingOn T U) :\n    Distribution.IsVanishingOn (actDist g T) (g • U)"
             }
@@ -21655,7 +21655,7 @@
               "text": "actDist_delta",
               "fullName": "PoincareGroup.actDist_delta",
               "kind": "lemma",
-              "line": 158,
+              "line": 160,
               "doc": "The action sends a delta distribution to a delta distribution.",
               "signature": "lemma actDist_delta (g : PoincareGroup d) (p : SpaceTime d) :\n    actDist g (Distribution.delta p : DistributionField d ℝ) = Distribution.delta (g • p)"
             }
@@ -21853,7 +21853,7 @@
               "text": "TensorSpecies",
               "fullName": "TensorSpecies",
               "kind": "structure",
-              "line": 34,
+              "line": 36,
               "doc": "The structure `TensorSpecies` contains the necessary structure needed to define a system of tensors with index notation. Examples of `TensorSpecies` include real Lorentz tensors, complex Lorentz tensors, and ordinary Euclidean tensors.",
               "signature": "structure TensorSpecies (k : Type) [CommRing k] (C : Type) (G : Type) [Group G]\n    (V : C → Type) [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)]\n    (basisIdx : C → Type) [∀ c, Fintype (basisIdx c)] [∀ c, DecidableEq (basisIdx c)]\n    (r…"
             },
@@ -21861,7 +21861,7 @@
               "text": "basisIdxCongr",
               "fullName": "TensorSpecies.basisIdxCongr",
               "kind": "def",
-              "line": 73,
+              "line": 75,
               "doc": "The casting between `basisIdx c` and `basisIdx c1`.",
               "signature": "def basisIdxCongr {c c1 : C} (h : c = c1) :\n    basisIdx c ≃ basisIdx c1"
             },
@@ -21869,7 +21869,7 @@
               "text": "τ_τ_apply",
               "fullName": "TensorSpecies.τ_τ_apply",
               "kind": "lemma",
-              "line": 118,
+              "line": 120,
               "doc": null,
               "signature": "lemma τ_τ_apply (c : C) : S.τ (S.τ c) = c"
             },
@@ -21877,7 +21877,7 @@
               "text": "basis_congr",
               "fullName": "TensorSpecies.basis_congr",
               "kind": "lemma",
-              "line": 121,
+              "line": 123,
               "doc": null,
               "signature": "lemma basis_congr {c c1 : C} (h : c = c1) (i : basisIdx c) :\n    basis c i = LinearEquiv.cast (R := k) h.symm (basis c1 (basisIdxCongr h i))"
             },
@@ -21885,7 +21885,7 @@
               "text": "numIndices",
               "fullName": "TensorSpecies.numIndices",
               "kind": "def",
-              "line": 151,
+              "line": 153,
               "doc": "The number of indices `n` from a tensor.",
               "signature": "def numIndices {S : TensorSpecies k C G V basisIdx rep basis} {n : ℕ} {c : Fin n → C}\n    (_ : PiTensorProduct k (fun i => V (c i))) : ℕ"
             }
@@ -21900,7 +21900,7 @@
               "text": "TensorSpecies.WithMetric",
               "fullName": "TensorSpecies.WithMetric",
               "kind": "class",
-              "line": 164,
+              "line": 166,
               "doc": "Instance of a metric on a tensor species. For each color `c` an invariant tensor in `V c ⊗ V c`, whose contraction against the metric of the dual color `τ c` is the unit. Not every species has one: it requires every color to be self-dual, which fails for the fundamental of `SU(N)`, `3 ≤ N`.",
               "signature": "class WithMetric {k : Type} [CommRing k] {C : Type} {G : Type} [Group G]\n    {V : C → Type} [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)]\n    {basisIdx : C → Type} [∀ c, Fintype (basisIdx c)] [∀ c, DecidableEq (basisIdx c)]\n    {rep : (c…"
             },
@@ -21908,7 +21908,7 @@
               "text": "TensorSpecies.metric",
               "fullName": "TensorSpecies.metric",
               "kind": "abbrev",
-              "line": 181,
+              "line": 183,
               "doc": "The metric of a species with a metric, at the color `c`.",
               "signature": "abbrev metric [S.WithMetric] (c : C) :\n    ((Representation.trivial k G k)).IntertwiningMap ((rep c).tprod (rep c))"
             },
@@ -21916,7 +21916,7 @@
               "text": "TensorSpecies.contr_metric",
               "fullName": "TensorSpecies.contr_metric",
               "kind": "lemma",
-              "line": 186,
+              "line": 188,
               "doc": "On contracting metrics we get the unit.",
               "signature": "lemma contr_metric [S.WithMetric] (c : C) :\n    (TensorProduct.comm k _ _ <|\n      (TensorProduct.lid k _).lTensor _ <|\n      ((S.contr c).toLinearMap.rTensor (V (S.τ c))).lTensor (V c) <|\n      (TensorProduct.assoc k (V c) (V (S.τ c)) (V …"
             }
@@ -23089,7 +23089,7 @@
               "text": "elaborateTensorNode",
               "fullName": "TensorSpecies.Tensor.elaborateTensorNode",
               "kind": "def",
-              "line": 570,
+              "line": 571,
               "doc": "Takes a syntax corresponding to a tensor expression and turns it into an expression corresponding to a tensor tree. The redundant `Tensorial.toTensor` coercions inserted for bare `S.Tensor` terms are removed via `stripToTensorSelf`.",
               "signature": "def elaborateTensorNode (stx : Syntax) : TermElabM Expr"
             },
@@ -23097,7 +23097,7 @@
               "text": "syntaxFull",
               "fullName": "TensorSpecies.Tensor.syntaxFull",
               "kind": "def",
-              "line": 519,
+              "line": 520,
               "doc": "Takes a syntax corresponding to a tensor expression and turns it into a term corresponding to a tensor tree.",
               "signature": "partial def syntaxFull (stx : Syntax) : TermElabM (List (TSyntax `indexExpr) × Term)"
             },
@@ -23105,7 +23105,7 @@
               "text": "TensorExpressionOperator",
               "fullName": "TensorSpecies.Tensor.TensorExpressionOperator",
               "kind": "abbrev",
-              "line": 388,
+              "line": 389,
               "doc": "A Tensor expression operator is a map which takes in a pair consisting of a list of indices and a term and outputs a list of indices and a term, after applying a certain operation.",
               "signature": "abbrev TensorExpressionOperator"
             }
@@ -24167,7 +24167,7 @@
               "text": "timeLike_iff_norm_sq_pos",
               "fullName": "Lorentz.Vector.timeLike_iff_norm_sq_pos",
               "kind": "lemma",
-              "line": 34,
+              "line": 39,
               "doc": "For timelike vectors, the Minkowski inner product is positive",
               "signature": "lemma timeLike_iff_norm_sq_pos {d : ℕ} (p : Vector d) :\n    causalCharacter p = CausalCharacter.timeLike ↔ 0 < ⟪p, p⟫ₘ"
             },
@@ -24175,7 +24175,7 @@
               "text": "timelike_time_dominates_space",
               "fullName": "Lorentz.Vector.timelike_time_dominates_space",
               "kind": "lemma",
-              "line": 48,
+              "line": 53,
               "doc": "For timeLike vectors in Minkowski space, the inner product of the spatial part is less than the square of the time component",
               "signature": "lemma timelike_time_dominates_space {d : ℕ} {v : Vector d}\n    (hv : causalCharacter v = .timeLike) :\n    ⟪spatialPart v, spatialPart v⟫_ℝ < (timeComponent v) * (timeComponent v)"
             }
@@ -28803,7 +28803,7 @@
               "text": "CanonicalEnsemble",
               "fullName": "CanonicalEnsemble",
               "kind": "structure",
-              "line": 113,
+              "line": 115,
               "doc": "A Canonical ensemble is described by a type `ι`, corresponding to the type of microstates, and a map `ι → ℝ` which associates which each microstate an energy and physical constants needed to define dimensionless thermodynamic quantities.",
               "signature": "structure CanonicalEnsemble (ι : Type) [MeasurableSpace ι] : Type where\n  energy : ι → ℝ\n  dof : ℕ\n  phaseSpaceunit : ℝ := 1\n  hPos : 0 < phaseSpaceunit := by positivity\n  energy_measurable : Measurable energy\n  μ : MeasureTheory.Measure ι…"
             },
@@ -28815,7 +28815,7 @@
               "text": "nsmul",
               "fullName": "CanonicalEnsemble.nsmul",
               "kind": "def",
-              "line": 192,
+              "line": 194,
               "doc": "Scalar multiplication of `CanonicalEnsemble`, defined such that `nsmul n 𝓒` represents `n` non-interacting, distinguishable copies of the ensemble `𝓒`.",
               "signature": "noncomputable def nsmul (n : ℕ) (𝓒 : CanonicalEnsemble ι) : CanonicalEnsemble (Fin n → ι) where"
             },
@@ -28823,7 +28823,7 @@
               "text": "congr",
               "fullName": "CanonicalEnsemble.congr",
               "kind": "def",
-              "line": 173,
+              "line": 175,
               "doc": "Given a measurable equivalence `e : ι1 ≃ᵐ ι`, this is the corresponding canonical ensemble on `ι1`. The physical properties (`dof`, `phase_space_unit`) are unchanged.",
               "signature": "noncomputable def congr (e : ι1 ≃ᵐ ι) : CanonicalEnsemble ι1 where"
             }
@@ -28838,7 +28838,7 @@
               "text": "μBolt",
               "fullName": "CanonicalEnsemble.μBolt",
               "kind": "def",
-              "line": 296,
+              "line": 298,
               "doc": "The Boltzmann measure on the space of microstates.",
               "signature": "noncomputable def μBolt (T : Temperature) : MeasureTheory.Measure ι"
             },
@@ -28846,7 +28846,7 @@
               "text": "μProd",
               "fullName": "CanonicalEnsemble.μProd",
               "kind": "def",
-              "line": 450,
+              "line": 452,
               "doc": "The probability measure associated with the Boltzmann distribution of a canonical ensemble.",
               "signature": "noncomputable def μProd (T : Temperature) : MeasureTheory.Measure ι"
             },
@@ -28854,7 +28854,7 @@
               "text": "probability",
               "fullName": "CanonicalEnsemble.probability",
               "kind": "def",
-              "line": 423,
+              "line": 425,
               "doc": "The probability density function of the canonical ensemble. Note: In the general measure-theoretic case, this is a density with respect to the underlying measure `𝓒.μ` and is not necessarily less than or equal to 1. In the case of a finite ensemble with the counting measure, this value corresponds to the probability of the microstate.",
               "signature": "noncomputable def probability (T : Temperature) (i : ι) : ℝ"
             },
@@ -28862,7 +28862,7 @@
               "text": "physicalProbability",
               "fullName": "CanonicalEnsemble.physicalProbability",
               "kind": "def",
-              "line": 737,
+              "line": 739,
               "doc": "The dimensionless physical probability density. This is is the probability density w.r.t. the measure, obtained by dividing the phase space measure by the fundamental unit `h^dof`, making the probability density `ρ_phys = ρ_math * h^dof` dimensionless.",
               "signature": "noncomputable def physicalProbability (T : Temperature) (i : ι) : ℝ"
             }
@@ -28877,7 +28877,7 @@
               "text": "mathematicalPartitionFunction",
               "fullName": "CanonicalEnsemble.mathematicalPartitionFunction",
               "kind": "def",
-              "line": 362,
+              "line": 364,
               "doc": "The mathematical partition function, defined as the integral of the Boltzmann factor. This quantity may have physical dimensions. See `CanonicalEnsemble.partitionFunction` for the dimensionless physical version.",
               "signature": "noncomputable def mathematicalPartitionFunction (T : Temperature) : ℝ"
             },
@@ -28885,7 +28885,7 @@
               "text": "partitionFunction",
               "fullName": "CanonicalEnsemble.partitionFunction",
               "kind": "def",
-              "line": 619,
+              "line": 621,
               "doc": "The dimensionless thermodynamic partition function, `Z = Z_math / h^dof`.",
               "signature": "noncomputable def partitionFunction (T : Temperature) : ℝ"
             }
@@ -28900,7 +28900,7 @@
               "text": "meanEnergy",
               "fullName": "CanonicalEnsemble.meanEnergy",
               "kind": "def",
-              "line": 526,
+              "line": 528,
               "doc": "The mean energy of the canonical ensemble at temperature `T`.",
               "signature": "noncomputable def meanEnergy (T : Temperature) : ℝ"
             },
@@ -28908,7 +28908,7 @@
               "text": "meanSquareEnergy",
               "fullName": "CanonicalEnsemble.meanSquareEnergy",
               "kind": "def",
-              "line": 529,
+              "line": 531,
               "doc": "The mean square energy ⟨E²⟩ of the canonical ensemble at temperature T.",
               "signature": "noncomputable def meanSquareEnergy (T : Temperature) : ℝ"
             },
@@ -28916,7 +28916,7 @@
               "text": "energyVariance",
               "fullName": "CanonicalEnsemble.energyVariance",
               "kind": "def",
-              "line": 533,
+              "line": 535,
               "doc": "Energy variance at temperature `T`.",
               "signature": "noncomputable def energyVariance (T : Temperature) : ℝ"
             }
@@ -28946,7 +28946,7 @@
               "text": "helmholtzFreeEnergy",
               "fullName": "CanonicalEnsemble.helmholtzFreeEnergy",
               "kind": "def",
-              "line": 690,
+              "line": 692,
               "doc": "The Helmholtz free energy, `F = -k_B T log(Z)`. This is the central quantity from which other thermodynamic properties are derived.",
               "signature": "noncomputable def helmholtzFreeEnergy (T : Temperature) : ℝ"
             }
@@ -28961,7 +28961,7 @@
               "text": "differentialEntropy",
               "fullName": "CanonicalEnsemble.differentialEntropy",
               "kind": "def",
-              "line": 578,
+              "line": 580,
               "doc": "The (differential) entropy of the canonical ensemble. In the continuous case, this quantity is not absolute but depends on the choice of units for the measure. It can be negative. See `thermodynamicEntropy` for the absolute physical quantity.",
               "signature": "noncomputable def differentialEntropy (T : Temperature) : ℝ"
             },
@@ -28969,7 +28969,7 @@
               "text": "thermodynamicEntropy",
               "fullName": "CanonicalEnsemble.thermodynamicEntropy",
               "kind": "def",
-              "line": 810,
+              "line": 812,
               "doc": "The absolute thermodynamic entropy, defined from its statistical mechanical foundation as the Gibbs-Shannon entropy of the dimensionless physical probability distribution. This corresponds to Landau & Lifshitz, Statistical Physics, §7, Eq. 7.12.",
               "signature": "noncomputable def thermodynamicEntropy (T : Temperature) : ℝ"
             }
@@ -31755,7 +31755,7 @@
               "text": "WithDim",
               "fullName": "WithDim",
               "kind": "structure",
-              "line": 33,
+              "line": 35,
               "doc": "The type `M` carrying an instance of a dimension `d`.",
               "signature": "structure WithDim {B : Type} [DimensionBasis B] (d : Dimension B) (M : Type) where\n  val : M"
             },
@@ -31763,7 +31763,7 @@
               "text": "WithDim.ext",
               "fullName": "WithDim.ext",
               "kind": "lemma",
-              "line": 40,
+              "line": 42,
               "doc": null,
               "signature": "lemma ext {B : Type} [DimensionBasis B] {d : Dimension B} {M}\n    (x1 x2 : WithDim d M) (h : x1.val = x2.val) :\n    x1 = x2"
             },
@@ -31771,7 +31771,7 @@
               "text": "WithDim.dim_apply",
               "fullName": "WithDim.dim_apply",
               "kind": "lemma",
-              "line": 51,
+              "line": 53,
               "doc": null,
               "signature": "lemma dim_apply (d : Dimension LTMCTDimensionBase) (M : Type) :\n    dim (WithDim d M) = d"
             }
@@ -31786,7 +31786,7 @@
               "text": "WithDim.val_zero",
               "fullName": "WithDim.val_zero",
               "kind": "lemma",
-              "line": 67,
+              "line": 69,
               "doc": null,
               "signature": "lemma val_zero {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} [Zero M] :\n    (0 : WithDim d M).val = 0"
             },
@@ -31794,7 +31794,7 @@
               "text": "WithDim.val_add",
               "fullName": "WithDim.val_add",
               "kind": "lemma",
-              "line": 75,
+              "line": 77,
               "doc": null,
               "signature": "lemma val_add {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} [Add M]\n    (m1 m2 : WithDim d M) :\n    (m1 + m2).val = m1.val + m2.val"
             },
@@ -31802,7 +31802,7 @@
               "text": "WithDim.val_neg",
               "fullName": "WithDim.val_neg",
               "kind": "lemma",
-              "line": 84,
+              "line": 86,
               "doc": null,
               "signature": "lemma val_neg {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} [Neg M]\n    (m : WithDim d M) :\n    (-m).val = -m.val"
             },
@@ -31810,7 +31810,7 @@
               "text": "WithDim.val_sub",
               "fullName": "WithDim.val_sub",
               "kind": "lemma",
-              "line": 93,
+              "line": 95,
               "doc": null,
               "signature": "lemma val_sub {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} [Sub M]\n    (m1 m2 : WithDim d M) :\n    (m1 - m2).val = m1.val - m2.val"
             }
@@ -31825,7 +31825,7 @@
               "text": "WithDim.le_def",
               "fullName": "WithDim.le_def",
               "kind": "lemma",
-              "line": 146,
+              "line": 148,
               "doc": null,
               "signature": "lemma le_def {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} [LE M]\n    (m1 m2 : WithDim d M) :\n    m1 ≤ m2 ↔ m1.val ≤ m2.val"
             },
@@ -31833,7 +31833,7 @@
               "text": "WithDim.lt_def",
               "fullName": "WithDim.lt_def",
               "kind": "lemma",
-              "line": 155,
+              "line": 157,
               "doc": null,
               "signature": "lemma lt_def {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} [LT M]\n    (m1 m2 : WithDim d M) :\n    m1 < m2 ↔ m1.val < m2.val"
             },
@@ -31841,7 +31841,7 @@
               "text": "WithDim.smul_val",
               "fullName": "WithDim.smul_val",
               "kind": "lemma",
-              "line": 185,
+              "line": 187,
               "doc": null,
               "signature": "lemma smul_val {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} [MulAction ℝ≥0 M]\n    (a : ℝ≥0) (m : WithDim d M) :\n    (a • m).val = a • m.val"
             }
@@ -31856,7 +31856,7 @@
               "text": "WithDim.withDim_hMul_val",
               "fullName": "WithDim.withDim_hMul_val",
               "kind": "lemma",
-              "line": 251,
+              "line": 253,
               "doc": null,
               "signature": "lemma withDim_hMul_val {B : Type} [DimensionBasis B] {d1 d2 : Dimension B}\n    (m1 : WithDim d1 ℝ) (m2 : WithDim d2 ℝ) :\n    (m1 * m2).val = m1.val * m2.val"
             },
@@ -31864,7 +31864,7 @@
               "text": "WithDim.val_mul_eq_mul",
               "fullName": "WithDim.val_mul_eq_mul",
               "kind": "lemma",
-              "line": 272,
+              "line": 274,
               "doc": null,
               "signature": "lemma val_mul_eq_mul {B : Type} [DimensionBasis B] {d1 d2 : Dimension B}\n    (m1 : WithDim d1 ℝ) (m2 : WithDim d2 ℝ) :\n    m1.val * m2.val = (m1 * m2).val"
             },
@@ -31872,7 +31872,7 @@
               "text": "WithDim.val_pow_two_eq_mul",
               "fullName": "WithDim.val_pow_two_eq_mul",
               "kind": "lemma",
-              "line": 278,
+              "line": 280,
               "doc": null,
               "signature": "lemma val_pow_two_eq_mul {B : Type} [DimensionBasis B] {d1 : Dimension B}\n    (m1 : WithDim d1 ℝ) :\n    m1.val ^ 2 = (m1 * m1).val"
             },
@@ -31880,7 +31880,7 @@
               "text": "WithDim.val_div_val",
               "fullName": "WithDim.val_div_val",
               "kind": "lemma",
-              "line": 322,
+              "line": 324,
               "doc": null,
               "signature": "lemma val_div_val {B : Type} [DimensionBasis B] {d1 d2 : Dimension B}\n    (m1 : WithDim d1 ℝ) (m2 : WithDim d2 ℝ) :\n    (m1.val / m2.val) = (m1 / m2).val"
             },
@@ -31888,7 +31888,7 @@
               "text": "WithDim.div_scaleUnit",
               "fullName": "WithDim.div_scaleUnit",
               "kind": "lemma",
-              "line": 327,
+              "line": 329,
               "doc": null,
               "signature": "lemma div_scaleUnit {d1 d2 : Dimension LTMCTDimensionBase} (m1 : WithDim d1 ℝ) (m2 : WithDim d2 ℝ)\n    (u1 u2 : LTMCTUnitChoices) :\n    (scaleUnit u1 u2 m1) / (scaleUnit u1 u2 m2) = scaleUnit u1 u2 (m1 / m2)"
             }
@@ -31903,7 +31903,7 @@
               "text": "WithDim.scaleUnit_val",
               "fullName": "WithDim.scaleUnit_val",
               "kind": "lemma",
-              "line": 300,
+              "line": 302,
               "doc": null,
               "signature": "lemma scaleUnit_val {d : Dimension LTMCTDimensionBase} (M : Type) [MulAction ℝ≥0 M]\n    (u1 u2 : LTMCTUnitChoices) (m1 : WithDim d M) :\n    (scaleUnit u1 u2 m1).val = u1.dimScale u2 d • m1.val"
             },
@@ -31911,7 +31911,7 @@
               "text": "WithDim.scaleUnit_val_eq_scaleUnit_val",
               "fullName": "WithDim.scaleUnit_val_eq_scaleUnit_val",
               "kind": "lemma",
-              "line": 285,
+              "line": 287,
               "doc": null,
               "signature": "lemma scaleUnit_val_eq_scaleUnit_val {d : Dimension LTMCTDimensionBase} (M : Type) [MulAction ℝ≥0 M]\n    (u1 u2 : LTMCTUnitChoices) (m1 m2 : WithDim d M) :\n    (scaleUnit u1 u2 m1).val = (scaleUnit u1 u2 m2).val ↔ m1.val = m2.val"
             },
@@ -31919,7 +31919,7 @@
               "text": "WithDim.scaleUnit_val_eq_scaleUnit_val_of_dim_eq",
               "fullName": "WithDim.scaleUnit_val_eq_scaleUnit_val_of_dim_eq",
               "kind": "lemma",
-              "line": 292,
+              "line": 294,
               "doc": null,
               "signature": "lemma scaleUnit_val_eq_scaleUnit_val_of_dim_eq {d1 d2 : Dimension LTMCTDimensionBase} {M : Type}\n    [MulAction ℝ≥0 M]\n    {u1 u2 : LTMCTUnitChoices} {m1 : WithDim d1 M} {m2 : WithDim d2 M}\n    (h : d1 = d2 := by ext <;> {simp; try ring}) …"
             }
@@ -31934,7 +31934,7 @@
               "text": "WithDim.scaleUnit_dim_eq_zero",
               "fullName": "WithDim.scaleUnit_dim_eq_zero",
               "kind": "lemma",
-              "line": 341,
+              "line": 343,
               "doc": null,
               "signature": "lemma scaleUnit_dim_eq_zero {d : Dimension LTMCTDimensionBase} (m : WithDim d ℝ)\n    (u1 u2 : LTMCTUnitChoices) (h : d = 1 := by ext <;> {simp; try ring}) :\n    scaleUnit u1 u2 m = m"
             }
@@ -31949,7 +31949,7 @@
               "text": "WithDim.cast",
               "fullName": "WithDim.cast",
               "kind": "def",
-              "line": 356,
+              "line": 358,
               "doc": "The casting from `WithDim d M` to `WithDim d2 M` when `d = d2`.",
               "signature": "def cast {B : Type} [DimensionBasis B] {d d2 : Dimension B} {M : Type} (m : WithDim d M)\n    (h : d = d2 := by ext <;> {simp; try ring}) : WithDim d2 M"
             },
@@ -31957,7 +31957,7 @@
               "text": "WithDim.cast_refl",
               "fullName": "WithDim.cast_refl",
               "kind": "lemma",
-              "line": 360,
+              "line": 362,
               "doc": null,
               "signature": "lemma cast_refl {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type} (m : WithDim d M) :\n    cast m rfl = m"
             },
@@ -31965,7 +31965,7 @@
               "text": "WithDim.cast_scaleUnit",
               "fullName": "WithDim.cast_scaleUnit",
               "kind": "lemma",
-              "line": 364,
+              "line": 366,
               "doc": null,
               "signature": "lemma cast_scaleUnit {d d2 : Dimension LTMCTDimensionBase} {M : Type} [MulAction ℝ≥0 M]\n    (m : WithDim d M)\n    (h : d = d2) (u1 u2 : LTMCTUnitChoices) :\n    cast (scaleUnit u1 u2 m) h = scaleUnit u1 u2 (cast m h)"
             }
@@ -32542,7 +32542,7 @@
               "text": "instModuleReal",
               "fullName": "WithDim.instModuleReal",
               "kind": "instance",
-              "line": 232,
+              "line": 234,
               "doc": "Dimensionless real scalars act on the numerical value of a tagged quantity.",
               "signature": "instance instModuleReal {B : Type} [DimensionBasis B] (d : Dimension B) (M : Type)\n    [AddCommMonoid M] [Module ℝ M] : Module ℝ (WithDim d M) where"
             },
@@ -32550,7 +32550,7 @@
               "text": "real_smul_val",
               "fullName": "WithDim.real_smul_val",
               "kind": "lemma",
-              "line": 243,
+              "line": 245,
               "doc": null,
               "signature": "lemma real_smul_val {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type}\n    [AddCommMonoid M] [Module ℝ M] (r : ℝ) (x : WithDim d M) :\n    (r • x).val = r • x.val"
             }
@@ -32801,7 +32801,7 @@
               "text": "WithDim.smul_val_units",
               "fullName": "WithDim.smul_val_units",
               "kind": "lemma",
-              "line": 191,
+              "line": 193,
               "doc": "The underlying value of a scaling by a unit of `ℝ≥0`, that is by a strictly positive real.",
               "signature": "lemma smul_val_units {B : Type} [DimensionBasis B] {d : Dimension B} {M : Type}\n    [MulAction ℝ≥0 M] (a : ℝ≥0ˣ) (m : WithDim d M) :\n    (a • m).val = (a : ℝ≥0) • m.val"
             },
@@ -32809,7 +32809,7 @@
               "text": "WithDim.ofPositiveRealUnit",
               "fullName": "WithDim.ofPositiveRealUnit",
               "kind": "def",
-              "line": 198,
+              "line": 200,
               "doc": "A positive-real quantity which carries a dimension, regarded as a dimension-tagged real, so that it can be used alongside the other dimension-tagged quantities. The dimension is read off the `HasDim` instance, so the two cannot drift apart.",
               "signature": "def ofPositiveRealUnit {U : Type} [PositiveRealUnitCore U] [HasDim U] (x : U) :\n    WithDim (dim U) ℝ"
             },
@@ -32817,7 +32817,7 @@
               "text": "WithDim.ofPositiveRealUnit_val",
               "fullName": "WithDim.ofPositiveRealUnit_val",
               "kind": "lemma",
-              "line": 203,
+              "line": 205,
               "doc": null,
               "signature": "lemma ofPositiveRealUnit_val {U : Type} [PositiveRealUnitCore U] [HasDim U] (x : U) :\n    (ofPositiveRealUnit x).val = PositiveRealUnitCore.val x"
             },
@@ -32825,7 +32825,7 @@
               "text": "WithDim.ofPositiveRealUnit_units_smul",
               "fullName": "WithDim.ofPositiveRealUnit_units_smul",
               "kind": "lemma",
-              "line": 207,
+              "line": 209,
               "doc": null,
               "signature": "lemma ofPositiveRealUnit_units_smul {U : Type} [PositiveRealUnitCore U] [HasDim U]\n    (a : ℝ≥0ˣ) (x : U) :\n    ofPositiveRealUnit (a • x) = a • ofPositiveRealUnit x"
             },
@@ -32833,7 +32833,7 @@
               "text": "WithDim.ofPositiveRealUnit_of_scaleUnit",
               "fullName": "WithDim.ofPositiveRealUnit_of_scaleUnit",
               "kind": "lemma",
-              "line": 216,
+              "line": 218,
               "doc": "A dimensionful positive-real quantity, such as the speed of light, may be tagged with its dimension either before or after a change of units: `ofPositiveRealUnit` commutes with `scaleUnit`.",
               "signature": "lemma ofPositiveRealUnit_of_scaleUnit {U : Type} [PositiveRealUnitCore U] [HasDim U]\n    {u1 u2 u : LTMCTUnitChoices} (c : Dimensionful U) :\n    ofPositiveRealUnit (c.1 (UnitDependent.scaleUnit u1 u2 u)) =\n    UnitDependent.scaleUnit u1 u2…"
             }
@@ -34854,7 +34854,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1009,
+      "leanFiles": 1032,
       "hasApiMap": false
     },
     {
@@ -34994,7 +34994,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics",
-      "leanFiles": 54,
+      "leanFiles": 55,
       "hasApiMap": false
     },
     {
@@ -35019,7 +35019,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -35133,8 +35133,23 @@
       "hasApiMap": false
     },
     {
+      "path": "PhyslibAlpha/FluidDynamics",
+      "leanFiles": 2,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/FluidDynamics/FluidFlow",
+      "leanFiles": 2,
+      "hasApiMap": false
+    },
+    {
       "path": "PhyslibAlpha/KineticTheory",
-      "leanFiles": 3,
+      "leanFiles": 8,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/KineticTheory/Maxwellian",
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -35989,7 +36004,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 124,
+      "leanFiles": 138,
       "hasApiMap": false
     },
     {
@@ -36024,7 +36039,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 82,
+      "leanFiles": 95,
       "hasApiMap": false
     },
     {
@@ -36039,7 +36054,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics",
-      "leanFiles": 60,
+      "leanFiles": 73,
       "hasApiMap": false
     },
     {
@@ -36064,6 +36079,11 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal",
+      "leanFiles": 13,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Metrics/Toroidal",
       "leanFiles": 13,
       "hasApiMap": false
     },
@@ -36124,12 +36144,17 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/Special",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Relativity/Special/ChargedParticle",
       "leanFiles": 5,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/Special/Worldline",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -36169,7 +36194,7 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 21,
+      "leanFiles": 22,
       "hasApiMap": false
     },
     {
@@ -36199,6 +36224,11 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Time",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/SpaceAndTime/TimeAndSpace",
       "leanFiles": 1,
       "hasApiMap": false
     },
