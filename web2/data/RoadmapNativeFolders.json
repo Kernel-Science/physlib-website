@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "4509749d8045756834e28886bab1a46fa0771516",
+  "revision": "00ceb5498b4b14866a4df70bcd3937ca9b22b18f",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -421,6 +421,13 @@
     },
     {
       "path": "ClassicalMechanics.Vibrations",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "ClassicalMechanics.Vibrations.LinearTriatomic",
       "libraries": [
         "Physlib"
       ],
@@ -3387,7 +3394,7 @@
     "Physlib/ClassicalMechanics/RigidBody/Motion.lean",
     "Physlib/ClassicalMechanics/RigidBody/SolidSphere.lean",
     "Physlib/ClassicalMechanics/Scattering/RigidSphere.lean",
-    "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic.lean",
+    "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean",
     "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
     "Physlib/ClassicalMechanics/WaveEquation/HarmonicWave.lean",
     "Physlib/CondensedMatter/BandTheory/Basic.lean",
@@ -4020,8 +4027,10 @@
     "Physlib/SpaceAndTime/Space/EuclideanGroup/AffineGroup.lean",
     "Physlib/SpaceAndTime/Space/EuclideanGroup/Basic.lean",
     "Physlib/SpaceAndTime/Space/Integrals/Basic.lean",
+    "Physlib/SpaceAndTime/Space/Integrals/CoulombBound.lean",
     "Physlib/SpaceAndTime/Space/Integrals/Hardy.lean",
     "Physlib/SpaceAndTime/Space/Integrals/IntegrationByParts.lean",
+    "Physlib/SpaceAndTime/Space/Integrals/Laplacian.lean",
     "Physlib/SpaceAndTime/Space/Integrals/NormPow.lean",
     "Physlib/SpaceAndTime/Space/Integrals/RadialAngularMeasure.lean",
     "Physlib/SpaceAndTime/Space/IsDistBounded.lean",
@@ -4201,6 +4210,8 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/OfMatrixRep.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Pi.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeAction.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/Basic.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/CausalPropagator.lean",

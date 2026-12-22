@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "4509749d8045756834e28886bab1a46fa0771516",
-  "generatedAt": "2026-12-21T23:18:09.522Z",
+  "commit": "00ceb5498b4b14866a4df70bcd3937ca9b22b18f",
+  "generatedAt": "2026-12-22T09:35:03.952Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -19,7 +19,7 @@
           "subsections": [
             {
               "title": "Geometric formulation",
-              "body": "Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] The gauge\nfield is a connection on the principal bundle. [TODO]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹. [26]"
+              "body": "Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] For a\nsmooth principal bundle whose structure group is a Lie group, the total space is a smooth manifold\ncarrying fundamental vertical vector fields [31], and the gauge field is a principal connection —\na smooth Lie-algebra-valued one-form on the total space whose kernel defines a right-invariant\nhorizontal distribution. [32] The smooth gauge transformations form a subgroup acting on principal\nconnections by inverse pullback, transforming local gauge potentials along any smooth section by\nA ↦ Ad_U A − U^* θ_R. [33]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹. [26]"
             },
             {
               "title": "Local formulation",
@@ -788,6 +788,118 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 31,
+          "file": "PhyslibAlpha/Mathematics/TauCeti/Geometry/Manifold/FiberBundle/Principal.lean",
+          "declarations": [
+            {
+              "text": "TauCeti.PrincipalBundle.contMDiffFiberBundle_iff",
+              "fullName": "TauCeti.PrincipalBundle.contMDiffFiberBundle_iff",
+              "kind": "lemma",
+              "line": 101,
+              "doc": "**Smooth principal bundles from their transition functions.** When multiplication of `G` is `C^n`, a principal `G`-bundle is a `C^n` fibre bundle if and only if, for any two trivializations `e` and `e'` of its atlas, the transition function `b ↦ e.coordChange e' b 1`, which is the fibre coordinate `(e' (e⁻¹ (b, 1))).2`, is `C^n` on the overlap of their base sets.",
+              "signature": "lemma TauCeti.PrincipalBundle.contMDiffFiberBundle_iff [ContMDiffMul IG n G] :\n    ContMDiffFiberBundle n G P IB IG ↔\n      ∀ (e e' : Trivialization G (π G P)) [MemTrivializationAtlas e] [MemTrivializationAtlas e'],\n        ContMDiffOn IB …"
+            },
+            {
+              "text": "TauCeti.PrincipalBundle.contMDiff_op_smul",
+              "fullName": "TauCeti.PrincipalBundle.contMDiff_op_smul",
+              "kind": "lemma",
+              "line": 173,
+              "doc": "**The right action on the charted total space of a principal bundle is jointly `C^n` whenever group multiplication is `C^n`.**",
+              "signature": "lemma contMDiff_op_smul :\n    ContMDiff ((IB.prod IG).prod IG) (IB.prod IG) n\n      (fun p : ManifoldTotalSpace G P × G ↦ op p.2 • p.1)"
+            },
+            {
+              "text": "TauCeti.PrincipalBundle.ker_mfderiv_proj_eq_range_mfderiv_totalSpaceMk_smul_one",
+              "fullName": "TauCeti.PrincipalBundle.ker_mfderiv_proj_eq_range_mfderiv_totalSpaceMk_smul_one",
+              "kind": "lemma",
+              "line": 442,
+              "doc": "**The vertical tangent space of a principal bundle at a point.** At a point `p` of the fibre over `b`, the kernel of the derivative of the projection is the image of the derivative at the identity of the orbit map `g ↦ p • g`.",
+              "signature": "lemma ker_mfderiv_proj_eq_range_mfderiv_totalSpaceMk_smul_one (hn : n ≠ 0) (p : P b) :\n    (mfderiv (IB.prod IG) IB\n      (fun x : ManifoldTotalSpace G P ↦ ((ManifoldTotalSpace.homeomorph G P).symm x).proj)\n      (ManifoldTotalSpace.homeom…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 32,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean",
+          "declarations": [
+            {
+              "text": "GaugeTheory.PrincipalConnection.fundamentalVectorField",
+              "fullName": "GaugeTheory.PrincipalConnection.fundamentalVectorField",
+              "kind": "def",
+              "line": 104,
+              "doc": "The fundamental vertical vector field at `p : ManifoldTotalSpace G P`: for `X ∈ GroupLieAlgebra IG G`, `fundamentalVectorField IB IG p X` is the velocity at `1 : G` of the orbit `g ↦ p <• g`.",
+              "signature": "noncomputable def fundamentalVectorField (p : ManifoldTotalSpace G P) :\n    GroupLieAlgebra IG G →L[ℝ] TangentSpace (IB.prod IG) p"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.horizontalSubspace",
+              "fullName": "GaugeTheory.PrincipalConnection.horizontalSubspace",
+              "kind": "def",
+              "line": 209,
+              "doc": "The horizontal subspace `H_p = ker c_p ⊆ T_p P` defined by a principal connection `c`.",
+              "signature": "noncomputable def horizontalSubspace (c : PrincipalConnection IB IG G P)\n    (p : ManifoldTotalSpace G P) : Submodule ℝ (TangentSpace (IB.prod IG) p)"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.pullbackPotential",
+              "fullName": "GaugeTheory.PrincipalConnection.pullbackPotential",
+              "kind": "def",
+              "line": 336,
+              "doc": "The gauge potential on `B` obtained by pulling back a principal connection `c` along a smooth section `σ : B → ManifoldTotalSpace G P`: `A_b(v) = c.form (σ b) (dσ_b v)`.",
+              "signature": "noncomputable def pullbackPotential (c : PrincipalConnection IB IG G P)\n    (σ : B → ManifoldTotalSpace G P) (b : B) :\n    TangentSpace IB b →L[ℝ] GroupLieAlgebra IG G"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.pullbackPotential_smul",
+              "fullName": "GaugeTheory.PrincipalConnection.pullbackPotential_smul",
+              "kind": "lemma",
+              "line": 356,
+              "doc": "**Section-change law for local potentials:** changing a smooth section `σ` to `σ' b = σ b <• u b` by a smooth map `u : B → G` transforms the pullback potential by `A' = Ad_{u⁻¹} A + u^* θ_L`, where `θ_L` is the left Maurer–Cartan form.",
+              "signature": "lemma pullbackPotential_smul [PrincipalBundle G P] (c : PrincipalConnection IB IG G P)\n    {σ : B → ManifoldTotalSpace G P} {u : B → G}\n    (hσ : ContMDiff IB (IB.prod IG) ∞ σ) (hu : ContMDiff IB IG ∞ u)\n    (b : B) (v : TangentSpace IB b)…"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.trivial",
+              "fullName": "GaugeTheory.PrincipalConnection.trivial",
+              "kind": "def",
+              "line": 400,
+              "doc": "The canonical flat connection on the trivial principal bundle `Bundle.Trivial B G`, defined as the pullback of the left Maurer–Cartan form `θ_L` along the fiber projection.",
+              "signature": "noncomputable def trivial : PrincipalConnection IB IG G (Bundle.Trivial B G) where"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 33,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeAction.lean",
+          "declarations": [
+            {
+              "text": "GaugeTheory.smoothGaugeTransforms",
+              "fullName": "GaugeTheory.smoothGaugeTransforms",
+              "kind": "def",
+              "line": 128,
+              "doc": "The subgroup of smooth gauge transformations of a smooth principal `G`-bundle `P → B`: topological gauge transformations whose action on `ManifoldTotalSpace G P` is `C^∞`.",
+              "signature": "noncomputable def smoothGaugeTransforms : Subgroup (GaugeTransform G P) where"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.instMulActionSmoothGaugeTransforms",
+              "fullName": "GaugeTheory.PrincipalConnection.instMulActionSmoothGaugeTransforms",
+              "kind": "instance",
+              "line": 186,
+              "doc": "The inverse-pullback action of smooth gauge transformations on principal connections is a group action.",
+              "signature": "noncomputable instance instMulActionSmoothGaugeTransforms :\n    MulAction (smoothGaugeTransforms IB IG G P) (PrincipalConnection IB IG G P) where"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.pullbackPotential_smul_gauge",
+              "fullName": "GaugeTheory.PrincipalConnection.pullbackPotential_smul_gauge",
+              "kind": "lemma",
+              "line": 217,
+              "doc": "**Active gauge transformation law for local gauge potentials:** under the inverse-pullback action of a smooth gauge transformation `f`, the pullback potential along a smooth section `σ` transforms by `A ↦ Ad_U A - U^* θ_R`, where `U b = f.1.toEquivariantMap (homeomorph.symm (σ b))` and `θ_R` is the right Maurer–Cartan form.",
+              "signature": "lemma pullbackPotential_smul_gauge (f : smoothGaugeTransforms IB IG G P)\n    (c : PrincipalConnection IB IG G P) {σ : B → ManifoldTotalSpace G P}\n    (hσ : ContMDiff IB (IB.prod IG) ∞ σ) (b : B) (v : TangentSpace IB b) :\n    (f • c).pullba…"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -838,8 +950,24 @@
           "alpha": true
         },
         {
-          "done": false,
-          "citations": [],
+          "done": true,
+          "citations": [
+            31
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            32
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            33
+          ],
           "alpha": true
         },
         {
@@ -14483,7 +14611,7 @@
               "text": "resolvent",
               "fullName": "LinearPMap.resolvent",
               "kind": "abbrev",
-              "line": 107,
+              "line": 108,
               "doc": "The resolvent, `(T - z • 1)⁻¹`.",
               "signature": "abbrev resolvent (T : H →ₗ.[ℂ] H) (z : ℂ) : H →ₗ.[ℂ] H"
             },
@@ -14492,48 +14620,56 @@
               "kind": "notation"
             },
             {
-              "text": "resolventSet",
-              "fullName": "LinearPMap.resolventSet",
+              "text": "resolventSet'",
+              "fullName": "LinearPMap.resolventSet'",
               "kind": "def",
-              "line": 638,
+              "line": 645,
               "doc": "The resolvent set, `ρ`, of a partial linear map.",
-              "signature": "def resolventSet (T : H →ₗ.[ℂ] H) : Set ℂ"
+              "signature": "def resolventSet' (T : H →ₗ.[ℂ] H) : Set ℂ"
             },
             {
               "text": "notation ρ",
               "kind": "notation"
             },
             {
-              "text": "resolventSet_isOpen",
-              "fullName": "LinearPMap.resolventSet_isOpen",
+              "text": "resolventSet'_isOpen",
+              "fullName": "LinearPMap.resolventSet'_isOpen",
               "kind": "lemma",
-              "line": 690,
+              "line": 711,
               "doc": "The resolvent set is an open subset of ℂ.",
-              "signature": "lemma resolventSet_isOpen [CompleteSpace H] (T : H →ₗ.[ℂ] H) : IsOpen (ρ T)"
+              "signature": "lemma resolventSet'_isOpen [CompleteSpace H] (T : H →ₗ.[ℂ] H) : IsOpen (ρ T)"
             },
             {
-              "text": "resolventSet_eq_empty",
-              "fullName": "LinearPMap.resolventSet_eq_empty",
+              "text": "resolventSet'_eq_empty",
+              "fullName": "LinearPMap.resolventSet'_eq_empty",
               "kind": "lemma",
-              "line": 653,
+              "line": 660,
               "doc": "If an operator is not closed then its resolvent set is empty.",
-              "signature": "lemma resolventSet_eq_empty [CompleteSpace H] {T : H →ₗ.[ℂ] H} (h : ¬T.IsClosed) : ρ T = ∅"
+              "signature": "lemma resolventSet'_eq_empty [CompleteSpace H] {T : H →ₗ.[ℂ] H} (h : ¬T.IsClosed) : ρ T = ∅"
             },
             {
-              "text": "IsClosed.resolventSet_eq",
-              "fullName": "LinearPMap.IsClosed.resolventSet_eq",
+              "text": "IsClosed.resolventSet'_eq",
+              "fullName": "LinearPMap.IsClosed.resolventSet'_eq",
               "kind": "lemma",
-              "line": 668,
+              "line": 675,
               "doc": "For a closed operator the continuity of the resolvent is redundant in the definition of the resolvent set.",
-              "signature": "lemma IsClosed.resolventSet_eq [CompleteSpace H] {T : H →ₗ.[ℂ] H} (hT : T.IsClosed) :\n    ρ T = {z : ℂ | (T - z • 1).toFun.ker = ⊥ ∧ (T - z • 1).toFun.range = ⊤}"
+              "signature": "lemma IsClosed.resolventSet'_eq [CompleteSpace H] {T : H →ₗ.[ℂ] H} (hT : T.IsClosed) :\n    ρ T = {z : ℂ | (T - z • 1).toFun.ker = ⊥ ∧ (T - z • 1).toFun.range = ⊤}"
             },
             {
-              "text": "IsClosed.resolventSet_eq'",
-              "fullName": "LinearPMap.IsClosed.resolventSet_eq'",
+              "text": "IsClosed.resolventSet'_eq'",
+              "fullName": "LinearPMap.IsClosed.resolventSet'_eq'",
               "kind": "lemma",
-              "line": 680,
+              "line": 701,
               "doc": "For a closed operator the resolvent set consists of those regular points for which the defect number is zero.",
-              "signature": "lemma IsClosed.resolventSet_eq' [CompleteSpace H] {T : H →ₗ.[ℂ] H} (hT : T.IsClosed) :\n    ρ T = T.regularityDomain ∩ T.defectNumber ⁻¹' {0}"
+              "signature": "lemma IsClosed.resolventSet'_eq' [CompleteSpace H] {T : H →ₗ.[ℂ] H} (hT : T.IsClosed) :\n    ρ T = T.regularityDomain ∩ T.defectNumber ⁻¹' {0}"
+            },
+            {
+              "text": "IsClosed.resolventSet'_eq_resolventSet",
+              "fullName": "LinearPMap.IsClosed.resolventSet'_eq_resolventSet",
+              "kind": "lemma",
+              "line": 687,
+              "doc": "For a closed operator on a complete space, `LinearPMap.resolventSet'` coincides with Mathlib's algebraic `LinearPMap.resolventSet`.",
+              "signature": "lemma IsClosed.resolventSet'_eq_resolventSet [CompleteSpace H] {T : H →ₗ.[ℂ] H}\n    (hT : T.IsClosed) : ρ T = T.resolventSet"
             }
           ],
           "exists": true
@@ -14546,7 +14682,7 @@
               "text": "spectrum",
               "fullName": "LinearPMap.spectrum",
               "kind": "def",
-              "line": 711,
+              "line": 732,
               "doc": "The spectrum, `σ`, of a partial linear map.",
               "signature": "def spectrum (T : H →ₗ.[ℂ] H) : Set ℂ"
             },
@@ -14558,7 +14694,7 @@
               "text": "spectrum_isClosed",
               "fullName": "LinearPMap.spectrum_isClosed",
               "kind": "lemma",
-              "line": 727,
+              "line": 748,
               "doc": "The spectrum is a closed subset of ℂ.",
               "signature": "lemma spectrum_isClosed [CompleteSpace H] (T : H →ₗ.[ℂ] H) : _root_.IsClosed (σ T)"
             },
@@ -14566,7 +14702,7 @@
               "text": "spectrum_eq_univ",
               "fullName": "LinearPMap.spectrum_eq_univ",
               "kind": "lemma",
-              "line": 723,
+              "line": 744,
               "doc": "If an operator is not closed then its spectrum is all of ℂ.",
               "signature": "lemma spectrum_eq_univ [CompleteSpace H] {T : H →ₗ.[ℂ] H} (h : ¬T.IsClosed) : σ T = univ"
             },
@@ -14574,7 +14710,7 @@
               "text": "pointSpectrum",
               "fullName": "LinearPMap.pointSpectrum",
               "kind": "def",
-              "line": 737,
+              "line": 758,
               "doc": "The point spectrum, `σᵖ`, of a partial linear map.",
               "signature": "def pointSpectrum (T : H →ₗ.[ℂ] H) : Set ℂ"
             },
@@ -14582,7 +14718,7 @@
               "text": "residualSpectrum",
               "fullName": "LinearPMap.residualSpectrum",
               "kind": "def",
-              "line": 774,
+              "line": 795,
               "doc": "The residual spectrum, `σʳ`, of a partial linear map.",
               "signature": "def residualSpectrum (T : H →ₗ.[ℂ] H) : Set ℂ"
             },
@@ -14590,7 +14726,7 @@
               "text": "continuousSpectrum",
               "fullName": "LinearPMap.continuousSpectrum",
               "kind": "def",
-              "line": 801,
+              "line": 822,
               "doc": "The continuous spectrum, `σᶜ`, of a partial linear map.",
               "signature": "def continuousSpectrum (T : H →ₗ.[ℂ] H) : Set ℂ"
             },
@@ -14598,7 +14734,7 @@
               "text": "IsClosed.spectrum_eq",
               "fullName": "LinearPMap.IsClosed.spectrum_eq",
               "kind": "lemma",
-              "line": 820,
+              "line": 841,
               "doc": null,
               "signature": "lemma IsClosed.spectrum_eq [CompleteSpace H] {T : H →ₗ.[ℂ] H} (hT : T.IsClosed) :\n    σ T = σᵖ T ∪ σʳ T ∪ σᶜ T"
             },
@@ -14606,7 +14742,7 @@
               "text": "pointSpectrum_inter_residualSpectrum",
               "fullName": "LinearPMap.pointSpectrum_inter_residualSpectrum",
               "kind": "lemma",
-              "line": 838,
+              "line": 859,
               "doc": null,
               "signature": "lemma pointSpectrum_inter_residualSpectrum (T : H →ₗ.[ℂ] H) : σᵖ T ∩ σʳ T = ∅"
             },
@@ -14614,7 +14750,7 @@
               "text": "IsEigenvector.mem_pointSpectrum",
               "fullName": "LinearPMap.IsEigenvector.mem_pointSpectrum",
               "kind": "lemma",
-              "line": 749,
+              "line": 770,
               "doc": "If `x` is an eigenvector of `T` with eigenvalue `c`, then `c` lies in the point spectrum of `T`.",
               "signature": "lemma IsEigenvector.mem_pointSpectrum {T : H →ₗ.[ℂ] H} {x : T.domain} {c : ℂ}\n    (hx : T.IsEigenvector x c) : c ∈ σᵖ T"
             }
@@ -14629,7 +14765,7 @@
               "text": "resolvent_sub",
               "fullName": "LinearPMap.resolvent_sub",
               "kind": "lemma",
-              "line": 845,
+              "line": 866,
               "doc": null,
               "signature": "lemma resolvent_sub\n    {T₁ T₂ : H →ₗ.[ℂ] H} (hT : T₂.domain ≤ T₁.domain) {z : ℂ} (hz₁ : z ∈ ρ T₁) (hz₂ : z ∈ ρ T₂) :\n    𝑅 T₁ z - 𝑅 T₂ z = 𝑅 T₁ z * (T₂ - T₁) * 𝑅 T₂ z"
             },
@@ -14637,7 +14773,7 @@
               "text": "resolvent_sub'",
               "fullName": "LinearPMap.resolvent_sub'",
               "kind": "lemma",
-              "line": 876,
+              "line": 897,
               "doc": null,
               "signature": "lemma resolvent_sub' {T : H →ₗ.[ℂ] H} (z₁ z₂ : ℂ) (hz₁ : z₁ ∈ ρ T) (hz₂ : z₂ ∈ ρ T) :\n    𝑅 T z₁ - 𝑅 T z₂ = (z₁ - z₂) • (𝑅 T z₁ * 𝑅 T z₂)"
             }
@@ -14652,7 +14788,7 @@
               "text": "regularityDomain",
               "fullName": "LinearPMap.regularityDomain",
               "kind": "def",
-              "line": 150,
+              "line": 151,
               "doc": "The regular points for `T`.",
               "signature": "def regularityDomain (T : H →ₗ.[ℂ] H) : Set ℂ"
             },
@@ -14660,7 +14796,7 @@
               "text": "regularityDomain_isOpen",
               "fullName": "LinearPMap.regularityDomain_isOpen",
               "kind": "lemma",
-              "line": 226,
+              "line": 227,
               "doc": "The regularity domain is an open set.",
               "signature": "lemma regularityDomain_isOpen (T : H →ₗ.[ℂ] H) : IsOpen T.regularityDomain"
             },
@@ -14668,7 +14804,7 @@
               "text": "regularityDomain_closure",
               "fullName": "LinearPMap.regularityDomain_closure",
               "kind": "lemma",
-              "line": 230,
+              "line": 231,
               "doc": "`T` and `T.closure` have the same regularity domain.",
               "signature": "lemma regularityDomain_closure (T : H →ₗ.[ℂ] H) :\n    T.closure.regularityDomain = T.regularityDomain"
             },
@@ -14676,7 +14812,7 @@
               "text": "deficiencySubspace",
               "fullName": "LinearPMap.deficiencySubspace",
               "kind": "def",
-              "line": 313,
+              "line": 314,
               "doc": "For a partial linear map `T` and any complex number `z`, the closed submodule which is orthogonal to the range of `T - z • 1`.",
               "signature": "def deficiencySubspace (T : H →ₗ.[ℂ] H) (z : ℂ) : ClosedSubmodule ℂ H"
             },
@@ -14684,7 +14820,7 @@
               "text": "defectNumber",
               "fullName": "LinearPMap.defectNumber",
               "kind": "def",
-              "line": 321,
+              "line": 322,
               "doc": "The rank of `T.deficiencySubspace z = (T - z • 1).rangeᗮ`.",
               "signature": "def defectNumber (T : H →ₗ.[ℂ] H) (z : ℂ) : Cardinal"
             },
@@ -14692,7 +14828,7 @@
               "text": "IsClosed.defectNumber_eq_zero_iff",
               "fullName": "LinearPMap.IsClosed.defectNumber_eq_zero_iff",
               "kind": "lemma",
-              "line": 326,
+              "line": 327,
               "doc": null,
               "signature": "lemma IsClosed.defectNumber_eq_zero_iff [CompleteSpace H]\n    {T : H →ₗ.[ℂ] H} (hT : T.IsClosed) {z : ℂ} (hz : z ∈ T.regularityDomain) :\n    T.defectNumber z = 0 ↔ (T - z • 1).toFun.range = ⊤"
             },
@@ -14700,7 +14836,7 @@
               "text": "defectNumber_eq_zero_iff_dense",
               "fullName": "LinearPMap.defectNumber_eq_zero_iff_dense",
               "kind": "lemma",
-              "line": 333,
+              "line": 334,
               "doc": "The defect number of `T` at `z` vanishes if and only if the range of `T - z • 1` is dense.",
               "signature": "lemma defectNumber_eq_zero_iff_dense [CompleteSpace H] {T : H →ₗ.[ℂ] H} {z : ℂ} :\n    T.defectNumber z = 0 ↔ Dense ((T - z • 1).toFun.range : Set H)"
             },
@@ -14708,7 +14844,7 @@
               "text": "IsClosable.defectNumber_const",
               "fullName": "LinearPMap.IsClosable.defectNumber_const",
               "kind": "lemma",
-              "line": 403,
+              "line": 404,
               "doc": "The defect number is constant on each connected component of the regularity domain.",
               "signature": "lemma IsClosable.defectNumber_const [CompleteSpace H]\n    {T : H →ₗ.[ℂ] H} (hT : T.IsClosable)\n    {z₁ z₂ : ℂ} (hz : z₂ ∈ connectedComponentIn T.regularityDomain z₁) :\n    T.defectNumber z₁ = T.defectNumber z₂"
             },
@@ -14716,7 +14852,7 @@
               "text": "IsClosable.closure_range_sub_eq_range_closure_sub",
               "fullName": "LinearPMap.IsClosable.closure_range_sub_eq_range_closure_sub",
               "kind": "lemma",
-              "line": 235,
+              "line": 236,
               "doc": null,
               "signature": "lemma IsClosable.closure_range_sub_eq_range_closure_sub [CompleteSpace H]\n    {T : H →ₗ.[ℂ] H} (hT : T.IsClosable) {z : ℂ} (hz : z ∈ T.regularityDomain) :\n    (T - z • 1).toFun.range.closure = (T.closure - z • 1).toFun.range"
             }
@@ -14731,7 +14867,7 @@
               "text": "numericalRange",
               "fullName": "LinearPMap.numericalRange",
               "kind": "def",
-              "line": 467,
+              "line": 468,
               "doc": "The set `{⟪x, T x⟫_ℂ | x ∈ T.domain ∧ ‖x‖ = 1} ⊆ ℂ`.",
               "signature": "def numericalRange (T : H →ₗ.[ℂ] H) : Set ℂ"
             },
@@ -14743,7 +14879,7 @@
               "text": "mem_numericalRange",
               "fullName": "LinearPMap.mem_numericalRange",
               "kind": "lemma",
-              "line": 474,
+              "line": 475,
               "doc": null,
               "signature": "lemma mem_numericalRange {T : H →ₗ.[ℂ] H} {x : T.domain} (hx : x ≠ 0) :\n    (‖x‖ ^ 2)⁻¹ * ⟪↑x, T x⟫_ℂ ∈ Θ T"
             },
@@ -14751,7 +14887,7 @@
               "text": "numericalRange_sub_const",
               "fullName": "LinearPMap.numericalRange_sub_const",
               "kind": "lemma",
-              "line": 494,
+              "line": 495,
               "doc": null,
               "signature": "lemma numericalRange_sub_const (T : H →ₗ.[ℂ] H) (c : ℂ) : Θ (T - c • 1) = Θ T - {c}"
             },
@@ -14759,7 +14895,7 @@
               "text": "numericalRange_convex",
               "fullName": "LinearPMap.numericalRange_convex",
               "kind": "theorem",
-              "line": 552,
+              "line": 553,
               "doc": "The Toeplitz-Hausdorff theorem.",
               "signature": "theorem numericalRange_convex (T : H →ₗ.[ℂ] H) : Convex ℝ (Θ T)"
             },
@@ -14767,7 +14903,7 @@
               "text": "compl_closure_numericalRange_subset_regularityDomain",
               "fullName": "LinearPMap.compl_closure_numericalRange_subset_regularityDomain",
               "kind": "lemma",
-              "line": 506,
+              "line": 507,
               "doc": "The regularity domain contains the exterior of the numerical range.",
               "signature": "lemma compl_closure_numericalRange_subset_regularityDomain (T : H →ₗ.[ℂ] H) :\n    (_root_.closure (Θ T))ᶜ ⊆ T.regularityDomain"
             }
@@ -14935,20 +15071,20 @@
           "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean",
           "declarations": [
             {
-              "text": "resolventSet_eq_regularityDomain",
-              "fullName": "LinearPMap.IsSelfAdjoint.resolventSet_eq_regularityDomain",
+              "text": "resolventSet'_eq_regularityDomain",
+              "fullName": "LinearPMap.IsSelfAdjoint.resolventSet'_eq_regularityDomain",
               "kind": "lemma",
               "line": 57,
               "doc": null,
-              "signature": "lemma resolventSet_eq_regularityDomain : ρ T = T.regularityDomain"
+              "signature": "lemma resolventSet'_eq_regularityDomain : ρ T = T.regularityDomain"
             },
             {
-              "text": "mem_resolventSet_of_im_ne_zero",
-              "fullName": "LinearPMap.IsSelfAdjoint.mem_resolventSet_of_im_ne_zero",
+              "text": "mem_resolventSet'_of_im_ne_zero",
+              "fullName": "LinearPMap.IsSelfAdjoint.mem_resolventSet'_of_im_ne_zero",
               "kind": "lemma",
               "line": 71,
               "doc": "Every non-real `z` lies in the resolvent set of a self-adjoint operator.",
-              "signature": "lemma mem_resolventSet_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ ρ T"
+              "signature": "lemma mem_resolventSet'_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ ρ T"
             },
             {
               "text": "sub_smul_surjective",
@@ -14959,12 +15095,12 @@
               "signature": "lemma sub_smul_surjective {z : ℂ} (hz : z.im ≠ 0) : Function.Surjective (T - z • 1).toFun"
             },
             {
-              "text": "mem_resolventSet_of_range_eq_top",
-              "fullName": "LinearPMap.IsSelfAdjoint.mem_resolventSet_of_range_eq_top",
+              "text": "mem_resolventSet'_of_range_eq_top",
+              "fullName": "LinearPMap.IsSelfAdjoint.mem_resolventSet'_of_range_eq_top",
               "kind": "lemma",
               "line": 82,
               "doc": "`(T - z • 1).range = ⊤` is a sufficient condition for `z ∈ ρ T` (and it is a necessary condition by definition of `ρ`).",
-              "signature": "lemma mem_resolventSet_of_range_eq_top {z : ℂ} (h : (T - z • 1).toFun.range = ⊤) : z ∈ ρ T"
+              "signature": "lemma mem_resolventSet'_of_range_eq_top {z : ℂ} (h : (T - z • 1).toFun.range = ⊤) : z ∈ ρ T"
             }
           ],
           "exists": true
@@ -33458,7 +33594,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 796,
+      "leanFiles": 798,
       "hasApiMap": false
     },
     {
@@ -33578,6 +33714,11 @@
     },
     {
       "path": "Physlib/ClassicalMechanics/Vibrations",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic",
       "leanFiles": 1,
       "hasApiMap": false
     },
@@ -34548,7 +34689,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime",
-      "leanFiles": 64,
+      "leanFiles": 66,
       "hasApiMap": false
     },
     {
@@ -34558,7 +34699,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime/Space",
-      "leanFiles": 32,
+      "leanFiles": 34,
       "hasApiMap": true
     },
     {
@@ -34573,7 +34714,7 @@
     },
     {
       "path": "Physlib/SpaceAndTime/Space/Integrals",
-      "leanFiles": 5,
+      "leanFiles": 7,
       "hasApiMap": false
     },
     {
@@ -34713,17 +34854,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1007,
+      "leanFiles": 1009,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 152,
+      "leanFiles": 154,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 85,
+      "leanFiles": 87,
       "hasApiMap": false
     },
     {
@@ -34798,7 +34939,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle",
-      "leanFiles": 1,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
