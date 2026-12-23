@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "326d2d7e62ab0923b55bc39e9ccebe1d0cf3c767",
+  "revision": "229a59af87f9ea9882a5f7d1629b67dc708edd9c",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3544,6 +3544,7 @@
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Supremum.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
     "Physlib/Mathematics/ForMathlib/Integration/Basic.lean",
     "Physlib/Mathematics/ForMathlib/IsCompact.lean",
@@ -4988,6 +4989,7 @@
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/ProjectionTheorem.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SelectionRules.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJ.lean",
+    "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJRational.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJSymmetry.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SpinHalf.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SpinOrbit.lean",
@@ -5162,6 +5164,7 @@
     "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/FieldLineCurvature.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/HalfPlane.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/Line.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/Ring.lean",

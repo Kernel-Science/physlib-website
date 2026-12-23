@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "326d2d7e62ab0923b55bc39e9ccebe1d0cf3c767",
-  "generatedAt": "2026-12-22T21:22:31.323Z",
+  "commit": "229a59af87f9ea9882a5f7d1629b67dc708edd9c",
+  "generatedAt": "2026-12-23T09:21:26.282Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -24190,7 +24190,7 @@
               "text": "lightLike_iff_norm_sq_zero",
               "fullName": "Lorentz.Vector.lightLike_iff_norm_sq_zero",
               "kind": "lemma",
-              "line": 25,
+              "line": 30,
               "doc": null,
               "signature": "lemma lightLike_iff_norm_sq_zero {d : ℕ} (p : Vector d) :\n    causalCharacter p = CausalCharacter.lightLike ↔ ⟪p, p⟫ₘ = 0"
             },
@@ -24198,7 +24198,7 @@
               "text": "causallyPrecedes_refl",
               "fullName": "Lorentz.Vector.causallyPrecedes_refl",
               "kind": "lemma",
-              "line": 38,
+              "line": 43,
               "doc": "Causally preceding is reflexive",
               "signature": "lemma causallyPrecedes_refl {d : ℕ} (p : Vector d) : causallyPrecedes p p"
             }
@@ -33594,7 +33594,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 798,
+      "leanFiles": 799,
       "hasApiMap": false
     },
     {
@@ -33884,7 +33884,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 97,
+      "leanFiles": 98,
       "hasApiMap": false
     },
     {
@@ -33909,7 +33909,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 49,
+      "leanFiles": 50,
       "hasApiMap": false
     },
     {
@@ -33944,12 +33944,12 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace",
-      "leanFiles": 11,
+      "leanFiles": 12,
       "hasApiMap": false
     },
     {
       "path": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass",
-      "leanFiles": 9,
+      "leanFiles": 10,
       "hasApiMap": false
     },
     {
@@ -34854,7 +34854,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1032,
+      "leanFiles": 1034,
       "hasApiMap": false
     },
     {
@@ -35949,12 +35949,12 @@
     },
     {
       "path": "PhyslibAlpha/QuantumMechanics",
-      "leanFiles": 45,
+      "leanFiles": 46,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/QuantumMechanics/AngularMomentum",
-      "leanFiles": 21,
+      "leanFiles": 22,
       "hasApiMap": false
     },
     {
@@ -36194,12 +36194,12 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 22,
+      "leanFiles": 23,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space",
-      "leanFiles": 10,
+      "leanFiles": 11,
       "hasApiMap": false
     },
     {
