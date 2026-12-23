@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "229a59af87f9ea9882a5f7d1629b67dc708edd9c",
-  "generatedAt": "2026-12-23T09:21:26.282Z",
+  "commit": "133f3179ec166fad4959262a84d8c226fcb81d75",
+  "generatedAt": "2026-12-23T20:41:42.102Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -23,7 +23,7 @@
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] U(1) is the group\nof unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of two global\ngauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nOn four-dimensional spacetime, taking the Taylor series at x defines a group homomorphism J\nfrom the smooth gauge transformations of the geometric formulation to G_J. The jet J(U) has\nvalue U(x) at x and Maurer–Cartan form ω_μ(J(U)) = J((∂_μ U) U⁻¹). [29]\n\nEach component A_μ of a smooth gauge potential gives a Lie algebra jet J(A_μ). Transforming\nthe potential by U and then taking its jet gives the same result as transforming the jet by\nJ(U): J(A_μ) ↦ J(U) J(A_μ) J(U)⁻¹ − ω_μ(J(U)). The same law holds for a connection on the\ntrivial bundle via its potential on the identity section. [30]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] U(1) is the group\nof unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of two global\ngauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\nThe infinitesimal generators of a global gauge group G are the matrices X for which exp(t X) lies\nin G for every real t. [34] They are closed under sums, real multiples and the commutator\n[X, Y] = X Y − Y X, so they form a real Lie algebra with this bracket, the Lie algebra 𝔤 of\nG. [35][36] For a unitary group, the generators X are anti-Hermitian. In physics, one often\nworks with the Hermitian generators −i X instead. [37]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nOn four-dimensional spacetime, taking the Taylor series at x defines a group homomorphism J\nfrom the smooth gauge transformations of the geometric formulation to G_J. The jet J(U) has\nvalue U(x) at x and Maurer–Cartan form ω_μ(J(U)) = J((∂_μ U) U⁻¹). [29]\n\nEach component A_μ of a smooth gauge potential gives a Lie algebra jet J(A_μ). Transforming\nthe potential by U and then taking its jet gives the same result as transforming the jet by\nJ(U): J(A_μ) ↦ J(U) J(A_μ) J(U)⁻¹ − ω_μ(J(U)). The same law holds for a connection on the\ntrivial bundle via its potential on the identity section. [30]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
             }
           ]
         }
@@ -330,25 +330,25 @@
               "text": "GlobalGaugeGroup.evalLie",
               "fullName": "GlobalGaugeGroup.evalLie",
               "kind": "def",
-              "line": 87,
+              "line": 88,
               "doc": "Evaluation of a Lie algebra jet at the base point, the entrywise constant coefficient.",
-              "signature": "noncomputable def evalLie : G.jetLieSubalgebra →ₗ⁅ℝ⁆ G.lieSubalgebra where"
+              "signature": "noncomputable def evalLie : G.jetLieSubalgebra →ₗ⁅ℝ⁆ G.lieAlgebra where"
             },
             {
               "text": "GlobalGaugeGroup.ofConstantLie",
               "fullName": "GlobalGaugeGroup.ofConstantLie",
               "kind": "def",
-              "line": 101,
+              "line": 102,
               "doc": "A constant Lie algebra element as a Lie algebra jet, the entrywise constant embedding.",
-              "signature": "noncomputable def ofConstantLie : G.lieSubalgebra →ₗ⁅ℝ⁆ G.jetLieSubalgebra where"
+              "signature": "noncomputable def ofConstantLie : G.lieAlgebra →ₗ⁅ℝ⁆ G.jetLieSubalgebra where"
             },
             {
               "text": "GlobalGaugeGroup.evalLie_ofConstantLie",
               "fullName": "GlobalGaugeGroup.evalLie_ofConstantLie",
               "kind": "lemma",
-              "line": 116,
+              "line": 117,
               "doc": "Evaluating the constant Lie algebra jet of `a` at the base point gives back `a`.",
-              "signature": "lemma evalLie_ofConstantLie (a : G.lieSubalgebra) : G.evalLie (G.ofConstantLie a) = a"
+              "signature": "lemma evalLie_ofConstantLie (a : G.lieAlgebra) : G.evalLie (G.ofConstantLie a) = a"
             }
           ],
           "exists": true
@@ -361,7 +361,7 @@
               "text": "GlobalGaugeGroup.maurerCartan_cocycle",
               "fullName": "GlobalGaugeGroup.maurerCartan_cocycle",
               "kind": "lemma",
-              "line": 392,
+              "line": 388,
               "doc": "The Maurer–Cartan form is a cocycle for the adjoint action, `ω_μ(U V) = ω_μ(U) + U ω_μ(V) U⁻¹`.",
               "signature": "lemma maurerCartan_cocycle (U V : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin 3) :\n    G.maurerCartan (U * V) μ = G.maurerCartan U μ + G.adjointJ U (G.maurerCartan V μ)"
             }
@@ -376,7 +376,7 @@
               "text": "GlobalGaugeGroup.maurerCartan_structure",
               "fullName": "GlobalGaugeGroup.maurerCartan_structure",
               "kind": "lemma",
-              "line": 398,
+              "line": 394,
               "doc": "The Maurer–Cartan structure equation `∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν]` in the Lie algebra jets.",
               "signature": "lemma maurerCartan_structure (U : G.gaugeJetGroup) (μ ν : Fin 1 ⊕ Fin 3) :\n    G.derivJ μ (G.maurerCartan U ν) - G.derivJ ν (G.maurerCartan U μ) =\n      ⁅G.maurerCartan U μ, G.maurerCartan U ν⁆"
             }
@@ -900,6 +900,82 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 34,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.mem_lieAlgebra_iff",
+              "fullName": "GlobalGaugeGroup.mem_lieAlgebra_iff",
+              "kind": "lemma",
+              "line": 76,
+              "doc": "A matrix `X` lies in the Lie algebra exactly when every `exp (t • X)` is a group element.",
+              "signature": "lemma mem_lieAlgebra_iff {X : Matrix κ κ ℂ} :\n    X ∈ G.lieAlgebra ↔ ∀ t : ℝ, ∃ g ∈ G.toSubgroup, (g : Matrix κ κ ℂ) = exp (t • X)"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 35,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.lieAlgebra",
+              "fullName": "GlobalGaugeGroup.lieAlgebra",
+              "kind": "def",
+              "line": 70,
+              "doc": "The Lie algebra of a global gauge group, the matrices whose one-parameter subgroups lie in the group.",
+              "signature": "noncomputable def lieAlgebra : LieSubalgebra ℝ (Matrix κ κ ℂ)"
+            },
+            {
+              "text": "GlobalGaugeGroup.commutator_mem_lieAlgebra",
+              "fullName": "GlobalGaugeGroup.commutator_mem_lieAlgebra",
+              "kind": "lemma",
+              "line": 114,
+              "doc": "The commutator of two elements of the Lie algebra lies in the Lie algebra.",
+              "signature": "lemma commutator_mem_lieAlgebra {X Y : Matrix κ κ ℂ} (hX : X ∈ G.lieAlgebra)\n    (hY : Y ∈ G.lieAlgebra) : X * Y - Y * X ∈ G.lieAlgebra"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 36,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.lieAlgebra",
+              "fullName": "GlobalGaugeGroup.lieAlgebra",
+              "kind": "def",
+              "line": 70,
+              "doc": "The Lie algebra of a global gauge group, the matrices whose one-parameter subgroups lie in the group.",
+              "signature": "noncomputable def lieAlgebra : LieSubalgebra ℝ (Matrix κ κ ℂ)"
+            },
+            {
+              "text": "GlobalGaugeGroup.lieAlgebra_coe_bracket",
+              "fullName": "GlobalGaugeGroup.lieAlgebra_coe_bracket",
+              "kind": "lemma",
+              "line": 110,
+              "doc": "The Lie bracket on the Lie algebra is the matrix commutator.",
+              "signature": "lemma lieAlgebra_coe_bracket (X Y : G.lieAlgebra) :\n    ((⁅X, Y⁆ : G.lieAlgebra) : Matrix κ κ ℂ) = (X : Matrix κ κ ℂ) * Y - Y * X"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 37,
+          "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
+          "declarations": [
+            {
+              "text": "GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra",
+              "fullName": "GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra",
+              "kind": "lemma",
+              "line": 165,
+              "doc": "The elements of the Lie algebra of a group of unitary matrices are anti-Hermitian.",
+              "signature": "lemma star_eq_neg_of_mem_lieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    {X : Matrix κ κ ℂ} (hX : X ∈ G.lieAlgebra) : star X = -X"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -1087,6 +1163,28 @@
           "done": true,
           "citations": [
             18
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            34
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            35,
+            36
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            37
           ],
           "alpha": true
         },
@@ -2583,7 +2681,7 @@
             },
             {
               "title": "Existing examples and their connections",
-              "body": "The harmonic oscillator {3} and simple pendulum {4} have explicit canonical momenta and\nHamiltonians, with Hamiltonian, Newtonian and variational descriptions agreeing for smooth\ntrajectories. The pendulum is expressed using a real lift of its angle. [12][13]\n\nThree-dimensional central-force systems have Hamiltonians smooth away from the centre. [14]\nThey define Hamiltonian systems on this domain. [19]\nTheir angular-momentum observables L² and Lz Poisson-commute with each other and with the\nHamiltonian away from the centre. [15] Their functional independence on a suitable open dense\ndomain gives central-force Liouville integrability. [TODO]\n\nA point particle of positive mass m in a Euclidean configuration space with a smooth potential V\nhas Lagrangian L(q, v) = m ‖v‖²/2 − V(q) and Hamiltonian H(p, q) = ‖p‖²/(2m) + V(q), linked by\nthe momentum p = m v. [TODO]"
+              "body": "The harmonic oscillator {3} and simple pendulum {4} have explicit canonical momenta and\nHamiltonians, with Hamiltonian, Newtonian and variational descriptions agreeing for smooth\ntrajectories. The pendulum is expressed using a real lift of its angle. [12][13]\n\nThree-dimensional central-force systems have Hamiltonians smooth away from the centre. [14]\nThey define Hamiltonian systems on this domain. [19]\nTheir angular-momentum observables L² and Lz Poisson-commute with each other and with the\nHamiltonian away from the centre. [15] Their functional independence on a suitable open dense\ndomain gives central-force Liouville integrability. [TODO]\n\nA point particle of positive mass m in a Euclidean configuration space with a smooth potential V\nhas Lagrangian L(q, v) = m ‖v‖²/2 − V(q) and Hamiltonian H(p, q) = ‖p‖²/(2m) + V(q), linked by\nthe momentum p = m v. [24]"
             }
           ]
         }
@@ -3197,6 +3295,45 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 24,
+          "file": "Physlib/ClassicalMechanics/PointParticle/Potential.lean",
+          "declarations": [
+            {
+              "text": "ParticleInPotential.lagrangian",
+              "fullName": "ClassicalMechanics.ParticleInPotential.lagrangian",
+              "kind": "def",
+              "line": 81,
+              "doc": "The Lagrangian `L(q, v) = m ‖v‖² / 2 - V(q)`.",
+              "signature": "noncomputable def lagrangian (q v : E) : ℝ"
+            },
+            {
+              "text": "ParticleInPotential.hamiltonian",
+              "fullName": "ClassicalMechanics.ParticleInPotential.hamiltonian",
+              "kind": "def",
+              "line": 84,
+              "doc": "The Hamiltonian `H(p, q) = ‖p‖² / (2 m) + V(q)`, with the momentum first.",
+              "signature": "noncomputable def hamiltonian (p q : E) : ℝ"
+            },
+            {
+              "text": "ParticleInPotential.gradient_lagrangian_velocity",
+              "fullName": "ClassicalMechanics.ParticleInPotential.gradient_lagrangian_velocity",
+              "kind": "lemma",
+              "line": 93,
+              "doc": "The momentum conjugate to the velocity `v` is `∂L/∂v = m v`.",
+              "signature": "lemma gradient_lagrangian_velocity [CompleteSpace E] (q v : E) :\n    gradient (S.lagrangian q ·) v = S.m • v"
+            },
+            {
+              "text": "ParticleInPotential.hamiltonian_eq_legendre",
+              "fullName": "ClassicalMechanics.ParticleInPotential.hamiltonian_eq_legendre",
+              "kind": "lemma",
+              "line": 111,
+              "doc": "The Hamiltonian is the Legendre transform of the Lagrangian: at the momentum `p = m v`, `H(p, q) = ⟪p, v⟫ - L(q, v)`.",
+              "signature": "lemma hamiltonian_eq_legendre (q v : E) :\n    S.hamiltonian (S.m • v) q = ⟪S.m • v, v⟫_ℝ - S.lagrangian q v"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -3459,8 +3596,10 @@
           "alpha": true
         },
         {
-          "done": false,
-          "citations": [],
+          "done": true,
+          "citations": [
+            24
+          ],
           "alpha": true
         }
       ],
@@ -33594,22 +33733,27 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 799,
+      "leanFiles": 803,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": true
     },
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 4,
+      "leanFiles": 5,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -33619,7 +33763,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics",
-      "leanFiles": 66,
+      "leanFiles": 67,
       "hasApiMap": false
     },
     {
@@ -33694,7 +33838,7 @@
     },
     {
       "path": "Physlib/ClassicalMechanics/PointParticle",
-      "leanFiles": 8,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
@@ -33884,7 +34028,7 @@
     },
     {
       "path": "Physlib/Mathematics",
-      "leanFiles": 98,
+      "leanFiles": 100,
       "hasApiMap": false
     },
     {
@@ -33909,7 +34053,7 @@
     },
     {
       "path": "Physlib/Mathematics/ForMathlib",
-      "leanFiles": 50,
+      "leanFiles": 52,
       "hasApiMap": false
     },
     {
@@ -34854,17 +34998,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1034,
+      "leanFiles": 1032,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 154,
+      "leanFiles": 153,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 87,
+      "leanFiles": 86,
       "hasApiMap": false
     },
     {
@@ -34889,12 +35033,12 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 31,
+      "leanFiles": 30,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra",
-      "leanFiles": 4,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -35169,7 +35313,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics",
-      "leanFiles": 169,
+      "leanFiles": 167,
       "hasApiMap": false
     },
     {
@@ -35204,7 +35348,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/ForMathlib",
-      "leanFiles": 10,
+      "leanFiles": 8,
       "hasApiMap": false
     },
     {
@@ -35219,17 +35363,17 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/ForMathlib/Analysis",
-      "leanFiles": 3,
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed",
-      "leanFiles": 3,
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra",
-      "leanFiles": 3,
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -36194,12 +36338,12 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 23,
+      "leanFiles": 24,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space",
-      "leanFiles": 11,
+      "leanFiles": 12,
       "hasApiMap": false
     },
     {

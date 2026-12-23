@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "229a59af87f9ea9882a5f7d1629b67dc708edd9c",
+  "revision": "133f3179ec166fad4959262a84d8c226fcb81d75",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -59,6 +59,7 @@
     {
       "path": "ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra",
       "libraries": [
+        "Physlib",
         "PhyslibAlpha"
       ],
       "apiMaps": []
@@ -3351,6 +3352,7 @@
   "files": [
     "Physlib.lean",
     "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+    "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
     "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
     "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
     "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1.lean",
@@ -3411,6 +3413,7 @@
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean",
     "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean",
+    "Physlib/ClassicalMechanics/PointParticle/Potential.lean",
     "Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean",
     "Physlib/ClassicalMechanics/RigidBody/AngularVelocity.lean",
     "Physlib/ClassicalMechanics/RigidBody/Basic.lean",
@@ -3549,6 +3552,8 @@
     "Physlib/Mathematics/ForMathlib/Integration/Basic.lean",
     "Physlib/Mathematics/ForMathlib/IsCompact.lean",
     "Physlib/Mathematics/ForMathlib/IsConst.lean",
+    "Physlib/Mathematics/ForMathlib/LieProductFormula.lean",
+    "Physlib/Mathematics/ForMathlib/LinearLieAlgebra.lean",
     "Physlib/Mathematics/ForMathlib/LinearMaps.lean",
     "Physlib/Mathematics/ForMathlib/LinearPMap.lean",
     "Physlib/Mathematics/ForMathlib/List.lean",
@@ -4178,7 +4183,6 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetOperations.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean",
-    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/OneParameter.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean",
@@ -4486,9 +4490,7 @@
     "PhyslibAlpha/Mathematics/ExteriorAlgebra.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/SumSmulPow.lean",
-    "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/MatrixExponential.lean",
-    "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/MatrixLieAlgebra.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/Scalar.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Fin.lean",
@@ -5162,6 +5164,7 @@
     "PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean",
     "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
     "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
     "PhyslibAlpha/SpaceAndTime/Space/FieldLineCurvature.lean",
