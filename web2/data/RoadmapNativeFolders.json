@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "133f3179ec166fad4959262a84d8c226fcb81d75",
+  "revision": "0dbc8f9d4cbb639944bb72e5b592d3d1f7337427",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -664,7 +664,15 @@
     {
       "path": "Electromagnetism.PointParticle",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Electromagnetism.PointParticle.ScreenedPotential",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3288,7 +3296,8 @@
     {
       "path": "Thermodynamics",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -3302,7 +3311,8 @@
     {
       "path": "Thermodynamics.Temperature",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": [
         "Physlib"
@@ -4441,20 +4451,26 @@
     "PhyslibAlpha/Cosmology/FLRW/PerfectFluidStressEnergy.lean",
     "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
     "PhyslibAlpha/Electromagnetism/BoxChargeConservation.lean",
+    "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean",
+    "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean",
     "PhyslibAlpha/Electromagnetism/TemperedDistributional/WireJunction.lean",
     "PhyslibAlpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean",
     "PhyslibAlpha/FluidDynamics/FluidFlow/MaterialDerivative.lean",
     "PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean",
     "PhyslibAlpha/KineticTheory/Maxwellian/BiMaxwellian.lean",
+    "PhyslibAlpha/KineticTheory/Maxwellian/Entropy.lean",
     "PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean",
     "PhyslibAlpha/KineticTheory/Maxwellian/VelocityEnsemble.lean",
     "PhyslibAlpha/KineticTheory/ThermalSpeed.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean",
+    "PhyslibAlpha/KineticTheory/VelocityDistribution/Entropy.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Gaussian.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean",
+    "PhyslibAlpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/Basic.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/HodgeDecomposition.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/SpanningTree.lean",
+    "PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean",
     "PhyslibAlpha/LatticeQFT/WilsonLoop.lean",
     "PhyslibAlpha/Mathematics/AlgebraGeneration.lean",
     "PhyslibAlpha/Mathematics/AlgebraRepresentation.lean",
@@ -5163,6 +5179,7 @@
     "PhyslibAlpha/Relativity/Tensors/Equivariant.lean",
     "PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean",
     "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/Axisymmetric.lean",
     "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
@@ -5186,7 +5203,9 @@
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSlice.lean",
     "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean",
     "PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean",
+    "PhyslibAlpha/SpaceAndTime/Time/Derivatives.lean",
     "PhyslibAlpha/SpaceAndTime/TimeAndSpace/FixedTime.lean",
+    "PhyslibAlpha/Thermodynamics/Temperature/OfEnergy.lean",
     "QuantumInfo.lean",
     "QuantumInfo/Capacity/Capacity.lean",
     "QuantumInfo/Capacity/Capacity_doc.lean",

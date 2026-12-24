@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "133f3179ec166fad4959262a84d8c226fcb81d75",
-  "generatedAt": "2026-12-23T20:41:42.102Z",
+  "commit": "0dbc8f9d4cbb639944bb72e5b592d3d1f7337427",
+  "generatedAt": "2026-12-24T09:36:19.931Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -34998,7 +34998,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1032,
+      "leanFiles": 1041,
       "hasApiMap": false
     },
     {
@@ -35268,6 +35268,16 @@
     },
     {
       "path": "PhyslibAlpha/Electromagnetism",
+      "leanFiles": 4,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Electromagnetism/PointParticle",
+      "leanFiles": 2,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential",
       "leanFiles": 2,
       "hasApiMap": false
     },
@@ -35288,27 +35298,27 @@
     },
     {
       "path": "PhyslibAlpha/KineticTheory",
-      "leanFiles": 8,
+      "leanFiles": 11,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/KineticTheory/Maxwellian",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/KineticTheory/VelocityDistribution",
-      "leanFiles": 3,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/LatticeQFT",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/LatticeQFT/OpenSquareLattice",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -36338,12 +36348,12 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 24,
+      "leanFiles": 26,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space",
-      "leanFiles": 12,
+      "leanFiles": 13,
       "hasApiMap": false
     },
     {
@@ -36368,11 +36378,21 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Time",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/TimeAndSpace",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Thermodynamics",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Thermodynamics/Temperature",
       "leanFiles": 1,
       "hasApiMap": false
     },
