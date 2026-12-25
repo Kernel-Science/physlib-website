@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "0dbc8f9d4cbb639944bb72e5b592d3d1f7337427",
+  "revision": "84e094269cbc53917165a6cf2834faabf0e6ddad",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3640,6 +3640,7 @@
     "Physlib/Optics/Frequency.lean",
     "Physlib/Optics/Interface/Fresnel.lean",
     "Physlib/Optics/Polarization/Basic.lean",
+    "Physlib/Optics/Polarization/CoherencyMatrix.lean",
     "Physlib/Optics/Polarization/Jones.lean",
     "Physlib/Optics/Wavelength.lean",
     "Physlib/Particles/BeyondTheStandardModel/GeorgiGlashow/Basic.lean",

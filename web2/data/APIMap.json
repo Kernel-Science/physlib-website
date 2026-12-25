@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "0dbc8f9d4cbb639944bb72e5b592d3d1f7337427",
-  "generatedAt": "2026-12-24T09:36:19.931Z",
+  "commit": "84e094269cbc53917165a6cf2834faabf0e6ddad",
+  "generatedAt": "2026-12-25T09:45:54.415Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -33733,7 +33733,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 803,
+      "leanFiles": 804,
       "hasApiMap": false
     },
     {
@@ -34218,7 +34218,7 @@
     },
     {
       "path": "Physlib/Optics",
-      "leanFiles": 6,
+      "leanFiles": 7,
       "hasApiMap": false
     },
     {
@@ -34228,7 +34228,7 @@
     },
     {
       "path": "Physlib/Optics/Polarization",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
