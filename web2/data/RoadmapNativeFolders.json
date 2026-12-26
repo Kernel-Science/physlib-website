@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "d577e9393539346decbdec8d38553ed9aa9fdd24",
+  "revision": "2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2737,6 +2737,13 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.General.Metrics.Hyperboloidal",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.General.Metrics.Linearized",
       "libraries": [
         "PhyslibAlpha"
@@ -4582,6 +4589,7 @@
     "PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean",
     "PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Weights.lean",
     "PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean",
+    "PhyslibAlpha/Mathematics/SpecialFunctions/BoseEinsteinIntegral.lean",
     "PhyslibAlpha/Mathematics/SpecialFunctions/Laguerre.lean",
     "PhyslibAlpha/Mathematics/SpecialFunctions/SincPropagator/Basic.lean",
     "PhyslibAlpha/Mathematics/SpecialFunctions/SincPropagator/Bessel.lean",
@@ -5019,6 +5027,7 @@
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartNormalized.lean",
     "PhyslibAlpha/QuantumMechanics/Blackbody/RayleighJeans.lean",
+    "PhyslibAlpha/QuantumMechanics/Blackbody/StefanBoltzmann.lean",
     "PhyslibAlpha/QuantumMechanics/Foundations/OntologicalModel.lean",
     "PhyslibAlpha/QuantumMechanics/Foundations/PBR/Phases.lean",
     "PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean",
@@ -5075,6 +5084,18 @@
     "PhyslibAlpha/Relativity/General/Metrics/Conformal/Ricci.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Conformal/RicciScalar.lean",
     "PhyslibAlpha/Relativity/General/Metrics/CovariantRiemann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Christoffel.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ChristoffelDeriv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Derivatives.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/EinsteinCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Kretschmann.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannReduction.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannValue.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ReissnerNordstrom.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RicciCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RiemannCurv.lean",
+    "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Tables.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Linearized/EinsteinCurv.lean",

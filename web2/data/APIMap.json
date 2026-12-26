@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "d577e9393539346decbdec8d38553ed9aa9fdd24",
-  "generatedAt": "2026-12-25T20:58:53.777Z",
+  "commit": "2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429",
+  "generatedAt": "2026-12-26T09:14:06.713Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -34998,7 +34998,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1041,
+      "leanFiles": 1055,
       "hasApiMap": false
     },
     {
@@ -35323,7 +35323,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics",
-      "leanFiles": 167,
+      "leanFiles": 168,
       "hasApiMap": false
     },
     {
@@ -35488,7 +35488,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/SpecialFunctions",
-      "leanFiles": 8,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
@@ -36103,7 +36103,7 @@
     },
     {
       "path": "PhyslibAlpha/QuantumMechanics",
-      "leanFiles": 46,
+      "leanFiles": 47,
       "hasApiMap": false
     },
     {
@@ -36113,7 +36113,7 @@
     },
     {
       "path": "PhyslibAlpha/QuantumMechanics/Blackbody",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -36158,7 +36158,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 138,
+      "leanFiles": 150,
       "hasApiMap": false
     },
     {
@@ -36193,7 +36193,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 95,
+      "leanFiles": 107,
       "hasApiMap": false
     },
     {
@@ -36208,12 +36208,17 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics",
-      "leanFiles": 73,
+      "leanFiles": 85,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Metrics/Conformal",
       "leanFiles": 6,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal",
+      "leanFiles": 12,
       "hasApiMap": false
     },
     {
