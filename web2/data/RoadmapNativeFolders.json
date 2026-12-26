@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429",
+  "revision": "272362610c71f9f131cfb2fa6ab7fc03364dd355",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -608,6 +608,13 @@
       "apiMaps": [
         "Physlib"
       ]
+    },
+    {
+      "path": "Cosmology.FLRW.HomogeneousScalarField",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
     },
     {
       "path": "Cosmology.FLRW.SpecificCases",
@@ -4260,6 +4267,7 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeAction.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
+    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/Basic.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/CausalPropagator.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GreenOperator/Localization.lean",
@@ -4455,6 +4463,7 @@
     "PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean",
     "PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean",
     "PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean",
+    "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/Basic.lean",
     "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
     "PhyslibAlpha/Cosmology/FLRW/PerfectFluidStressEnergy.lean",
     "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
@@ -5017,6 +5026,7 @@
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SelectionRules.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJ.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJRational.lean",
+    "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJSpinHalf.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJSymmetry.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SpinHalf.lean",
     "PhyslibAlpha/QuantumMechanics/AngularMomentum/SpinOrbit.lean",

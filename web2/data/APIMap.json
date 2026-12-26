@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "2fd49f9c6e67515d2f5cb3c760a4374ffb4fd429",
-  "generatedAt": "2026-12-26T09:14:06.713Z",
+  "commit": "272362610c71f9f131cfb2fa6ab7fc03364dd355",
+  "generatedAt": "2026-12-26T19:35:57.421Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -828,7 +828,7 @@
               "text": "GaugeTheory.PrincipalConnection.fundamentalVectorField",
               "fullName": "GaugeTheory.PrincipalConnection.fundamentalVectorField",
               "kind": "def",
-              "line": 104,
+              "line": 106,
               "doc": "The fundamental vertical vector field at `p : ManifoldTotalSpace G P`: for `X ∈ GroupLieAlgebra IG G`, `fundamentalVectorField IB IG p X` is the velocity at `1 : G` of the orbit `g ↦ p <• g`.",
               "signature": "noncomputable def fundamentalVectorField (p : ManifoldTotalSpace G P) :\n    GroupLieAlgebra IG G →L[ℝ] TangentSpace (IB.prod IG) p"
             },
@@ -839,7 +839,7 @@
               "text": "GaugeTheory.PrincipalConnection.horizontalSubspace",
               "fullName": "GaugeTheory.PrincipalConnection.horizontalSubspace",
               "kind": "def",
-              "line": 209,
+              "line": 211,
               "doc": "The horizontal subspace `H_p = ker c_p ⊆ T_p P` defined by a principal connection `c`.",
               "signature": "noncomputable def horizontalSubspace (c : PrincipalConnection IB IG G P)\n    (p : ManifoldTotalSpace G P) : Submodule ℝ (TangentSpace (IB.prod IG) p)"
             },
@@ -847,23 +847,23 @@
               "text": "GaugeTheory.PrincipalConnection.pullbackPotential",
               "fullName": "GaugeTheory.PrincipalConnection.pullbackPotential",
               "kind": "def",
-              "line": 336,
-              "doc": "The gauge potential on `B` obtained by pulling back a principal connection `c` along a smooth section `σ : B → ManifoldTotalSpace G P`: `A_b(v) = c.form (σ b) (dσ_b v)`.",
-              "signature": "noncomputable def pullbackPotential (c : PrincipalConnection IB IG G P)\n    (σ : B → ManifoldTotalSpace G P) (b : B) :\n    TangentSpace IB b →L[ℝ] GroupLieAlgebra IG G"
+              "line": 344,
+              "doc": "Pull back the connection form along `σ : M → ManifoldTotalSpace G P`. For a section of the bundle this is the local gauge potential on the base.",
+              "signature": "noncomputable def pullbackPotential (c : PrincipalConnection IB IG G P)\n    (σ : M → ManifoldTotalSpace G P) (b : M) :\n    TangentSpace IM b →L[ℝ] GroupLieAlgebra IG G"
             },
             {
               "text": "GaugeTheory.PrincipalConnection.pullbackPotential_smul",
               "fullName": "GaugeTheory.PrincipalConnection.pullbackPotential_smul",
               "kind": "lemma",
-              "line": 356,
-              "doc": "**Section-change law for local potentials:** changing a smooth section `σ` to `σ' b = σ b <• u b` by a smooth map `u : B → G` transforms the pullback potential by `A' = Ad_{u⁻¹} A + u^* θ_L`, where `θ_L` is the left Maurer–Cartan form.",
-              "signature": "lemma pullbackPotential_smul [PrincipalBundle G P] (c : PrincipalConnection IB IG G P)\n    {σ : B → ManifoldTotalSpace G P} {u : B → G}\n    (hσ : ContMDiff IB (IB.prod IG) ∞ σ) (hu : ContMDiff IB IG ∞ u)\n    (b : B) (v : TangentSpace IB b)…"
+              "line": 364,
+              "doc": "**Section-change law for local potentials:** changing a smooth map `σ` to `σ' b = σ b <• u b` by a smooth map `u : M → G` transforms the pullback potential by `A' = Ad_{u⁻¹} A + u^* θ_L`, where `θ_L` is the left Maurer–Cartan form.",
+              "signature": "lemma pullbackPotential_smul [PrincipalBundle G P] (c : PrincipalConnection IB IG G P)\n    {σ : M → ManifoldTotalSpace G P} {u : M → G}\n    (hσ : ContMDiff IM (IB.prod IG) ∞ σ) (hu : ContMDiff IM IG ∞ u)\n    (b : M) (v : TangentSpace IM b)…"
             },
             {
               "text": "GaugeTheory.PrincipalConnection.trivial",
               "fullName": "GaugeTheory.PrincipalConnection.trivial",
               "kind": "def",
-              "line": 400,
+              "line": 423,
               "doc": "The canonical flat connection on the trivial principal bundle `Bundle.Trivial B G`, defined as the pullback of the left Maurer–Cartan form `θ_L` along the fiber projection.",
               "signature": "noncomputable def trivial : PrincipalConnection IB IG G (Bundle.Trivial B G) where"
             }
@@ -34998,17 +34998,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1055,
+      "leanFiles": 1058,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 153,
+      "leanFiles": 154,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 86,
+      "leanFiles": 87,
       "hasApiMap": false
     },
     {
@@ -35083,7 +35083,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -35258,12 +35258,17 @@
     },
     {
       "path": "PhyslibAlpha/Cosmology",
-      "leanFiles": 7,
+      "leanFiles": 8,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Cosmology/FLRW",
-      "leanFiles": 7,
+      "leanFiles": 8,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {
@@ -36103,12 +36108,12 @@
     },
     {
       "path": "PhyslibAlpha/QuantumMechanics",
-      "leanFiles": 47,
+      "leanFiles": 48,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/QuantumMechanics/AngularMomentum",
-      "leanFiles": 22,
+      "leanFiles": 23,
       "hasApiMap": false
     },
     {
