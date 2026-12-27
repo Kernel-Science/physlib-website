@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "272362610c71f9f131cfb2fa6ab7fc03364dd355",
+  "revision": "45c525ecdbbb813012746495ba62fa2ffa5249ee",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -2482,6 +2482,13 @@
       "apiMaps": []
     },
     {
+      "path": "QuantumMechanics.Hamiltonian",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "QuantumMechanics.HarmonicOscillator",
       "libraries": [
         "Physlib",
@@ -3870,6 +3877,8 @@
     "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
     "Physlib/QuantumMechanics/FiniteTarget.lean",
     "Physlib/QuantumMechanics/FreeParticle/Basic.lean",
+    "Physlib/QuantumMechanics/Hamiltonian/Basic.lean",
+    "Physlib/QuantumMechanics/Hamiltonian/Equiv.lean",
     "Physlib/QuantumMechanics/HarmonicOscillator/Basic.lean",
     "Physlib/QuantumMechanics/HarmonicOscillator/Eigenstates.lean",
     "Physlib/QuantumMechanics/HarmonicOscillator/LadderOperators.lean",
@@ -4210,7 +4219,6 @@
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/OneParameter.lean",
-    "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/MaurerCartan.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
     "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean",
@@ -4428,6 +4436,7 @@
     "PhyslibAlpha/CondensedMatter/Crystal/Reciprocal.lean",
     "PhyslibAlpha/CondensedMatter/Crystal/Symmetry.lean",
     "PhyslibAlpha/CondensedMatter/IsingModel/Basic.lean",
+    "PhyslibAlpha/CondensedMatter/IsingModel/CanonicalEnsemble.lean",
     "PhyslibAlpha/CondensedMatter/IsingModel/Examples.lean",
     "PhyslibAlpha/CondensedMatter/QuasiLocal/Gibbs.lean",
     "PhyslibAlpha/CondensedMatter/QuasiLocal/GibbsSymmetry.lean",
@@ -4536,6 +4545,7 @@
     "PhyslibAlpha/Mathematics/Fourier/SchwartzDecay.lean",
     "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
     "PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/Adjoint.lean",
+    "PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/MatrixClosedSubgroup.lean",
     "PhyslibAlpha/Mathematics/Geometry/Simplex.lean",
     "PhyslibAlpha/Mathematics/Geometry/Sphere/Fourier.lean",
     "PhyslibAlpha/Mathematics/Geometry/Sphere/Polar.lean",

@@ -1,15 +1,15 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "272362610c71f9f131cfb2fa6ab7fc03364dd355",
-  "generatedAt": "2026-12-26T19:35:57.421Z",
+  "commit": "45c525ecdbbb813012746495ba62fa2ffa5249ee",
+  "generatedAt": "2026-12-27T19:42:42.683Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
       "file": "Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md",
       "title": "Gauge theory",
       "alpha": false,
-      "abstract": "A gauge theory is a type of field theory in which the Lagrangian is invariant under certain local\ntransformations. These local transformations are dependent on the spacetime point, and a formally\ndefined in terms of a principal bundle with the gauge group as its fiber. The matter fields carry\nrepresentations of the gauge group, and formally live in associated vector bundles. The gauge\nfield is a connection on the principal bundle. Common examples include electromagnetism, where the\ngauge group is `U(1)`, and the Standard Model of particle physics, where the gauge group\nis `SU(3) × SU(2) × U(1)`.",
+      "abstract": "A gauge theory is a type of field theory in which the Lagrangian is invariant under certain local\ntransformations. These local transformations are dependent on the spacetime point, and are formally\ndefined in terms of a principal bundle with the gauge group as its fiber. The matter fields carry\nrepresentations of the gauge group, and formally live in associated vector bundles. The gauge\nfield is a connection on the principal bundle. Common examples include electromagnetism, where the\ngauge group is `U(1)`, and the Standard Model of particle physics, where the gauge group\nis `SU(3) × SU(2) × U(1)`.",
       "abstractHeading": "Abstract",
       "content": [
         {
@@ -19,11 +19,11 @@
           "subsections": [
             {
               "title": "Geometric formulation",
-              "body": "Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] For a\nsmooth principal bundle whose structure group is a Lie group, the total space is a smooth manifold\ncarrying fundamental vertical vector fields [31], and the gauge field is a principal connection —\na smooth Lie-algebra-valued one-form on the total space whose kernel defines a right-invariant\nhorizontal distribution. [32] The smooth gauge transformations form a subgroup acting on principal\nconnections by inverse pullback, transforming local gauge potentials along any smooth section by\nA ↦ Ad_U A − U^* θ_R. [33]\n\nOver spacetime we work with the trivial bundle, the product of spacetime with the gauge\ngroup. [21] On the trivial bundle a connection is determined by its restriction to the identity\nsection, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the\ngauge group. [22] The gauge transformations of the trivial bundle are exactly the continuous maps\nfrom spacetime to the gauge group. [23] Transporting the connection by a smooth gauge\ntransformation U and restricting it again gives the transformation law A ↦ Ad_U A − (∂U) U⁻¹, an\naction of the smooth gauge transformations on potentials. [24] For a unitary gauge group A is\nanti-Hermitian, so a = −i A is Hermitian. [25] In terms of a the law reads\na ↦ U a U⁻¹ + i (∂U) U⁻¹. [26]"
+              "body": "Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G\nas its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle\nthat commute with the right action of G. [19] Gauge transformations form a group. [20] For a\nsmooth principal bundle whose structure group is a Lie group, the total space is a smooth manifold\ncarrying fundamental vertical vector fields [31], and the gauge field is a principal connection —\na smooth Lie-algebra-valued one-form on the total space whose kernel defines a right-invariant\nhorizontal distribution. [32] The smooth gauge transformations form a subgroup acting on principal\nconnections by inverse pullback, transforming local gauge potentials along any smooth section by\nA ↦ Ad_U A − U^* θ_R. [33]\n\nOn any trivial principal bundle over a base manifold, gauge transformations are identified with\ncontinuous maps from the base to the structure group [23], and smooth gauge transformations with\nsmooth maps. [39] A smooth principal connection on the trivial bundle is determined by its\nrestriction to the identity section, a smooth Lie-algebra-valued one-form — the gauge potential\nA. [22] Transporting the connection by a smooth gauge transformation U and restricting again\ndefines an action on potentials given by A ↦ Ad_U A − U^* θ_R. [40]\n\nOver Minkowski spacetime we take a global gauge group as structure group, so gauge transformations\nand potentials on the trivial bundle are smooth matrix-valued fields on spacetime. [21] Under its\nreal analytic matrix Lie group structure, the geometric action reduces to the matrix gauge\ntransformation law A ↦ U A U⁻¹ − (∂U) U⁻¹. [24] For a unitary gauge group A is anti-Hermitian,\nso a = −i A is Hermitian. [25] In terms of a the law reads a ↦ U a U⁻¹ + i (∂U) U⁻¹. [26]"
             },
             {
               "title": "Local formulation",
-              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [16] SU(n) is such a group, the special unitary n × n matrices\nacting on the n components of a field in the fundamental representation. [17] U(1) is the group\nof unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of two global\ngauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in the two\ngroups. [18]\n\nThe infinitesimal generators of a global gauge group G are the matrices X for which exp(t X) lies\nin G for every real t. [34] They are closed under sums, real multiples and the commutator\n[X, Y] = X Y − Y X, so they form a real Lie algebra with this bracket, the Lie algebra 𝔤 of\nG. [35][36] For a unitary group, the generators X are anti-Hermitian. In physics, one often\nworks with the Hermitian generators −i X instead. [37]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nOn four-dimensional spacetime, taking the Taylor series at x defines a group homomorphism J\nfrom the smooth gauge transformations of the geometric formulation to G_J. The jet J(U) has\nvalue U(x) at x and Maurer–Cartan form ω_μ(J(U)) = J((∂_μ U) U⁻¹). [29]\n\nEach component A_μ of a smooth gauge potential gives a Lie algebra jet J(A_μ). Transforming\nthe potential by U and then taking its jet gives the same result as transforming the jet by\nJ(U): J(A_μ) ↦ J(U) J(A_μ) J(U)⁻¹ − ω_μ(J(U)). The same law holds for a connection on the\ntrivial bundle via its potential on the identity section. [30]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Progress on this API is tracked\nin a GitHub issue {5}."
+              "body": "Despite the geometric formulation being global, in practice gauge theories are often described\nlocally. This local formulation is what is commonly used in physics, particularly in the context of\nelectromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [15] By the Matrix Closed\nSubgroup Theorem, every such group carries a real analytic Lie group structure modelled on its Lie\nalgebra, for which smoothness of a map into the group is equivalent to entrywise smoothness. [38]\nA group cut out of the matrices by closed conditions, such as unitarity or a fixed determinant, is\nbuilt from the closed submonoid those conditions define. For unitary conditions an invertible matrix\nlies in the group exactly when it satisfies them. [16] SU(n) is such a group, the special unitary\nn × n matrices acting on the n components of a field in the fundamental representation. [17] U(1)\nis the group of unitary 1 × 1 matrices, the phases acting on a charged field. [27] The product of\ntwo global gauge groups is the group of block-diagonal matrices diag(g₁, g₂), with g₁ and g₂ in\nthe two groups. [18]\n\nThe infinitesimal generators of a global gauge group G are the matrices X for which exp(t X) lies\nin G for every real t. [34] They are closed under sums, real multiples and the commutator\n[X, Y] = X Y − Y X, so they form a real Lie algebra with this bracket, the Lie algebra 𝔤 of\nG. [35][36] For a unitary group, the generators X are anti-Hermitian. In physics, one often\nworks with the Hermitian generators −i X instead. [37]\n\n#### Gauge jets\n\nA local Lagrangian sees a gauge transformation only through its action on the fields and finitely\nmany of their derivatives at a point x, and so only through its Taylor series at x, its jet. For a\nglobal gauge group G with Lie algebra 𝔤, a Lie algebra jet is a matrix of formal Taylor series whose\nderivatives at x all lie in 𝔤, and these jets form a Lie algebra 𝔤_J over ℝ. [9] A gauge jet is an\ninvertible matrix of formal Taylor series U whose value at x lies in G and for which (∂_μ U) U⁻¹ is\na Lie algebra jet, and the gauge jets form a group G_J. [10] Evaluation at x is a homomorphism from\nG_J to G, and a global gauge transformation g ∈ G gives a constant jet whose value at x is g. [11]\nIn the same way a Lie algebra jet has a value in 𝔤, and c ∈ 𝔤 gives a constant jet with value\nc. [12]\n\nWhen a gauge field transforms, the right Maurer–Cartan form ω_μ = (∂_μ U) U⁻¹ supplies the\ninhomogeneous term. Its cocycle law describes how that term combines under successive gauge\ntransformations. [13] Its structure equation ∂_μ ω_ν − ∂_ν ω_μ = [ω_μ, ω_ν] says that a\npure-gauge field has vanishing field strength. [14]\n\nOn four-dimensional spacetime, taking the Taylor series at x defines a group homomorphism J\nfrom the smooth gauge transformations, as smooth maps from spacetime to G, to G_J. The jet J(U) has\nvalue U(x) at x and Maurer–Cartan form ω_μ(J(U)) = J((∂_μ U) U⁻¹). [29]\n\nEach component A_μ of a smooth gauge potential gives a Lie algebra jet J(A_μ). Transforming\nthe potential by U and then taking its jet gives the same result as transforming the jet by\nJ(U): J(A_μ) ↦ J(U) J(A_μ) J(U)⁻¹ − ω_μ(J(U)). [30]\n\nEvery formal complex Taylor series is the Taylor series at x of a smooth complex-valued function\non spacetime, by Borel's theorem. [TODO] For U(1) and SU(n), taking Taylor series identifies the\nsmooth local gauge transformations, modulo agreement of all derivatives at x, with the gauge\njets. [TODO] Progress on this identification is tracked in a GitHub issue {6}.\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1] Its elements act on\nℂ³ ⊕ ℂ² ⊕ ℂ by the block-diagonal matrices diag(g₃, g₂, u), which form a global gauge group. [28]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [32][33] Its\ngauge field takes values in the Lie algebra of that group. [22][32] Matter fields carry a\ngauge-covariant derivative with a definite transformation law. [TODO] The gauge field has a\nYang–Mills curvature. [TODO] That curvature transforms covariantly under gauge transformations.\n[TODO] The Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field\ndetermines parallel transport along paths and holonomy around loops. [TODO] Progress on this API\nis tracked in a GitHub issue {5}."
             }
           ]
         }
@@ -531,36 +531,57 @@
         },
         {
           "index": 21,
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.TrivialBundle",
-              "fullName": "GlobalGaugeGroup.TrivialBundle",
-              "kind": "abbrev",
-              "line": 78,
-              "doc": "The trivial principal `G`-bundle `SpaceTime d × G` over spacetime, whose fiber over each point is a copy of the global gauge group `G`.",
-              "signature": "abbrev TrivialBundle (G : GlobalGaugeGroup κ) (d : ℕ) : SpaceTime d → Type"
+              "text": "GlobalGaugeGroup.contDiff_val",
+              "fullName": "GlobalGaugeGroup.contDiff_val",
+              "kind": "lemma",
+              "line": 93,
+              "doc": "A smooth local gauge transformation `U : SpaceTime d → G.toSubgroup` is smooth as a matrix-valued map into `Matrix κ κ ℂ`.",
+              "signature": "lemma contDiff_val\n    (U : C^∞⟮𝓘(ℝ, SpaceTime d), SpaceTime d; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯) :\n    ContDiff ℝ ∞ fun x => ((U x).1 : Matrix κ κ ℂ)"
+            },
+            {
+              "text": "GlobalGaugeGroup.contDiff_gaugePotential_val",
+              "fullName": "GlobalGaugeGroup.contDiff_gaugePotential_val",
+              "kind": "lemma",
+              "line": 161,
+              "doc": "A smooth geometric gauge potential on `SpaceTime d` valued in the Lie algebra of `G` is jointly smooth in `(x, v)` as a map into `Matrix κ κ ℂ`.",
+              "signature": "lemma contDiff_gaugePotential_val {G : GlobalGaugeGroup κ} {d : ℕ}\n    (A : GaugeTheory.GaugePotential 𝓘(ℝ, SpaceTime d) 𝓘(ℝ, ClosedSubgroupLieAlgebra G)\n      (SpaceTime d) G.toSubgroup) :\n    ContDiff ℝ ∞ fun p : SpaceTime d × SpaceTim…"
             }
           ],
           "exists": true
         },
         {
           "index": 22,
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.TrivialConnection"
+              "text": "GaugeTheory.GaugePotential"
             },
             {
-              "text": "GlobalGaugeGroup.GaugePotential"
-            },
-            {
-              "text": "GlobalGaugeGroup.TrivialConnection.potentialEquiv",
-              "fullName": "GlobalGaugeGroup.TrivialConnection.potentialEquiv",
+              "text": "GaugeTheory.PrincipalConnection.trivialPotential",
+              "fullName": "GaugeTheory.PrincipalConnection.trivialPotential",
               "kind": "def",
-              "line": 160,
-              "doc": "Smooth connections on the trivial bundle correspond to smooth spacetime potentials.",
-              "signature": "noncomputable def TrivialConnection.potentialEquiv :\n    G.TrivialConnection d ≃ G.GaugePotential d where"
+              "line": 184,
+              "doc": "Restrict a principal connection on `Bundle.Trivial B G` to the canonical identity section `b ↦ (b, 1)` to obtain a smooth gauge potential on `B`.",
+              "signature": "noncomputable def PrincipalConnection.trivialPotential\n    (c : PrincipalConnection IB IG G (Bundle.Trivial B G)) :\n    GaugePotential IB IG B G where"
+            },
+            {
+              "text": "GaugeTheory.GaugePotential.toPrincipalConnection",
+              "fullName": "GaugeTheory.GaugePotential.toPrincipalConnection",
+              "kind": "def",
+              "line": 217,
+              "doc": "Reconstruct a principal connection on `Bundle.Trivial B G` from a smooth gauge potential `A` on `B` via `ω_{(b, g)}(v, w) = Ad_{g⁻¹}(A_b v) + θ_L(g)(w)`.",
+              "signature": "noncomputable def GaugePotential.toPrincipalConnection (A : GaugePotential IB IG B G) :\n    PrincipalConnection IB IG G (Bundle.Trivial B G) where"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.trivialPotentialEquiv",
+              "fullName": "GaugeTheory.PrincipalConnection.trivialPotentialEquiv",
+              "kind": "def",
+              "line": 325,
+              "doc": "Equivalence between smooth principal connections on `Bundle.Trivial B G` and smooth `GroupLieAlgebra IG G`-valued one-forms on `B`.",
+              "signature": "noncomputable def PrincipalConnection.trivialPotentialEquiv :\n    PrincipalConnection IB IG G (Bundle.Trivial B G) ≃ GaugePotential IB IG B G where"
             }
           ],
           "exists": true
@@ -593,28 +614,28 @@
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.TrivialConnection.smul_form",
-              "fullName": "GlobalGaugeGroup.TrivialConnection.smul_form",
+              "text": "GlobalGaugeGroup.rightMaurerCartan_val",
+              "fullName": "GlobalGaugeGroup.rightMaurerCartan_val",
               "kind": "lemma",
-              "line": 213,
-              "doc": "Evaluating the transformed connection on the image velocity recovers the original form. This characterizes inverse pullback on the whole bundle, not only on the identity section.",
-              "signature": "lemma TrivialConnection.smul_form (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) (z : TotalSpace G.toSubgroup (G.TrivialBundle d))\n    (v : SpaceTime d) (X : G.lieAlgebra) :\n    (U • c).form (G.toGaugeTransform d U z)…"
+              "line": 101,
+              "doc": "The pullback right Maurer–Cartan form `U^* θ_R` of a smooth local gauge transformation `U : SpaceTime d → G.toSubgroup` equals the matrix right logarithmic derivative `(∂_v U)(x) U(x)⁻¹`.",
+              "signature": "lemma rightMaurerCartan_val\n    (U : C^∞⟮𝓘(ℝ, SpaceTime d), SpaceTime d; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯)\n    (x v : SpaceTime d) :\n    lieMatrix G (GroupLieAlgebra.rightMaurerCartan 𝓘(ℝ, ClosedSubgroupLieAlgebra G) (U x…"
             },
             {
-              "text": "GlobalGaugeGroup.TrivialConnection.potential_smul",
-              "fullName": "GlobalGaugeGroup.TrivialConnection.potential_smul",
+              "text": "GlobalGaugeGroup.groupLieAlgebra_adjoint_val",
+              "fullName": "GlobalGaugeGroup.groupLieAlgebra_adjoint_val",
               "kind": "lemma",
-              "line": 226,
-              "doc": "Restriction to the identity section is equivariant with respect to the gauge action.",
-              "signature": "lemma TrivialConnection.potential_smul (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) :\n    (U • c).potential = U • c.potential"
+              "line": 144,
+              "doc": "The Lie-group adjoint action `GroupLieAlgebra.adjoint` on `G.toSubgroup` agrees with matrix conjugation `G.adjoint`.",
+              "signature": "lemma groupLieAlgebra_adjoint_val {G : GlobalGaugeGroup κ} (g : G.toSubgroup)\n    (X : GroupLieAlgebra 𝓘(ℝ, ClosedSubgroupLieAlgebra G) G.toSubgroup) :\n    lieMatrix G (GroupLieAlgebra.adjoint 𝓘(ℝ, ClosedSubgroupLieAlgebra G) g X) =\n    …"
             },
             {
-              "text": "GlobalGaugeGroup.GaugePotential.smul_form",
-              "fullName": "GlobalGaugeGroup.GaugePotential.smul_form",
+              "text": "GlobalGaugeGroup.gaugePotential_smul_form_val",
+              "fullName": "GlobalGaugeGroup.gaugePotential_smul_form_val",
               "kind": "lemma",
-              "line": 232,
-              "doc": "In the canonical section a smooth gauge transformation acts by `Ad(U) A - (dU) U⁻¹`.",
-              "signature": "lemma GaugePotential.smul_form (U : G.smoothLocalGaugeTransforms d) (A : G.GaugePotential d)\n    (x v : SpaceTime d) :\n    (U • A).form x v = G.adjoint (U.1 x) (A.form x v) - R[U] x v"
+              "line": 182,
+              "doc": "Matrix form of the active gauge transformation law `A ↦ Ad_U A − U^* θ_R`: `((U • A).form x v) = U(x) A(x, v) U(x)⁻¹ − (∂_v U)(x) U(x)⁻¹`.",
+              "signature": "lemma gaugePotential_smul_form_val\n    (U : C^∞⟮𝓘(ℝ, SpaceTime d), SpaceTime d; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯)\n    (A : GaugeTheory.GaugePotential 𝓘(ℝ, SpaceTime d) 𝓘(ℝ, ClosedSubgroupLieAlgebra G)\n      (SpaceTime d)…"
             }
           ],
           "exists": true
@@ -624,12 +645,12 @@
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form",
-              "fullName": "GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form",
+              "text": "GlobalGaugeGroup.isHermitian_neg_I_smul_gaugePotential_val",
+              "fullName": "GlobalGaugeGroup.isHermitian_neg_I_smul_gaugePotential_val",
               "kind": "lemma",
-              "line": 253,
+              "line": 209,
               "doc": "For a unitary gauge group the physics potential `a = −i A` is Hermitian, since `A` takes values in the anti-Hermitian generators.",
-              "signature": "lemma GaugePotential.isHermitian_neg_I_smul_form\n    (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1) (A : G.GaugePotential d)\n    (x v : SpaceTime d) : ((-Complex.I) • (A.form x v : Matrix κ κ ℂ)).IsHermitian"
+              "signature": "lemma isHermitian_neg_I_smul_gaugePotential_val\n    (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    (A : GaugeTheory.GaugePotential 𝓘(ℝ, SpaceTime d) 𝓘(ℝ, ClosedSubgroupLieAlgebra G)\n      (SpaceTime d) G.toSubgroup) (x v …"
             }
           ],
           "exists": true
@@ -639,12 +660,12 @@
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form",
-              "fullName": "GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form",
+              "text": "GlobalGaugeGroup.neg_I_smul_gaugePotential_smul_form_val",
+              "fullName": "GlobalGaugeGroup.neg_I_smul_gaugePotential_smul_form_val",
               "kind": "lemma",
-              "line": 243,
-              "doc": "In the physics convention `a = −i A`, the additive shift is `+i (dU) U⁻¹`. The identity holds in the ambient matrices; `a` is Hermitian when the gauge group is unitary (`GaugePotential.isHermitian_neg_I_smul_form`).",
-              "signature": "lemma GaugePotential.neg_I_smul_smul_form (U : G.smoothLocalGaugeTransforms d)\n    (A : G.GaugePotential d) (x v : SpaceTime d) :\n    (-Complex.I) • ((U • A).form x v : Matrix κ κ ℂ) =\n      ((U.1 x).1 : Matrix κ κ ℂ) * ((-Complex.I) • (A.…"
+              "line": 195,
+              "doc": "In the physics convention `a = −i A`, the additive shift is `+i (∂U) U⁻¹`. The identity holds in the ambient matrices; `a` is Hermitian when the gauge group is unitary (`isHermitian_neg_I_smul_gaugePotential_val`).",
+              "signature": "lemma neg_I_smul_gaugePotential_smul_form_val\n    (U : C^∞⟮𝓘(ℝ, SpaceTime d), SpaceTime d; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯)\n    (A : GaugeTheory.GaugePotential 𝓘(ℝ, SpaceTime d) 𝓘(ℝ, ClosedSubgroupLieAlgebra G)\n      (S…"
             }
           ],
           "exists": true
@@ -719,25 +740,25 @@
               "text": "GlobalGaugeGroup.gaugeJetAt",
               "fullName": "GlobalGaugeGroup.gaugeJetAt",
               "kind": "def",
-              "line": 105,
-              "doc": "The jet at a spacetime point of a smooth local gauge transformation, as a homomorphism from smooth local gauge transformations to the jet gauge group.",
-              "signature": "noncomputable def gaugeJetAt (x₀ : SpaceTime) :\n    G.smoothLocalGaugeTransforms 3 →* G.gaugeJetGroup where"
+              "line": 116,
+              "doc": "The jet at a spacetime point of a smooth local gauge map, as a group homomorphism into the jet gauge group.",
+              "signature": "noncomputable def gaugeJetAt (x₀ : SpaceTime) :\n    C^∞⟮𝓘(ℝ, SpaceTime), SpaceTime; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯ →*\n      G.gaugeJetGroup where"
             },
             {
               "text": "GlobalGaugeGroup.evalGaugeJet_gaugeJetAt",
               "fullName": "GlobalGaugeGroup.evalGaugeJet_gaugeJetAt",
               "kind": "lemma",
-              "line": 139,
+              "line": 166,
               "doc": "Evaluating the jet of a smooth local gauge transformation at the base point recovers its value at that point.",
-              "signature": "lemma evalGaugeJet_gaugeJetAt (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3) :\n    G.evalGaugeJet (G.gaugeJetAt x₀ U) = U.1 x₀"
+              "signature": "lemma evalGaugeJet_gaugeJetAt (x₀ : SpaceTime)\n    (U : C^∞⟮𝓘(ℝ, SpaceTime), SpaceTime; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯) :\n    G.evalGaugeJet (G.gaugeJetAt x₀ U) = U x₀"
             },
             {
               "text": "GlobalGaugeGroup.maurerCartan_gaugeJetAt",
               "fullName": "GlobalGaugeGroup.maurerCartan_gaugeJetAt",
               "kind": "lemma",
-              "line": 145,
-              "doc": "The Maurer–Cartan form of the jet of a smooth local gauge transformation is the Taylor series of its right logarithmic derivative.",
-              "signature": "lemma maurerCartan_gaugeJetAt (x₀ : SpaceTime) (U : G.smoothLocalGaugeTransforms 3)\n    (μ : Fin 1 ⊕ Fin 3) :\n    (G.maurerCartan (G.gaugeJetAt x₀ U) μ : Matrix κ κ SpaceTimeAlgebra) =\n      taylorSeriesMatrix x₀ fun x =>\n        (rightLog…"
+              "line": 173,
+              "doc": "The Maurer–Cartan form of the jet of a smooth local gauge transformation is the Taylor series of its pullback right Maurer–Cartan form.",
+              "signature": "lemma maurerCartan_gaugeJetAt (x₀ : SpaceTime)\n    (U : C^∞⟮𝓘(ℝ, SpaceTime), SpaceTime; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯)\n    (μ : Fin 1 ⊕ Fin 3) :\n    (G.maurerCartan (G.gaugeJetAt x₀ U) μ : Matrix κ κ SpaceTimeAlgebra) =…"
             }
           ],
           "exists": true
@@ -747,44 +768,20 @@
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
           "declarations": [
             {
-              "text": "GlobalGaugeGroup.GaugePotential.jetAt",
-              "fullName": "GlobalGaugeGroup.GaugePotential.jetAt",
+              "text": "GlobalGaugeGroup.potentialJetAt",
+              "fullName": "GlobalGaugeGroup.potentialJetAt",
               "kind": "def",
-              "line": 172,
-              "doc": "The Lie algebra jet at a spacetime point of a smooth gauge potential in a coordinate direction, obtained by taking the entrywise Taylor series of its component.",
-              "signature": "noncomputable def GaugePotential.jetAt (A : G.GaugePotential 3) (x₀ : SpaceTime)\n    (μ : Fin 1 ⊕ Fin 3) : G.jetLieSubalgebra"
+              "line": 203,
+              "doc": "The Lie algebra jet at a spacetime point of a smooth geometric gauge potential in a coordinate direction, obtained by taking the entrywise Taylor series of its component.",
+              "signature": "noncomputable def potentialJetAt (x₀ : SpaceTime)\n    (A : GaugeTheory.GaugePotential 𝓘(ℝ, SpaceTime) 𝓘(ℝ, ClosedSubgroupLieAlgebra G)\n      SpaceTime G.toSubgroup) (μ : Fin 1 ⊕ Fin 3) : G.jetLieSubalgebra"
             },
             {
-              "text": "GlobalGaugeGroup.GaugePotential.jetAt_smul",
-              "fullName": "GlobalGaugeGroup.GaugePotential.jetAt_smul",
+              "text": "GlobalGaugeGroup.potentialJetAt_smul",
+              "fullName": "GlobalGaugeGroup.potentialJetAt_smul",
               "kind": "lemma",
-              "line": 201,
+              "line": 239,
               "doc": "Taking the jet at a spacetime point intertwines the geometric gauge action on potentials with the adjoint action and Maurer–Cartan shift on Lie algebra jets.",
-              "signature": "lemma GaugePotential.jetAt_smul (U : G.smoothLocalGaugeTransforms 3) (A : G.GaugePotential 3)\n    (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (U • A).jetAt x₀ μ =\n      G.adjointJ (G.gaugeJetAt x₀ U) (A.jetAt x₀ μ) -\n        G.maurerCartan …"
-            },
-            {
-              "text": "GlobalGaugeGroup.GaugePotential.neg_I_smul_jetAt_smul",
-              "fullName": "GlobalGaugeGroup.GaugePotential.neg_I_smul_jetAt_smul",
-              "kind": "lemma",
-              "line": 223,
-              "doc": "In the physics convention `a = −i A`, taking the jet intertwines the gauge action with `J(U) a_μ J(U)⁻¹ + i ω_μ(J(U))`.",
-              "signature": "lemma GaugePotential.neg_I_smul_jetAt_smul (U : G.smoothLocalGaugeTransforms 3)\n    (A : G.GaugePotential 3) (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (-Complex.I) • ((U • A).jetAt x₀ μ : Matrix κ κ SpaceTimeAlgebra) =\n      ((G.gaugeJetA…"
-            },
-            {
-              "text": "GlobalGaugeGroup.TrivialConnection.jetAt",
-              "fullName": "GlobalGaugeGroup.TrivialConnection.jetAt",
-              "kind": "def",
-              "line": 235,
-              "doc": "The Lie algebra jet at a spacetime point of a smooth trivial-bundle connection in a coordinate direction, defined via its potential on the identity section.",
-              "signature": "noncomputable def TrivialConnection.jetAt (c : G.TrivialConnection 3) (x₀ : SpaceTime)\n    (μ : Fin 1 ⊕ Fin 3) : G.jetLieSubalgebra"
-            },
-            {
-              "text": "GlobalGaugeGroup.TrivialConnection.jetAt_smul",
-              "fullName": "GlobalGaugeGroup.TrivialConnection.jetAt_smul",
-              "kind": "lemma",
-              "line": 241,
-              "doc": "Taking the jet at a spacetime point intertwines the gauge action on trivial-bundle connections with the adjoint action and Maurer–Cartan shift on Lie algebra jets.",
-              "signature": "lemma TrivialConnection.jetAt_smul (U : G.smoothLocalGaugeTransforms 3)\n    (c : G.TrivialConnection 3) (x₀ : SpaceTime) (μ : Fin 1 ⊕ Fin 3) :\n    (U • c).jetAt x₀ μ =\n      G.adjointJ (G.gaugeJetAt x₀ U) (c.jetAt x₀ μ) -\n        G.maurerC…"
+              "signature": "lemma potentialJetAt_smul (x₀ : SpaceTime)\n    (U : C^∞⟮𝓘(ℝ, SpaceTime), SpaceTime; 𝓘(ℝ, ClosedSubgroupLieAlgebra G), G.toSubgroup⟯)\n    (A : GaugeTheory.GaugePotential 𝓘(ℝ, SpaceTime) 𝓘(ℝ, ClosedSubgroupLieAlgebra G)\n      SpaceTime G…"
             }
           ],
           "exists": true
@@ -976,6 +973,115 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 38,
+          "file": "PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/MatrixClosedSubgroup.lean",
+          "declarations": [
+            {
+              "text": "Matrix.ClosedSubgroupLieAlgebra",
+              "fullName": "Matrix.ClosedSubgroupLieAlgebra",
+              "kind": "def",
+              "line": 107,
+              "doc": "The Lie algebra of a closed subgroup `H` of `GL(κ, ℂ)`, as a type synonym of `H.linearLieAlgebra` carrying a single canonical real normed-space structure (induced by the `ℓ^∞` operator norm on `Matrix κ κ ℂ`), to serve as the model space of `H.toSubgroup` without any topology diamond.",
+              "signature": "def ClosedSubgroupLieAlgebra (H : ClosedSubgroup (GeneralLinearGroup κ ℂ)) : Type _"
+            },
+            {
+              "text": "Matrix.ClosedSubgroup.instLieGroup",
+              "fullName": "Matrix.ClosedSubgroup.instLieGroup",
+              "kind": "instance",
+              "line": 626,
+              "doc": "**Matrix Closed Subgroup Theorem (Cartan's theorem):** every closed subgroup `H` of `GL(κ, ℂ)` is a real analytic Lie group modelled on `𝓘(ℝ, ClosedSubgroupLieAlgebra H)`.",
+              "signature": "instance instLieGroup (H : ClosedSubgroup (GeneralLinearGroup κ ℂ)) :\n    LieGroup 𝓘(ℝ, ClosedSubgroupLieAlgebra H) ω H.toSubgroup where"
+            },
+            {
+              "text": "Matrix.ClosedSubgroup.contMDiff_iff_entries",
+              "fullName": "Matrix.ClosedSubgroup.contMDiff_iff_entries",
+              "kind": "lemma",
+              "line": 618,
+              "doc": "Globally, a map into `H.toSubgroup` is `C^r` if and only if every matrix entry is `C^r`.",
+              "signature": "lemma contMDiff_iff_entries {f : M → H.toSubgroup} :\n    ContMDiff IM 𝓘(ℝ, ClosedSubgroupLieAlgebra H) r f ↔\n      ∀ i j, ContMDiff IM 𝓘(ℝ, ℂ) r (fun x => ((f x).1 : Matrix κ κ ℂ) i j)"
+            },
+            {
+              "text": "Matrix.ClosedSubgroup.lieMatrix",
+              "fullName": "Matrix.ClosedSubgroup.lieMatrix",
+              "kind": "def",
+              "line": 654,
+              "doc": "The matrix representing a tangent vector at the identity of a closed matrix subgroup.",
+              "signature": "def lieMatrix (H : ClosedSubgroup (GeneralLinearGroup κ ℂ)) :\n    GroupLieAlgebra 𝓘(ℝ, ClosedSubgroupLieAlgebra H) H.toSubgroup →L[ℝ] Matrix κ κ ℂ"
+            },
+            {
+              "text": "Matrix.ClosedSubgroup.lieMatrix_mem",
+              "fullName": "Matrix.ClosedSubgroup.lieMatrix_mem",
+              "kind": "lemma",
+              "line": 659,
+              "doc": "The matrix of a tangent vector at the identity belongs to the exponential Lie algebra.",
+              "signature": "lemma lieMatrix_mem (H : ClosedSubgroup (GeneralLinearGroup κ ℂ))\n    (X : GroupLieAlgebra 𝓘(ℝ, ClosedSubgroupLieAlgebra H) H.toSubgroup) :\n    lieMatrix H X ∈ H.linearLieAlgebra"
+            },
+            {
+              "text": "Matrix.ClosedSubgroup.mfderiv_coe_one",
+              "fullName": "Matrix.ClosedSubgroup.mfderiv_coe_one",
+              "kind": "lemma",
+              "line": 665,
+              "doc": "The derivative of the matrix inclusion at the identity is `lieMatrix H`.",
+              "signature": "lemma mfderiv_coe_one (H : ClosedSubgroup (GeneralLinearGroup κ ℂ))\n    (X : GroupLieAlgebra 𝓘(ℝ, ClosedSubgroupLieAlgebra H) H.toSubgroup) :\n    mfderiv 𝓘(ℝ, ClosedSubgroupLieAlgebra H) (ambientModelWithCorners κ)\n        (fun g : H.toS…"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 39,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean",
+          "declarations": [
+            {
+              "text": "GaugeTheory.smoothGaugeTransforms.trivialEquiv",
+              "fullName": "GaugeTheory.smoothGaugeTransforms.trivialEquiv",
+              "kind": "def",
+              "line": 117,
+              "doc": "The group isomorphism between smooth gauge transformations of the trivial principal bundle `Bundle.Trivial B G` and smooth maps `C^∞⟮IB, B; IG, G⟯` under pointwise multiplication.",
+              "signature": "noncomputable def smoothGaugeTransforms.trivialEquiv :\n    smoothGaugeTransforms IB IG G (Bundle.Trivial B G) ≃* C^∞⟮IB, B; IG, G⟯ where"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 40,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean",
+          "declarations": [
+            {
+              "text": "GaugeTheory.GaugePotential.instMulActionSmoothMap",
+              "fullName": "GaugeTheory.GaugePotential.instMulActionSmoothMap",
+              "kind": "instance",
+              "line": 355,
+              "doc": "The active gauge action of `C^∞⟮IB, B; IG, G⟯` on smooth gauge potentials is a group action.",
+              "signature": "noncomputable instance GaugePotential.instMulActionSmoothMap :\n    MulAction C^∞⟮IB, B; IG, G⟯ (GaugePotential IB IG B G) where"
+            },
+            {
+              "text": "GaugeTheory.GaugePotential.smul_form",
+              "fullName": "GaugeTheory.GaugePotential.smul_form",
+              "kind": "lemma",
+              "line": 397,
+              "doc": "**Explicit active gauge transformation law on potentials:** `(U • A)_b(v) = Ad_{U b}(A_b v) - θ_R(U b)(dU_b v)`.",
+              "signature": "lemma GaugePotential.smul_form (U : C^∞⟮IB, B; IG, G⟯) (A : GaugePotential IB IG B G)\n    (b : B) (v : TangentSpace IB b) :\n    (U • A).form b v =\n      adjoint IG (U b) (A.form b v) -\n        rightMaurerCartan IG (U b) (mfderiv IB IG U b …"
+            },
+            {
+              "text": "GaugeTheory.PrincipalConnection.trivialPotential_smul",
+              "fullName": "GaugeTheory.PrincipalConnection.trivialPotential_smul",
+              "kind": "lemma",
+              "line": 373,
+              "doc": "**Commuting gauge-action square:** restricting to the identity section intertwines the geometric gauge action on principal connections with the local action of smooth maps on potentials.",
+              "signature": "lemma PrincipalConnection.trivialPotential_smul\n    (f : smoothGaugeTransforms IB IG G (Bundle.Trivial B G))\n    (c : PrincipalConnection IB IG G (Bundle.Trivial B G)) :\n    (f • c).trivialPotential = smoothGaugeTransforms.trivialEquiv f •…"
+            },
+            {
+              "text": "GaugeTheory.GaugePotential.toPrincipalConnection_smul",
+              "fullName": "GaugeTheory.GaugePotential.toPrincipalConnection_smul",
+              "kind": "lemma",
+              "line": 385,
+              "doc": "Reconstructing a connection from a gauge-transformed potential equals transforming the reconstructed connection by the corresponding smooth gauge transformation.",
+              "signature": "lemma GaugePotential.toPrincipalConnection_smul\n    (U : C^∞⟮IB, B; IG, G⟯) (A : GaugePotential IB IG B G) :\n    (U • A).toPrincipalConnection =\n      smoothGaugeTransforms.trivialEquiv.symm U • A.toPrincipalConnection"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -1049,7 +1155,14 @@
         {
           "done": true,
           "citations": [
-            21
+            23
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            39
           ],
           "alpha": true
         },
@@ -1063,7 +1176,14 @@
         {
           "done": true,
           "citations": [
-            23
+            40
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            21
           ],
           "alpha": true
         },
@@ -1135,6 +1255,13 @@
           "done": true,
           "citations": [
             15
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            38
           ],
           "alpha": true
         },
@@ -1269,13 +1396,19 @@
           "alpha": true
         },
         {
-          "done": false,
-          "citations": [],
+          "done": true,
+          "citations": [
+            32,
+            33
+          ],
           "alpha": true
         },
         {
-          "done": false,
-          "citations": [],
+          "done": true,
+          "citations": [
+            22,
+            32
+          ],
           "alpha": true
         },
         {
@@ -2196,7 +2329,7 @@
               "text": "DampedHarmonicOscillator",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator",
               "kind": "structure",
-              "line": 134,
+              "line": 136,
               "doc": "The classical damped harmonic oscillator is specified by a mass `m`, a spring constant `k`, and a damping coefficient `γ`.",
               "signature": "structure DampedHarmonicOscillator extends HarmonicOscillator where\n  γ : ℝ\n  γ_nonneg : 0 ≤ γ"
             }
@@ -2211,7 +2344,7 @@
               "text": "EquationOfMotion",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.EquationOfMotion",
               "kind": "def",
-              "line": 159,
+              "line": 161,
               "doc": "The equation of motion for the damped harmonic oscillator: `m ẍ + γ ẋ + k x = 0`.",
               "signature": "noncomputable def EquationOfMotion (xₜ : Time → EuclideanSpace ℝ (Fin 1)) : Prop"
             }
@@ -2226,7 +2359,7 @@
               "text": "force",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.force",
               "kind": "def",
-              "line": 261,
+              "line": 293,
               "doc": "The force of the damped harmonic oscillator at a given position and time.",
               "signature": "noncomputable def force (S : DampedHarmonicOscillator)\n    (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (t : Time) :\n    EuclideanSpace ℝ (Fin 1)"
             },
@@ -2234,7 +2367,7 @@
               "text": "equationOfMotion_iff_newtons_2nd_law",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.equationOfMotion_iff_newtons_2nd_law",
               "kind": "lemma",
-              "line": 273,
+              "line": 305,
               "doc": null,
               "signature": "lemma equationOfMotion_iff_newtons_2nd_law (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :\n    S.EquationOfMotion xₜ ↔\n    (∀ t : Time, S.m • ∂ₜ (∂ₜ xₜ) t = force S xₜ t)"
             }
@@ -2249,7 +2382,7 @@
               "text": "energy_dissipation_rate",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_dissipation_rate",
               "kind": "lemma",
-              "line": 189,
+              "line": 191,
               "doc": "Along a smooth solution of the damped equation of motion, the derivative of the mechanical energy is `-γ ‖ẋ‖^2`.",
               "signature": "lemma energy_dissipation_rate (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (t : Time)\n    (h1 : S.EquationOfMotion xₜ)\n    (hx : ContDiff ℝ ∞ xₜ) :\n    ∂ₜ (S.energy xₜ) t = - S.γ * ⟪∂ₜ xₜ t, ∂ₜ xₜ t⟫_ℝ"
             },
@@ -2257,7 +2390,7 @@
               "text": "energy_not_conserved",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_not_conserved",
               "kind": "lemma",
-              "line": 200,
+              "line": 202,
               "doc": "If `0 < γ` and the velocity is nonzero at a time, the mechanical energy is strictly decreasing at that time.",
               "signature": "lemma energy_not_conserved (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (t : Time)\n    (h1 : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) (hdx : ∂ₜ xₜ t ≠ 0) (hγ : 0 < S.γ) :\n    ∂ₜ (S.energy xₜ) t < 0"
             },
@@ -2265,7 +2398,7 @@
               "text": "energy_balance",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_balance",
               "kind": "lemma",
-              "line": 208,
+              "line": 210,
               "doc": "The mechanical energy change between two times equals the work done by damping. The interval integral is oriented, so the identity holds in either time order.",
               "signature": "lemma energy_balance (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hEOM : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) (a b : ℝ) :\n    S.energy xₜ ⟨b⟩ - S.energy xₜ ⟨a⟩ =\n      -S.γ * ∫ t in a..b, ‖∂ₜ xₜ ⟨t⟩‖ ^ 2"
             },
@@ -2273,7 +2406,7 @@
               "text": "energy_antitone",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_antitone",
               "kind": "lemma",
-              "line": 225,
+              "line": 227,
               "doc": "Mechanical energy is nonincreasing along every smooth solution, including zero damping.",
               "signature": "lemma energy_antitone (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hEOM : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) :\n    Antitone (fun t : ℝ => S.energy xₜ ⟨t⟩)"
             },
@@ -2281,7 +2414,7 @@
               "text": "energy_le_initial",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.energy_le_initial",
               "kind": "lemma",
-              "line": 238,
+              "line": 270,
               "doc": "At nonnegative times the mechanical energy is bounded by its initial value.",
               "signature": "lemma energy_le_initial (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hEOM : S.EquationOfMotion xₜ) (hx : ContDiff ℝ ∞ xₜ) (t : Time) (ht : 0 ≤ t.val) :\n    S.energy xₜ t ≤ S.energy xₜ 0"
             }
@@ -2296,7 +2429,7 @@
               "text": "discriminant",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.discriminant",
               "kind": "def",
-              "line": 299,
+              "line": 331,
               "doc": "The discriminant that determines the damping regime.",
               "signature": "noncomputable def discriminant : ℝ"
             },
@@ -2304,7 +2437,7 @@
               "text": "decayRate",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.decayRate",
               "kind": "def",
-              "line": 302,
+              "line": 334,
               "doc": "The exponential decay rate `γ / (2 * m)`.",
               "signature": "noncomputable def decayRate : ℝ"
             },
@@ -2312,7 +2445,7 @@
               "text": "IsUnderdamped",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.IsUnderdamped",
               "kind": "def",
-              "line": 305,
+              "line": 337,
               "doc": "The system is underdamped when γ² < 4mk.",
               "signature": "def IsUnderdamped : Prop"
             },
@@ -2320,7 +2453,7 @@
               "text": "IsCriticallyDamped",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.IsCriticallyDamped",
               "kind": "def",
-              "line": 308,
+              "line": 340,
               "doc": "The system is critically damped when γ² = 4mk.",
               "signature": "def IsCriticallyDamped : Prop"
             },
@@ -2328,7 +2461,7 @@
               "text": "IsOverdamped",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.IsOverdamped",
               "kind": "def",
-              "line": 311,
+              "line": 343,
               "doc": "The system is overdamped when 4mk < γ².",
               "signature": "def IsOverdamped : Prop"
             },
@@ -2336,7 +2469,7 @@
               "text": "angularFrequency",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.angularFrequency",
               "kind": "def",
-              "line": 326,
+              "line": 358,
               "doc": "The real frequency selected by the damping regime.",
               "signature": "noncomputable def angularFrequency : ℝ"
             }
@@ -2351,7 +2484,7 @@
               "text": "toUndamped",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.toUndamped",
               "kind": "def",
-              "line": 592,
+              "line": 624,
               "doc": "Convert a damped oscillator to its underlying undamped oscillator when `γ = 0`.",
               "signature": "def toUndamped (S : DampedHarmonicOscillator) (_hS : S.IsUndamped) :\n    HarmonicOscillator"
             },
@@ -2359,7 +2492,7 @@
               "text": "toUndamped_equationOfMotion",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.toUndamped_equationOfMotion",
               "kind": "lemma",
-              "line": 598,
+              "line": 630,
               "doc": "When `γ = 0`, the damped equation of motion is equivalent to the equation of motion for the corresponding undamped harmonic oscillator.",
               "signature": "lemma toUndamped_equationOfMotion (S : DampedHarmonicOscillator) (hS : S.IsUndamped)\n    (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    S.EquationOfMotion xₜ ↔ (S.toUndamped hS).EquationOfMotion xₜ"
             }
@@ -2449,7 +2582,7 @@
               "text": "lagrangian",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.lagrangian",
               "kind": "def",
-              "line": 637,
+              "line": 669,
               "doc": "The Caldirola–Kanai lagrangian of the damped harmonic oscillator. It is the lagrangian of the underlying undamped harmonic oscillator multiplied by the time-dependent factor `exp (γ/m * t)`.",
               "signature": "noncomputable def lagrangian (t : Time) (x v : EuclideanSpace ℝ (Fin 1)) : ℝ"
             }
@@ -2464,7 +2597,7 @@
               "text": "gradLagrangian",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.gradLagrangian",
               "kind": "def",
-              "line": 728,
+              "line": 760,
               "doc": "The variational gradient of the action of the damped harmonic oscillator.",
               "signature": "noncomputable def gradLagrangian (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :\n    Time → EuclideanSpace ℝ (Fin 1)"
             },
@@ -2472,7 +2605,7 @@
               "text": "gradLagrangian_eq_force",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.gradLagrangian_eq_force",
               "kind": "lemma",
-              "line": 761,
+              "line": 793,
               "doc": "The variational gradient of the Caldirola–Kanai action is the exponential factor times the difference of the force and mass times acceleration appearing in Newton's second law.",
               "signature": "lemma gradLagrangian_eq_force (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :\n    S.gradLagrangian xₜ = fun t : Time =>\n      exp (S.γ / S.m * t) • (force S xₜ t - S.m • ∂ₜ (∂ₜ xₜ) t)"
             },
@@ -2480,7 +2613,7 @@
               "text": "equationOfMotion_iff_gradLagrangian_zero",
               "fullName": "ClassicalMechanics.DampedHarmonicOscillator.equationOfMotion_iff_gradLagrangian_zero",
               "kind": "lemma",
-              "line": 788,
+              "line": 820,
               "doc": null,
               "signature": "lemma equationOfMotion_iff_gradLagrangian_zero (xₜ : Time → EuclideanSpace ℝ (Fin 1))\n    (hx : ContDiff ℝ ∞ xₜ) :\n    S.EquationOfMotion xₜ ↔ S.gradLagrangian xₜ = 0"
             }
@@ -4835,13 +4968,13 @@
       "file": "Physlib/ClassicalMechanics/Pendulum/API-map.md",
       "title": "Configuration space for pendulum",
       "alpha": true,
-      "abstract": "A pendulum is a mass swinging under gravity on a string or a rod. Its configuration is fixed by the\nangles it makes and, when the support can move, by the position of the support, so its configuration\nspace is naturally a product of circles and lines in the sense of the general configuration space of\na mechanical system. This map covers two pendulum problems: the sliding pendulum, whose\nconfiguration is the support position together with the string angle, and the simple pendulum,\nwhose configuration is a single angle taken modulo a full turn and whose dynamics are recorded in\nfull separately.",
+      "abstract": "A pendulum is a mass swinging under gravity on a string or a rod. Its configuration is fixed by the\nangles it makes and, when the support can move, by the position of the support, so its configuration\nspace is naturally a product of circles and lines in the sense of the general configuration space of\na mechanical system. A simple pendulum needs one angle, a sliding pendulum also needs the support\nposition, and a coplanar double pendulum needs two angles.",
       "abstractHeading": "Abstract (Alpha)",
       "content": [
         {
           "heading": "Content (Alpha)",
           "alpha": true,
-          "intro": "The configuration space {1} of the sliding pendulum {2} is given by two generalized coordinates: the\nhorizontal position of the support and the angle the string makes with the vertical. [1]\n\nThe configuration space of the simple pendulum {3} is a manifold. [2] It maps into physical space\n{4}, giving the position of the bob there. [3] A trajectory of the simple pendulum is a curve in its\nconfiguration space, and every lift of the angle to the real line describes one. [4] The Lagrangian\nof the simple pendulum is a function of the lifted angle and angular velocity, and along a\ndifferentiable lift it agrees with the constrained Lagrangian of the bob moving in physical space.\n[5][6]",
+          "intro": "The configuration space {1} of the sliding pendulum {2} is given by two generalized coordinates: the\nhorizontal position of the support and the angle the string makes with the vertical. [1]\n\nThe configuration space of the simple pendulum {3} is a manifold. [2] It maps into physical space\n{4}, giving the position of the bob there. [3] A trajectory of the simple pendulum is a curve in its\nconfiguration space, and every lift of the angle to the real line describes one. [4] The Lagrangian\nof the simple pendulum is a function of the lifted angle and angular velocity, and along a\ndifferentiable lift it agrees with the constrained Lagrangian of the bob moving in physical space.\n[5][6]\n\nThe coplanar double pendulum {2} has two fixed string lengths. Its configuration gives the\ntwo angles from the downward vertical, each modulo a full turn. The second bob's position is the sum\nof the two string displacements. [7] Each string keeps its length, and for nonzero lengths the\ntwo positions determine the configuration. [8]",
           "subsections": []
         }
       ],
@@ -4943,6 +5076,68 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 7,
+          "file": "Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean",
+          "declarations": [
+            {
+              "text": "CoplanarDoublePendulum",
+              "fullName": "ClassicalMechanics.CoplanarDoublePendulum",
+              "kind": "structure",
+              "line": 44,
+              "doc": "The fixed string lengths of a coplanar double pendulum.",
+              "signature": "structure CoplanarDoublePendulum where\n  ℓ₁ : ℝ\n  ℓ₂ : ℝ"
+            },
+            {
+              "text": "CoplanarDoublePendulum.ConfigurationSpace",
+              "fullName": "ClassicalMechanics.CoplanarDoublePendulum.ConfigurationSpace",
+              "kind": "structure",
+              "line": 69,
+              "doc": "The two string angles from the downward vertical, each taken modulo a full turn.",
+              "signature": "structure ConfigurationSpace where\n  φ₁ : SimplePendulum.ConfigurationSpace\n  φ₂ : SimplePendulum.ConfigurationSpace"
+            },
+            {
+              "text": "CoplanarDoublePendulum.ConfigurationSpace.toSpace",
+              "fullName": "ClassicalMechanics.CoplanarDoublePendulum.ConfigurationSpace.toSpace",
+              "kind": "def",
+              "line": 80,
+              "doc": "The positions of the two bobs of `P`, with the pivot at the origin.",
+              "signature": "def toSpace (q : ConfigurationSpace) : Space 2 × Space 2"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 8,
+          "file": "Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean",
+          "declarations": [
+            {
+              "text": "CoplanarDoublePendulum.ConfigurationSpace.norm_toSpace_fst",
+              "fullName": "ClassicalMechanics.CoplanarDoublePendulum.ConfigurationSpace.norm_toSpace_fst",
+              "kind": "lemma",
+              "line": 86,
+              "doc": "The first bob stays one string length from the pivot.",
+              "signature": "lemma norm_toSpace_fst (q : ConfigurationSpace) :\n    ‖(toSpace P q).1‖ = |P.ℓ₁|"
+            },
+            {
+              "text": "CoplanarDoublePendulum.ConfigurationSpace.norm_toSpace_snd_sub_fst",
+              "fullName": "ClassicalMechanics.CoplanarDoublePendulum.ConfigurationSpace.norm_toSpace_snd_sub_fst",
+              "kind": "lemma",
+              "line": 92,
+              "doc": "The distance between the bobs is the length of the second string.",
+              "signature": "lemma norm_toSpace_snd_sub_fst (q : ConfigurationSpace) :\n    ‖(toSpace P q).2 - (toSpace P q).1‖ = |P.ℓ₂|"
+            },
+            {
+              "text": "CoplanarDoublePendulum.ConfigurationSpace.toSpace_injective",
+              "fullName": "ClassicalMechanics.CoplanarDoublePendulum.ConfigurationSpace.toSpace_injective",
+              "kind": "lemma",
+              "line": 97,
+              "doc": "For nonzero string lengths, the two bob positions determine both string angles.",
+              "signature": "lemma toSpace_injective (h₁ : P.ℓ₁ ≠ 0) (h₂ : P.ℓ₂ ≠ 0) :\n    Function.Injective (toSpace P)"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -5001,6 +5196,20 @@
           "citations": [
             5,
             6
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            7
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            8
           ],
           "alpha": true
         }
@@ -33733,7 +33942,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 804,
+      "leanFiles": 806,
       "hasApiMap": false
     },
     {
@@ -34533,7 +34742,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics",
-      "leanFiles": 78,
+      "leanFiles": 80,
       "hasApiMap": false
     },
     {
@@ -34544,6 +34753,11 @@
     {
       "path": "Physlib/QuantumMechanics/FreeParticle",
       "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "Physlib/QuantumMechanics/Hamiltonian",
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -34998,17 +35212,17 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1058,
+      "leanFiles": 1059,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory",
-      "leanFiles": 154,
+      "leanFiles": 153,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory",
-      "leanFiles": 87,
+      "leanFiles": 86,
       "hasApiMap": false
     },
     {
@@ -35033,7 +35247,7 @@
     },
     {
       "path": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup",
-      "leanFiles": 30,
+      "leanFiles": 29,
       "hasApiMap": false
     },
     {
@@ -35193,7 +35407,7 @@
     },
     {
       "path": "PhyslibAlpha/CondensedMatter",
-      "leanFiles": 69,
+      "leanFiles": 70,
       "hasApiMap": false
     },
     {
@@ -35218,7 +35432,7 @@
     },
     {
       "path": "PhyslibAlpha/CondensedMatter/IsingModel",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {
@@ -35328,7 +35542,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics",
-      "leanFiles": 168,
+      "leanFiles": 169,
       "hasApiMap": false
     },
     {
@@ -35418,17 +35632,17 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/Geometry",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Mathematics/Geometry/Manifold",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
