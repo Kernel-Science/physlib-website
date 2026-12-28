@@ -1,7 +1,7 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "generatedAt": "2026-12-21T12:00:30.373Z",
+  "generatedAt": "2026-12-28T13:25:59.414Z",
   "references": [
     {
       "key": "abramowitz_stegun_1964",
@@ -423,15 +423,15 @@
       "citations": [
         {
           "file": "Physlib/ProbabilisticTheory/LocalNet/Basic.lean",
-          "line": 30,
+          "line": 29,
           "subfolder": "Physlib/ProbabilisticTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/LocalNet/Basic.lean#L30"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/LocalNet/Basic.lean#L29"
         },
         {
           "file": "Physlib/ProbabilisticTheory/LocalNet/Basic.lean",
-          "line": 57,
+          "line": 56,
           "subfolder": "Physlib/ProbabilisticTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/LocalNet/Basic.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ProbabilisticTheory/LocalNet/Basic.lean#L56"
         }
       ],
       "count": 2
@@ -686,15 +686,15 @@
         },
         {
           "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM/Invariants.lean",
-          "line": 23,
+          "line": 24,
           "subfolder": "PhyslibAlpha/Particles",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM/Invariants.lean#L23"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM/Invariants.lean#L24"
         },
         {
           "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM/Invariants.lean",
-          "line": 67,
+          "line": 68,
           "subfolder": "PhyslibAlpha/Particles",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM/Invariants.lean#L67"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM/Invariants.lean#L68"
         }
       ],
       "count": 15
@@ -893,9 +893,57 @@
           "line": 42,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/LorentzForce.lean#L42"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean",
+          "line": 61,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean#L61"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/ThermalSpeed.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/ThermalSpeed.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean",
+          "line": 66,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean#L66"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
+          "line": 54,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean#L54"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean#L49"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean#L42"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
+          "line": 37,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean#L37"
+        },
+        {
+          "file": "PhyslibAlpha/Thermodynamics/Temperature/OfEnergy.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/Thermodynamics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Thermodynamics/Temperature/OfEnergy.lean#L44"
         }
       ],
-      "count": 1
+      "count": 9
     },
     {
       "key": "berry1984",
@@ -1004,30 +1052,42 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
-          "line": 60,
+          "line": 71,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean#L71"
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean",
-          "line": 62,
+          "line": 60,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean#L62"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/JetMap.lean#L60"
         },
         {
-          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean",
-          "line": 58,
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean",
+          "line": 76,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LocalGaugeTransform.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Connection.lean#L76"
+        },
+        {
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeAction.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeAction.lean#L55"
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean",
           "line": 60,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/GaugeTransform.lean#L60"
+        },
+        {
+          "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean",
+          "line": 64,
+          "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/PrincipalBundle/Trivial.lean#L64"
         }
       ],
-      "count": 4
+      "count": 6
     },
     {
       "key": "bloch_1929",
@@ -1076,13 +1136,31 @@
       "url": "https://doi.org/10.1017/CBO9781139644181",
       "citations": [
         {
+          "file": "Physlib/Optics/Interface/Fresnel.lean",
+          "line": 70,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Interface/Fresnel.lean#L70"
+        },
+        {
           "file": "Physlib/Optics/Polarization/Basic.lean",
           "line": 51,
           "subfolder": "Physlib/Optics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L51"
+        },
+        {
+          "file": "Physlib/Optics/Polarization/CoherencyMatrix.lean",
+          "line": 44,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L44"
+        },
+        {
+          "file": "Physlib/Optics/Polarization/Jones.lean",
+          "line": 47,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L47"
         }
       ],
-      "count": 1
+      "count": 4
     },
     {
       "key": "caldirola_1941",
@@ -1099,9 +1177,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 100,
+          "line": 102,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L100"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L102"
         }
       ],
       "count": 1
@@ -1141,27 +1219,27 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/Basic.lean",
-          "line": 64,
+          "line": 63,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Basic.lean#L64"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Basic.lean#L63"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean",
-          "line": 64,
+          "line": 60,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean#L64"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean#L60"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean",
-          "line": 58,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean",
-          "line": 66,
+          "line": 62,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean#L66"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean#L62"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/PerfectFluidStressEnergy.lean",
@@ -1171,21 +1249,21 @@
         },
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
-          "line": 63,
+          "line": 60,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L63"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L60"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
-          "line": 80,
+          "line": 78,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L80"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L78"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
-          "line": 61,
+          "line": 60,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L61"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L60"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
@@ -1225,9 +1303,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Einstein/Basic.lean",
-          "line": 46,
+          "line": 48,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Basic.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Basic.lean#L48"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
@@ -1272,6 +1350,18 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Conformal/Ricci.lean#L105"
         },
         {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Basic.lean",
+          "line": 56,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Basic.lean#L56"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ReissnerNordstrom.lean",
+          "line": 67,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ReissnerNordstrom.lean#L67"
+        },
+        {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/Basic.lean",
           "line": 54,
           "subfolder": "PhyslibAlpha/Relativity",
@@ -1279,9 +1369,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean",
-          "line": 51,
+          "line": 50,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean#L51"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean#L50"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/EinsteinCurv.lean",
@@ -1309,9 +1399,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean",
-          "line": 46,
+          "line": 45,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean#L45"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/PlaneWave.lean",
@@ -1327,9 +1417,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean",
-          "line": 45,
+          "line": 44,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean#L44"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean",
@@ -1338,34 +1428,52 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean#L47"
         },
         {
-          "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
-          "line": 59,
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Basic.lean",
+          "line": 53,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Basic.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ReissnerNordstrom.lean",
+          "line": 65,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ReissnerNordstrom.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
+          "line": 58,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
-          "line": 57,
+          "line": 55,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean#L55"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean",
-          "line": 49,
+          "line": 48,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean#L49"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean#L48"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean",
-          "line": 60,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean",
-          "line": 65,
+          "line": 63,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean#L65"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean#L57"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean",
@@ -1374,58 +1482,64 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean#L59"
         },
         {
-          "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean",
-          "line": 61,
-          "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean#L61"
-        },
-        {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean",
-          "line": 78,
+          "line": 76,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean#L78"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean#L76"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean",
-          "line": 67,
+          "line": 65,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean#L67"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean#L65"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean",
-          "line": 88,
+          "line": 86,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean#L88"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean#L86"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean",
-          "line": 59,
+          "line": 57,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean#L57"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean",
-          "line": 47,
+          "line": 45,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean#L45"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean",
-          "line": 60,
+          "line": 59,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean#L59"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean",
+          "line": 65,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Basic.lean",
           "line": 67,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean#L67"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Basic.lean#L67"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean",
+          "line": 67,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean#L67"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
-          "line": 44,
+          "line": 46,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L46"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
@@ -1447,15 +1561,15 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
-          "line": 52,
+          "line": 51,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L52"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L51"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
-          "line": 57,
+          "line": 55,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean#L55"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/MinkowskiDalembertian.lean",
@@ -1465,12 +1579,12 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean",
-          "line": 44,
+          "line": 45,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean#L45"
         }
       ],
-      "count": 55
+      "count": 61
     },
     {
       "key": "Celada:2026WilsonLoop",
@@ -1485,12 +1599,50 @@
       "citations": [
         {
           "file": "PhyslibAlpha/LatticeQFT/WilsonLoop.lean",
-          "line": 44,
+          "line": 39,
           "subfolder": "PhyslibAlpha/LatticeQFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/WilsonLoop.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/WilsonLoop.lean#L39"
         }
       ],
       "count": 1
+    },
+    {
+      "key": "chapman_cowling_1970",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "chapman_cowling_1970",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/Entropy.lean",
+          "line": 65,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/Entropy.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean",
+          "line": 45,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/SpeedMoments.lean#L45"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/Entropy.lean",
+          "line": 41,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Entropy.lean#L41"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean#L48"
+        }
+      ],
+      "count": 4
     },
     {
       "key": "chen2017",
@@ -1517,9 +1669,9 @@
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/DiagramSum.lean",
-          "line": 36,
+          "line": 37,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/DiagramSum.lean#L36"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/DiagramSum.lean#L37"
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/Graph.lean",
@@ -1559,9 +1711,9 @@
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/Symmetry.lean",
-          "line": 45,
+          "line": 44,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Symmetry.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/Wick/Symmetry.lean#L44"
         },
         {
           "file": "PhyslibAlpha/QFT/Wick/WickEquiv.lean",
@@ -1672,9 +1824,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation/Criterion.lean",
-          "line": 35,
+          "line": 36,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation/Criterion.lean#L35"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation/Criterion.lean#L36"
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation/Density.lean",
@@ -1696,9 +1848,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation/Support.lean",
-          "line": 34,
+          "line": 36,
           "subfolder": "PhyslibAlpha/ClassicalFieldTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation/Support.lean#L34"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation/Support.lean#L36"
         },
         {
           "file": "PhyslibAlpha/ClassicalFieldTheory/Local/JetPoint.lean",
@@ -1871,9 +2023,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean",
-          "line": 60,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L58"
         }
       ],
       "count": 1
@@ -1893,6 +2045,26 @@
       "url": "https://arxiv.org/abs/2011.01634",
       "citations": [],
       "count": 0
+    },
+    {
+      "key": "friedli_velenik_ising",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "friedli_velenik_ising",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/CondensedMatter/IsingModel/CanonicalEnsemble.lean",
+          "line": 42,
+          "subfolder": "PhyslibAlpha/CondensedMatter",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/IsingModel/CanonicalEnsemble.lean#L42"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "fujiwara_algoet_1999",
@@ -1930,21 +2102,21 @@
       "citations": [
         {
           "file": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean",
-          "line": 83,
+          "line": 84,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean#L83"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean#L84"
         },
         {
           "file": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean",
-          "line": 57,
+          "line": 58,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean#L58"
         },
         {
           "file": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean",
-          "line": 55,
+          "line": 56,
           "subfolder": "PhyslibAlpha/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean#L56"
         }
       ],
       "count": 3
@@ -2061,6 +2233,32 @@
       "count": 5
     },
     {
+      "key": "goedbloed_keppens_poedts_2019",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "goedbloed_keppens_poedts_2019",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/FluidDynamics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/FluidDynamics/FluidFlow/MaterialDerivative.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/FluidDynamics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/FluidDynamics/FluidFlow/MaterialDerivative.lean#L51"
+        }
+      ],
+      "count": 2
+    },
+    {
       "key": "goehmann_solid_state_2021",
       "inBib": true,
       "type": "misc",
@@ -2111,9 +2309,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 96,
+          "line": 98,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L96"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L98"
         },
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Solution.lean",
@@ -2146,19 +2344,31 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean#L38"
         },
         {
+          "file": "Physlib/ClassicalMechanics/PointParticle/Potential.lean",
+          "line": 46,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/Potential.lean#L46"
+        },
+        {
+          "file": "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean",
+          "line": 66,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean#L66"
+        },
+        {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
-          "line": 59,
+          "line": 57,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L57"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean",
-          "line": 42,
+          "line": 41,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/NewtonianGravity.lean#L41"
         }
       ],
-      "count": 8
+      "count": 10
     },
     {
       "key": "goldstein_polarized_light",
@@ -2178,6 +2388,38 @@
           "line": 52,
           "subfolder": "Physlib/Optics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Basic.lean#L52"
+        },
+        {
+          "file": "Physlib/Optics/Polarization/CoherencyMatrix.lean",
+          "line": 45,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/CoherencyMatrix.lean#L45"
+        },
+        {
+          "file": "Physlib/Optics/Polarization/Jones.lean",
+          "line": 48,
+          "subfolder": "Physlib/Optics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Optics/Polarization/Jones.lean#L48"
+        }
+      ],
+      "count": 3
+    },
+    {
+      "key": "gupta_1998_lattice_qcd",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "gupta_1998_lattice_qcd",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean",
+          "line": 72,
+          "subfolder": "PhyslibAlpha/LatticeQFT",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean#L72"
         }
       ],
       "count": 1
@@ -2195,9 +2437,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean",
-          "line": 55,
+          "line": 56,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/Energy.lean#L56"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/ChargedParticle/EquationOfMotion.lean",
@@ -2212,10 +2454,40 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/ChargedParticle/KineticEnergy.lean#L44"
         },
         {
-          "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean",
-          "line": 60,
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean#L49"
+        },
+        {
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean#L48"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean",
+          "line": 57,
           "subfolder": "PhyslibAlpha/KineticTheory",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/Basic.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/BiMaxwellian.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/BiMaxwellian.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/VelocityEnsemble.lean",
+          "line": 50,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/VelocityEnsemble.lean#L50"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean",
+          "line": 61,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Basic.lean#L61"
         },
         {
           "file": "PhyslibAlpha/KineticTheory/VelocityDistribution/Gaussian.lean",
@@ -2230,7 +2502,41 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean#L65"
         }
       ],
-      "count": 6
+      "count": 11
+    },
+    {
+      "key": "hall2000elementary",
+      "inBib": true,
+      "type": "misc",
+      "authors": [
+        "Brian C. Hall"
+      ],
+      "authorSortKey": "hall",
+      "title": "An Elementary Introduction to Groups and Representations",
+      "year": "2000",
+      "venue": "2000",
+      "url": "https://arxiv.org/abs/math-ph/0005032",
+      "citations": [
+        {
+          "file": "Physlib/Mathematics/ForMathlib/Exponential.lean",
+          "line": 47,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/Exponential.lean#L47"
+        },
+        {
+          "file": "Physlib/Mathematics/ForMathlib/LieProductFormula.lean",
+          "line": 41,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/LieProductFormula.lean#L41"
+        },
+        {
+          "file": "Physlib/Mathematics/ForMathlib/LinearLieAlgebra.lean",
+          "line": 39,
+          "subfolder": "Physlib/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/LinearLieAlgebra.lean#L39"
+        }
+      ],
+      "count": 3
     },
     {
       "key": "hall2013quantum",
@@ -2271,6 +2577,26 @@
         }
       ],
       "count": 4
+    },
+    {
+      "key": "hall2015lie",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "hall2015lie",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/MatrixClosedSubgroup.lean",
+          "line": 79,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Geometry/Manifold/LieGroup/MatrixClosedSubgroup.lean#L79"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "Harrigan:2007wfc",
@@ -2391,9 +2717,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/KeplerClock.lean",
-          "line": 30,
+          "line": 32,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/KeplerClock.lean#L30"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/KeplerClock.lean#L32"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Lagrangian.lean",
@@ -2403,27 +2729,27 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Parameters.lean",
-          "line": 40,
+          "line": 39,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Parameters.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Parameters.lean#L39"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Plane.lean",
-          "line": 40,
+          "line": 41,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Plane.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Plane.lean#L41"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/PublicStatement.lean",
-          "line": 31,
+          "line": 32,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/PublicStatement.lean#L31"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/PublicStatement.lean#L32"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Transfer.lean",
-          "line": 31,
+          "line": 30,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Transfer.lean#L31"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics/Transfer.lean#L30"
         }
       ],
       "count": 13
@@ -2477,15 +2803,15 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/H1Bridge.lean",
-          "line": 32,
+          "line": 33,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/H1Bridge.lean#L32"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/H1Bridge.lean#L33"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/KeplerConservation.lean",
-          "line": 31,
+          "line": 35,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/KeplerConservation.lean#L31"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/KeplerConservation.lean#L35"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PhysicalUnits.lean",
@@ -2495,21 +2821,21 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PlanarState.lean",
-          "line": 30,
+          "line": 36,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PlanarState.lean#L30"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PlanarState.lean#L36"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PublicStatement.lean",
-          "line": 31,
+          "line": 32,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PublicStatement.lean#L31"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/PublicStatement.lean#L32"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Shape.lean",
-          "line": 39,
+          "line": 42,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Shape.lean#L39"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Shape.lean#L42"
         }
       ],
       "count": 8
@@ -2529,15 +2855,15 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Bielliptic.lean",
-          "line": 34,
+          "line": 35,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Bielliptic.lean#L34"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Bielliptic.lean#L35"
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/BiellipticWitness.lean",
-          "line": 30,
+          "line": 32,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/BiellipticWitness.lean#L30"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/BiellipticWitness.lean#L32"
         }
       ],
       "count": 2
@@ -2707,6 +3033,56 @@
       "count": 1
     },
     {
+      "key": "jackson_1999",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "jackson_1999",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/BoostedMomentum.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/BoostedMomentum.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/Energy.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/Energy.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/EquationOfMotion.lean#L59"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/FourVelocity.lean",
+          "line": 62,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/FourVelocity.lean#L62"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean",
+          "line": 64,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/ChargedParticle/Momentum.lean#L64"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/Special/Worldline/Basic.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Special/Worldline/Basic.lean#L53"
+        }
+      ],
+      "count": 6
+    },
+    {
       "key": "jaffe_lorentz_notes",
       "inBib": true,
       "type": "misc",
@@ -2778,9 +3154,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 101,
+          "line": 103,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L101"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L103"
         }
       ],
       "count": 1
@@ -2886,9 +3262,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
-          "line": 53,
+          "line": 50,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L50"
         }
       ],
       "count": 1
@@ -2925,9 +3301,9 @@
       "citations": [
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
-          "line": 94,
+          "line": 96,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L94"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean#L96"
         },
         {
           "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Solution.lean",
@@ -3020,6 +3396,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean#L64"
         },
         {
+          "file": "Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean",
+          "line": 34,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean#L34"
+        },
+        {
           "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
           "line": 105,
           "subfolder": "Physlib/ClassicalMechanics",
@@ -3074,6 +3456,12 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Solution.lean#L79"
         },
         {
+          "file": "Physlib/ClassicalMechanics/PointParticle/Potential.lean",
+          "line": 44,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/PointParticle/Potential.lean#L44"
+        },
+        {
           "file": "Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean",
           "line": 22,
           "subfolder": "Physlib/ClassicalMechanics",
@@ -3110,10 +3498,10 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Scattering/RigidSphere.lean#L15"
         },
         {
-          "file": "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic.lean",
-          "line": 15,
+          "file": "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean",
+          "line": 64,
           "subfolder": "Physlib/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Vibrations/LinearTriatomic.lean#L15"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean#L64"
         },
         {
           "file": "Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean",
@@ -3134,7 +3522,7 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/VariationalCalculus/Interval.lean#L32"
         }
       ],
-      "count": 35
+      "count": 37
     },
     {
       "key": "landau_statphys1",
@@ -3152,24 +3540,30 @@
       "citations": [
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
-          "line": 92,
+          "line": 94,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean#L92"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean#L94"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
-          "line": 46,
+          "line": 48,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L48"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
           "line": 51,
           "subfolder": "Physlib/StatisticalMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/KineticTheory/Maxwellian/VelocityEnsemble.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/KineticTheory",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/KineticTheory/Maxwellian/VelocityEnsemble.lean#L53"
         }
       ],
-      "count": 3
+      "count": 4
     },
     {
       "key": "lawrie_schafer_nameki_wong_2015",
@@ -3315,6 +3709,34 @@
       "count": 3
     },
     {
+      "key": "lopez_2014_lorentz_minkowski",
+      "inBib": true,
+      "type": "article",
+      "authors": [
+        "Rafael L\\'opez"
+      ],
+      "authorSortKey": "l\\'opez",
+      "title": "Differential Geometry of Curves and Surfaces in Lorentz-Minkowski space",
+      "year": "2014",
+      "venue": "International Electronic Journal of Geometry 7 no. 1 pp. 44--107 (2014)",
+      "url": "https://arxiv.org/abs/0810.3351",
+      "citations": [
+        {
+          "file": "Physlib/Relativity/Causality/LightLike.lean",
+          "line": 17,
+          "subfolder": "Physlib/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Causality/LightLike.lean#L17"
+        },
+        {
+          "file": "Physlib/Relativity/Causality/TimeLike.lean",
+          "line": 17,
+          "subfolder": "Physlib/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Relativity/Causality/TimeLike.lean#L17"
+        }
+      ],
+      "count": 2
+    },
+    {
       "key": "Lovelock1971",
       "inBib": true,
       "type": "article",
@@ -3329,9 +3751,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
-          "line": 55,
+          "line": 52,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L52"
         }
       ],
       "count": 1
@@ -3351,9 +3773,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
-          "line": 57,
+          "line": 54,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L54"
         }
       ],
       "count": 1
@@ -3391,9 +3813,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
-          "line": 42,
+          "line": 45,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L45"
         }
       ],
       "count": 1
@@ -3473,9 +3895,9 @@
       "citations": [
         {
           "file": "QuantumInfo/ForMathlib/ExchangeRelations.lean",
-          "line": 50,
+          "line": 51,
           "subfolder": "QuantumInfo/ForMathlib",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/ForMathlib/ExchangeRelations.lean#L50"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/QuantumInfo/ForMathlib/ExchangeRelations.lean#L51"
         }
       ],
       "count": 1
@@ -3492,55 +3914,145 @@
       "url": null,
       "citations": [
         {
-          "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean",
-          "line": 58,
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Basic.lean",
+          "line": 51,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Basic.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Christoffel.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Christoffel.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ChristoffelDeriv.lean",
+          "line": 62,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ChristoffelDeriv.lean#L62"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Derivatives.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Derivatives.lean#L48"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RicciCurv.lean",
+          "line": 60,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RicciCurv.lean#L60"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RiemannCurv.lean",
+          "line": 60,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RiemannCurv.lean#L60"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Tables.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Tables.lean#L49"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean#L57"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean",
-          "line": 60,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelTable.lean",
-          "line": 49,
+          "line": 47,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelTable.lean#L49"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelTable.lean#L47"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Coordinates.lean",
-          "line": 55,
+          "line": 53,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Coordinates.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Coordinates.lean#L53"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Derivatives.lean",
-          "line": 47,
+          "line": 45,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Derivatives.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Derivatives.lean#L45"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean",
-          "line": 53,
+          "line": 52,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean#L52"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean",
-          "line": 58,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RiemannCurv.lean",
           "line": 64,
           "subfolder": "PhyslibAlpha/Relativity",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RiemannCurv.lean#L64"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Basic.lean",
+          "line": 65,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Basic.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Christoffel.lean",
+          "line": 62,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Christoffel.lean#L62"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean",
+          "line": 68,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean#L68"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelTable.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelTable.lean#L48"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Coordinates.lean",
+          "line": 62,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Coordinates.lean#L62"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Derivatives.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Derivatives.lean#L59"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean",
+          "line": 58,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean#L58"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean",
+          "line": 76,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean#L76"
         }
       ],
-      "count": 8
+      "count": 23
     },
     {
       "key": "mortini_rupp_2022",
@@ -3582,39 +4094,39 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/Basic.lean",
-          "line": 62,
+          "line": 61,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Basic.lean#L62"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Basic.lean#L61"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean",
-          "line": 62,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean#L62"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean",
-          "line": 64,
+          "line": 60,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean#L64"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean#L60"
         },
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
-          "line": 61,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L61"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
-          "line": 76,
+          "line": 74,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L76"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L74"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
-          "line": 57,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
@@ -3672,9 +4184,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Einstein/Basic.lean",
-          "line": 44,
+          "line": 46,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Basic.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Basic.lean#L46"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
@@ -3725,6 +4237,42 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Conformal/RicciScalar.lean#L53"
         },
         {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/EinsteinCurv.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/EinsteinCurv.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Kretschmann.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Kretschmann.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannReduction.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannReduction.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannValue.lean",
+          "line": 60,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannValue.lean#L60"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ReissnerNordstrom.lean",
+          "line": 65,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ReissnerNordstrom.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RicciCurv.lean",
+          "line": 59,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RicciCurv.lean#L59"
+        },
+        {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/Basic.lean",
           "line": 52,
           "subfolder": "PhyslibAlpha/Relativity",
@@ -3732,9 +4280,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean",
-          "line": 49,
+          "line": 48,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean#L49"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean#L48"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/EinsteinCurv.lean",
@@ -3762,9 +4310,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean",
-          "line": 44,
+          "line": 43,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean#L43"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/NewtonianPerturbation.lean",
@@ -3786,9 +4334,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean",
-          "line": 43,
+          "line": 42,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean#L42"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean",
@@ -3797,100 +4345,136 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean#L45"
         },
         {
-          "file": "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
-          "line": 54,
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/EinsteinCurv.lean",
+          "line": 48,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L54"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/EinsteinCurv.lean#L48"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Kretschmann.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Kretschmann.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannReduction.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannReduction.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannValue.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannValue.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ReissnerNordstrom.lean",
+          "line": 63,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ReissnerNordstrom.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RicciCurv.lean",
+          "line": 58,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RicciCurv.lean#L58"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
+          "line": 52,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L52"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
-          "line": 55,
+          "line": 54,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L54"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
-          "line": 55,
+          "line": 53,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean#L53"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean",
-          "line": 47,
+          "line": 46,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean#L46"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean",
-          "line": 58,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean",
-          "line": 63,
+          "line": 61,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean#L63"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean#L61"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Kretschmann.lean",
-          "line": 56,
+          "line": 53,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Kretschmann.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Kretschmann.lean#L53"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/KretschmannValue.lean",
-          "line": 57,
+          "line": 55,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/KretschmannValue.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/KretschmannValue.lean#L55"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean",
-          "line": 57,
+          "line": 55,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean#L55"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean",
-          "line": 76,
+          "line": 74,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean#L76"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean#L74"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean",
-          "line": 65,
+          "line": 63,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean#L65"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean#L63"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean",
-          "line": 86,
+          "line": 84,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean#L86"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean#L84"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean",
-          "line": 57,
+          "line": 55,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean#L55"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean",
-          "line": 45,
+          "line": 43,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean#L43"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/CovariantRiemann.lean",
-          "line": 73,
+          "line": 74,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/CovariantRiemann.lean#L73"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/CovariantRiemann.lean#L74"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean",
-          "line": 51,
+          "line": 50,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean#L51"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean#L50"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Kretschmann.lean",
@@ -3900,27 +4484,75 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/KretschmannValue.lean",
-          "line": 60,
+          "line": 57,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/KretschmannValue.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/KretschmannValue.lean#L57"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean",
-          "line": 65,
+          "line": 63,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean#L65"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean#L63"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean",
+          "line": 54,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean#L54"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean",
+          "line": 66,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean#L66"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/CovariantRiemann.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/CovariantRiemann.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/EinsteinCurv.lean",
+          "line": 48,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/EinsteinCurv.lean#L48"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Kretschmann.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Kretschmann.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/KretschmannValue.lean",
           "line": 56,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/KretschmannValue.lean#L56"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean",
+          "line": 65,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean#L65"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean",
+          "line": 56,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean#L56"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean",
+          "line": 74,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean#L74"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
-          "line": 40,
+          "line": 42,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L42"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
@@ -3948,9 +4580,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
-          "line": 48,
+          "line": 47,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L48"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L47"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/MinkowskiDalembertian.lean",
@@ -3960,9 +4592,9 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean",
-          "line": 42,
+          "line": 43,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean#L43"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSlice.lean",
@@ -3972,12 +4604,12 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean",
-          "line": 38,
+          "line": 39,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean#L38"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean#L39"
         }
       ],
-      "count": 66
+      "count": 86
     },
     {
       "key": "Mukhanov2005",
@@ -3992,9 +4624,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
-          "line": 79,
+          "line": 77,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Perturbation.lean#L79"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Perturbation.lean#L77"
         }
       ],
       "count": 1
@@ -4053,6 +4685,32 @@
       "count": 1
     },
     {
+      "key": "nicholson_1983",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "nicholson_1983",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean",
+          "line": 52,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Basic.lean#L52"
+        },
+        {
+          "file": "PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Electromagnetism",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Electromagnetism/PointParticle/ScreenedPotential/Distribution.lean#L51"
+        }
+      ],
+      "count": 2
+    },
+    {
       "key": "nielsen_chuang_qci",
       "inBib": true,
       "type": "book",
@@ -4097,9 +4755,33 @@
           "line": 70,
           "subfolder": "Physlib/Mathematics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean#L70"
+        },
+        {
+          "file": "PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJRational.lean",
+          "line": 44,
+          "subfolder": "PhyslibAlpha/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QuantumMechanics/AngularMomentum/SixJRational.lean#L44"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
+          "line": 45,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean#L45"
+        },
+        {
+          "file": "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
+          "line": 39,
+          "subfolder": "PhyslibAlpha/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean#L39"
         }
       ],
-      "count": 1
+      "count": 5
     },
     {
       "key": "nist_hb44_2023",
@@ -4169,9 +4851,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean",
-          "line": 62,
+          "line": 60,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L62"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L60"
         }
       ],
       "count": 1
@@ -4189,9 +4871,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean",
-          "line": 58,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L56"
         }
       ],
       "count": 1
@@ -4209,9 +4891,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean",
-          "line": 65,
+          "line": 63,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L65"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean#L63"
         }
       ],
       "count": 1
@@ -4231,15 +4913,15 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
-          "line": 78,
+          "line": 76,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L78"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L76"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
-          "line": 59,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
@@ -4261,15 +4943,15 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
-          "line": 57,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
-          "line": 42,
+          "line": 44,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L44"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Riemann/Basic.lean",
@@ -4279,9 +4961,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
-          "line": 50,
+          "line": 49,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L50"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L49"
         }
       ],
       "count": 9
@@ -4311,9 +4993,9 @@
         },
         {
           "file": "Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean",
-          "line": 32,
+          "line": 33,
           "subfolder": "Physlib/QFT",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean#L32"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean#L33"
         },
         {
           "file": "Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean",
@@ -4340,9 +5022,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
-          "line": 59,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L56"
         }
       ],
       "count": 1
@@ -4418,9 +5100,9 @@
         },
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
-          "line": 61,
+          "line": 59,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L61"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L59"
         }
       ],
       "count": 2
@@ -4438,9 +5120,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
-          "line": 64,
+          "line": 62,
           "subfolder": "PhyslibAlpha/ClassicalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L64"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L62"
         }
       ],
       "count": 1
@@ -4487,9 +5169,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
-          "line": 45,
+          "line": 48,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean#L48"
         }
       ],
       "count": 1
@@ -4625,15 +5307,15 @@
         },
         {
           "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean",
-          "line": 37,
+          "line": 40,
           "subfolder": "Physlib/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean#L37"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/RankOne.lean#L40"
         },
         {
           "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
-          "line": 44,
+          "line": 52,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean#L44"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean#L52"
         },
         {
           "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
@@ -4643,6 +5325,29 @@
         }
       ],
       "count": 7
+    },
+    {
+      "key": "Reed1975",
+      "inBib": true,
+      "type": "book",
+      "authors": [
+        "Michael Reed",
+        "Barry Simon"
+      ],
+      "authorSortKey": "reed",
+      "title": "Fourier Analysis, Self-Adjointness",
+      "year": "1975",
+      "venue": "Academic Press, Methods of Modern Mathematical Physics, (1975)",
+      "url": null,
+      "citations": [
+        {
+          "file": "Physlib/SpaceAndTime/Space/Integrals/CoulombBound.lean",
+          "line": 36,
+          "subfolder": "Physlib/SpaceAndTime",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/SpaceAndTime/Space/Integrals/CoulombBound.lean#L36"
+        }
+      ],
+      "count": 1
     },
     {
       "key": "robertson1929uncertainty",
@@ -4721,15 +5426,15 @@
         },
         {
           "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
-          "line": 23,
+          "line": 24,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L23"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L24"
         },
         {
           "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
-          "line": 85,
+          "line": 86,
           "subfolder": "Physlib/QuantumMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L85"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean#L86"
         }
       ],
       "count": 4
@@ -5075,9 +5780,15 @@
           "line": 40,
           "subfolder": "Physlib/ClassicalMechanics",
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Lagrangian/FirstVariation.lean#L40"
+        },
+        {
+          "file": "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean",
+          "line": 68,
+          "subfolder": "Physlib/ClassicalMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/ClassicalMechanics/Vibrations/LinearTriatomic/Basic.lean#L68"
         }
       ],
-      "count": 10
+      "count": 11
     },
     {
       "key": "tomamichel_relative_entropy_masterclass",
@@ -5124,13 +5835,19 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Cosmology/FLRW/Solutions.lean#L90"
         },
         {
+          "file": "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/Basic.lean",
+          "line": 45,
+          "subfolder": "PhyslibAlpha/Cosmology",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/Basic.lean#L45"
+        },
+        {
           "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
           "line": 70,
           "subfolder": "PhyslibAlpha/Cosmology",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean#L70"
         }
       ],
-      "count": 4
+      "count": 5
     },
     {
       "key": "tong_gauge_theory",
@@ -5148,9 +5865,15 @@
           "line": 68,
           "subfolder": "PhyslibAlpha/LatticeQFT",
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/OpenSquareLattice/Basic.lean#L68"
+        },
+        {
+          "file": "PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean",
+          "line": 70,
+          "subfolder": "PhyslibAlpha/LatticeQFT",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/LatticeQFT/OpenSquareLattice/WilsonDirac.lean#L70"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "key": "tong_line_operators_sm",
@@ -5225,9 +5948,9 @@
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
-          "line": 47,
+          "line": 49,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean#L49"
         },
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
@@ -5279,9 +6002,9 @@
         },
         {
           "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/Basic.lean",
-          "line": 42,
+          "line": 43,
           "subfolder": "PhyslibAlpha/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/Basic.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/Basic.lean#L43"
         },
         {
           "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/LongChainLimit.lean",
@@ -5303,9 +6026,9 @@
         },
         {
           "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/Saturation.lean",
-          "line": 36,
+          "line": 37,
           "subfolder": "PhyslibAlpha/CondensedMatter",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/Saturation.lean#L36"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/Saturation.lean#L37"
         },
         {
           "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/MaxCurrentState/UncertaintyRatio.lean",
@@ -5361,9 +6084,9 @@
       "citations": [
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
-          "line": 94,
+          "line": 96,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean#L94"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean#L96"
         }
       ],
       "count": 1
@@ -5383,12 +6106,38 @@
       "citations": [
         {
           "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
-          "line": 95,
+          "line": 97,
           "subfolder": "Physlib/StatisticalMechanics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean#L95"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean#L97"
         }
       ],
       "count": 1
+    },
+    {
+      "key": "tong_statphys_quantum_gases",
+      "inBib": false,
+      "type": null,
+      "authors": [],
+      "authorSortKey": "tong_statphys_quantum_gases",
+      "title": null,
+      "year": null,
+      "venue": "",
+      "url": null,
+      "citations": [
+        {
+          "file": "PhyslibAlpha/Mathematics/SpecialFunctions/BoseEinsteinIntegral.lean",
+          "line": 37,
+          "subfolder": "PhyslibAlpha/Mathematics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/SpecialFunctions/BoseEinsteinIntegral.lean#L37"
+        },
+        {
+          "file": "PhyslibAlpha/QuantumMechanics/Blackbody/StefanBoltzmann.lean",
+          "line": 47,
+          "subfolder": "PhyslibAlpha/QuantumMechanics",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/QuantumMechanics/Blackbody/StefanBoltzmann.lean#L47"
+        }
+      ],
+      "count": 2
     },
     {
       "key": "tooby_smith_2024_index_notation",
@@ -5461,9 +6210,9 @@
         },
         {
           "file": "Physlib/Electromagnetism/Dynamics/KineticTerm.lean",
-          "line": 56,
+          "line": 57,
           "subfolder": "Physlib/Electromagnetism",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Electromagnetism/Dynamics/KineticTerm.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Electromagnetism/Dynamics/KineticTerm.lean#L57"
         },
         {
           "file": "Physlib/Electromagnetism/Dynamics/Lagrangian.lean",
@@ -5485,9 +6234,9 @@
         },
         {
           "file": "Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean",
-          "line": 38,
+          "line": 39,
           "subfolder": "Physlib/Electromagnetism",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L38"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L39"
         },
         {
           "file": "Physlib/Electromagnetism/TemperedDistributional/Dynamics/Lagrangian.lean",
@@ -5542,27 +6291,27 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/Basic.lean",
-          "line": 60,
+          "line": 59,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Basic.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Basic.lean#L59"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean",
-          "line": 60,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean#L60"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/ChristoffelForFriedmann.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean",
-          "line": 56,
+          "line": 54,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean#L54"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean",
-          "line": 62,
+          "line": 58,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean#L62"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean#L58"
         },
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/PerfectFluidStressEnergy.lean",
@@ -5572,21 +6321,21 @@
         },
         {
           "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
-          "line": 59,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Mathematics",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L59"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
-          "line": 74,
+          "line": 72,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L74"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean#L72"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean",
-          "line": 55,
+          "line": 54,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/CoordinateMetric/Christoffel.lean#L54"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/CovariantRiemann.lean",
@@ -5644,9 +6393,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Einstein/Basic.lean",
-          "line": 42,
+          "line": 44,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Basic.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Einstein/Basic.lean#L44"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
@@ -5668,9 +6417,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
-          "line": 71,
+          "line": 78,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Basic.lean#L71"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Basic.lean#L78"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Conformal/Basic.lean",
@@ -5710,9 +6459,69 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/CovariantRiemann.lean",
+          "line": 46,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/CovariantRiemann.lean#L46"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Christoffel.lean",
+          "line": 52,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Christoffel.lean#L52"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ChristoffelDeriv.lean",
+          "line": 58,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ChristoffelDeriv.lean#L58"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/EinsteinCurv.lean",
+          "line": 49,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/EinsteinCurv.lean#L49"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Kretschmann.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Kretschmann.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannReduction.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannReduction.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannValue.lean",
+          "line": 58,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/KretschmannValue.lean#L58"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ReissnerNordstrom.lean",
+          "line": 63,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/ReissnerNordstrom.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RicciCurv.lean",
+          "line": 57,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RicciCurv.lean#L57"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RiemannCurv.lean",
+          "line": 63,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/RiemannCurv.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Tables.lean",
           "line": 48,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/CovariantRiemann.lean#L48"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Hyperboloidal/Tables.lean#L48"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/Basic.lean",
@@ -5722,9 +6531,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean",
-          "line": 47,
+          "line": 46,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/Christoffel.lean#L46"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/EinsteinCurv.lean",
@@ -5752,9 +6561,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean",
-          "line": 42,
+          "line": 41,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean#L42"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/LorenzGauge.lean#L41"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/NewtonianPerturbation.lean",
@@ -5776,9 +6585,9 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean",
-          "line": 41,
+          "line": 40,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean#L41"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/RiemannCurv.lean#L40"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean",
@@ -5787,28 +6596,76 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Linearized/TraceReversed.lean#L43"
         },
         {
-          "file": "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
-          "line": 52,
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/EinsteinCurv.lean",
+          "line": 46,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L52"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/EinsteinCurv.lean#L46"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Kretschmann.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Kretschmann.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannReduction.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannReduction.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannValue.lean",
+          "line": 55,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/KretschmannValue.lean#L55"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ReissnerNordstrom.lean",
+          "line": 61,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/ReissnerNordstrom.lean#L61"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RicciCurv.lean",
+          "line": 56,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RicciCurv.lean#L56"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RiemannCurv.lean",
+          "line": 58,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/RiemannCurv.lean#L58"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Tables.lean",
+          "line": 47,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Paraboloidal/Tables.lean#L47"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean",
+          "line": 50,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/ReissnerNordstrom.lean#L50"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean",
-          "line": 53,
+          "line": 52,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Basic.lean#L52"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean",
-          "line": 53,
+          "line": 51,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Christoffel.lean#L51"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean",
-          "line": 45,
+          "line": 44,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ChristoffelDeriv.lean#L44"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/CovariantRiemann.lean",
@@ -5818,111 +6675,111 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean",
-          "line": 56,
+          "line": 54,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Derivatives.lean#L54"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean",
-          "line": 61,
+          "line": 59,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean#L61"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/EinsteinCurv.lean#L59"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Kretschmann.lean",
-          "line": 54,
+          "line": 51,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Kretschmann.lean#L54"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Kretschmann.lean#L51"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/KretschmannValue.lean",
-          "line": 55,
+          "line": 53,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/KretschmannValue.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/KretschmannValue.lean#L53"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean",
-          "line": 55,
+          "line": 53,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstrom.lean#L53"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean",
-          "line": 74,
+          "line": 72,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean#L74"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/ReissnerNordstromDeSitter.lean#L72"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean",
-          "line": 63,
+          "line": 61,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean#L63"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RicciCurv.lean#L61"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean",
-          "line": 84,
+          "line": 82,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean#L84"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/RiemannCurv.lean#L82"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean",
-          "line": 55,
+          "line": 53,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Schwarzschild.lean#L53"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean",
-          "line": 43,
+          "line": 41,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean#L43"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spherical/Tables.lean#L41"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean",
-          "line": 56,
+          "line": 55,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean#L56"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Basic.lean#L55"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean",
-          "line": 58,
+          "line": 56,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Christoffel.lean#L56"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelDeriv.lean",
-          "line": 57,
+          "line": 55,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelDeriv.lean#L57"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelDeriv.lean#L55"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelTable.lean",
-          "line": 47,
+          "line": 45,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelTable.lean#L47"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ChristoffelTable.lean#L45"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Coordinates.lean",
-          "line": 53,
+          "line": 51,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Coordinates.lean#L53"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Coordinates.lean#L51"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/CovariantRiemann.lean",
-          "line": 71,
+          "line": 72,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/CovariantRiemann.lean#L71"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/CovariantRiemann.lean#L72"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Derivatives.lean",
-          "line": 45,
+          "line": 43,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Derivatives.lean#L45"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Derivatives.lean#L43"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean",
-          "line": 49,
+          "line": 48,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean#L49"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/EinsteinCurv.lean#L48"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/Kretschmann.lean",
@@ -5932,21 +6789,21 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/KretschmannValue.lean",
-          "line": 58,
+          "line": 55,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/KretschmannValue.lean#L58"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/KretschmannValue.lean#L55"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean",
-          "line": 63,
+          "line": 61,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean#L63"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/ReissnerNordstrom.lean#L61"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean",
-          "line": 54,
+          "line": 52,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean#L54"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RicciCurv.lean#L52"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RiemannCurv.lean",
@@ -5955,10 +6812,82 @@
           "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Spheroidal/RiemannCurv.lean#L62"
         },
         {
-          "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
-          "line": 38,
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Christoffel.lean",
+          "line": 63,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L38"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Christoffel.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean",
+          "line": 64,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelDeriv.lean#L64"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelTable.lean",
+          "line": 46,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ChristoffelTable.lean#L46"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Coordinates.lean",
+          "line": 63,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Coordinates.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/CovariantRiemann.lean",
+          "line": 51,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/CovariantRiemann.lean#L51"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Derivatives.lean",
+          "line": 60,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Derivatives.lean#L60"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/EinsteinCurv.lean",
+          "line": 46,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/EinsteinCurv.lean#L46"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/Kretschmann.lean",
+          "line": 53,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/Kretschmann.lean#L53"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/KretschmannValue.lean",
+          "line": 54,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/KretschmannValue.lean#L54"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean",
+          "line": 63,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/ReissnerNordstrom.lean#L63"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean",
+          "line": 54,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/RicciCurv.lean#L54"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean",
+          "line": 72,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Metrics/Toroidal/RiemannCurv.lean#L72"
+        },
+        {
+          "file": "PhyslibAlpha/Relativity/General/Ricci/Basic.lean",
+          "line": 40,
+          "subfolder": "PhyslibAlpha/Relativity",
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Ricci/Basic.lean#L40"
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Ricci/OfRiemann.lean",
@@ -5986,21 +6915,21 @@
         },
         {
           "file": "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
-          "line": 46,
+          "line": 45,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L46"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean#L45"
         },
         {
           "file": "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
-          "line": 39,
+          "line": 43,
           "subfolder": "PhyslibAlpha/Relativity",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L39"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Relativity/Tensors/Reindexing.lean#L43"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
-          "line": 55,
+          "line": 53,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean#L55"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean#L53"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/MinkowskiDalembertian.lean",
@@ -6010,9 +6939,9 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean",
-          "line": 40,
+          "line": 41,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean#L40"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialLaplacian.lean#L41"
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSlice.lean",
@@ -6022,12 +6951,12 @@
         },
         {
           "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean",
-          "line": 36,
+          "line": 37,
           "subfolder": "PhyslibAlpha/SpaceAndTime",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean#L36"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/SpaceAndTime/SpaceTime/SpatialSliceLinearMap.lean#L37"
         }
       ],
-      "count": 81
+      "count": 111
     },
     {
       "key": "warwick_alpha_z_relative_entropies",
@@ -6118,9 +7047,9 @@
       "citations": [
         {
           "file": "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
-          "line": 81,
+          "line": 79,
           "subfolder": "PhyslibAlpha/Cosmology",
-          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Perturbation.lean#L81"
+          "url": "https://github.com/leanprover-community/physlib/blob/master/PhyslibAlpha/Cosmology/FLRW/Perturbation.lean#L79"
         }
       ],
       "count": 1
