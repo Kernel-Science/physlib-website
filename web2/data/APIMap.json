@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "45c525ecdbbb813012746495ba62fa2ffa5249ee",
-  "generatedAt": "2026-12-27T19:42:42.683Z",
+  "commit": "d49afd7f1e701b3335310369518eaaced88b0b3a",
+  "generatedAt": "2026-12-28T10:23:01.141Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -29332,7 +29332,7 @@
               "text": "shannonEntropy",
               "fullName": "CanonicalEnsemble.shannonEntropy",
               "kind": "def",
-              "line": 165,
+              "line": 167,
               "doc": "The Shannon entropy of a finite canonical ensemble. This is defined by the formula `S = -k_B ∑ pᵢ log pᵢ`. It is proven to be equivalent to the `differentialEntropy` and the `thermodynamicEntropy` for systems satisfying the `IsFinite` property.",
               "signature": "noncomputable def shannonEntropy (T : Temperature) : ℝ"
             },
@@ -29340,7 +29340,7 @@
               "text": "thermodynamicEntropy_eq_shannonEntropy",
               "fullName": "CanonicalEnsemble.thermodynamicEntropy_eq_shannonEntropy",
               "kind": "theorem",
-              "line": 353,
+              "line": 355,
               "doc": "In the finite, nonempty case the thermodynamic and Shannon entropies coincide. All semi-classical correction factors vanish (`dof = 0`, `phaseSpaceUnit = 1`), so the absolute thermodynamic entropy reduces to the discrete Shannon form.",
               "signature": "theorem thermodynamicEntropy_eq_shannonEntropy [MeasurableSingletonClass ι] [IsFinite 𝓒]\n    (T : Temperature) :\n    𝓒.thermodynamicEntropy kB T = 𝓒.shannonEntropy kB T"
             }
@@ -29408,7 +29408,7 @@
               "text": "fluctuation_dissipation_theorem_finite",
               "fullName": "CanonicalEnsemble.fluctuation_dissipation_theorem_finite",
               "kind": "theorem",
-              "line": 544,
+              "line": 546,
               "doc": "FDT for finite canonical ensembles: C_V = Var(E) / (k_B T²).",
               "signature": "theorem fluctuation_dissipation_theorem_finite\n    [MeasurableSingletonClass ι] [𝓒.IsFinite] (T : Temperature) (hT_pos : 0 < T.val) :\n    𝓒.heatCapacity kB T = 𝓒.energyVariance kB T / ((kB : ℝ) * (T.val : ℝ)^2)"
             }
@@ -29423,7 +29423,7 @@
               "text": "IsFinite",
               "fullName": "CanonicalEnsemble.IsFinite",
               "kind": "class",
-              "line": 67,
+              "line": 69,
               "doc": "A finite `CanonicalEnsemble` is one whose microstates form a finite type and whose measure is the counting measure. For such systems, the state space is inherently discrete and dimensionless, so we require `dof = 0` and `phaseSpaceUnit = 1`.",
               "signature": "class IsFinite (𝓒 : CanonicalEnsemble ι) [Fintype ι] : Prop where\n  μ_eq_count : 𝓒.μ = Measure.count\n  dof_eq_zero : 𝓒.dof = 0\n  phase_space_unit_eq_one : 𝓒.phaseSpaceunit = 1"
             },
@@ -29431,7 +29431,7 @@
               "text": "partitionFunction_of_fintype",
               "fullName": "CanonicalEnsemble.partitionFunction_of_fintype",
               "kind": "lemma",
-              "line": 175,
+              "line": 177,
               "doc": null,
               "signature": "lemma partitionFunction_of_fintype [IsFinite 𝓒] (T : Temperature) :\n    𝓒.partitionFunction kB T = ∑ i, exp (- T.β kB * 𝓒.energy i)"
             },
@@ -29439,7 +29439,7 @@
               "text": "meanEnergy_of_fintype",
               "fullName": "CanonicalEnsemble.meanEnergy_of_fintype",
               "kind": "lemma",
-              "line": 202,
+              "line": 204,
               "doc": null,
               "signature": "lemma meanEnergy_of_fintype [IsFinite 𝓒] (T : Temperature) :\n    𝓒.meanEnergy kB T = ∑ i, 𝓒.energy i * 𝓒.probability kB T i"
             }
@@ -29923,7 +29923,7 @@
               "text": "ofNNReal_val",
               "fullName": "Temperature.ofNNReal_val",
               "kind": "lemma",
-              "line": 163,
+              "line": 174,
               "doc": "Build a `Temperature` directly from a nonnegative real.",
               "signature": "lemma ofNNReal_val (t : ℝ≥0) : (ofNNReal t).val = t"
             },
@@ -29931,7 +29931,7 @@
               "text": "coe_ofNNReal_coe",
               "fullName": "Temperature.coe_ofNNReal_coe",
               "kind": "lemma",
-              "line": 166,
+              "line": 177,
               "doc": null,
               "signature": "lemma coe_ofNNReal_coe (t : ℝ≥0) : ((ofNNReal t : Temperature) : ℝ≥0) = t"
             },
@@ -29939,7 +29939,7 @@
               "text": "coe_ofNNReal_real",
               "fullName": "Temperature.coe_ofNNReal_real",
               "kind": "lemma",
-              "line": 169,
+              "line": 180,
               "doc": null,
               "signature": "lemma coe_ofNNReal_real (t : ℝ≥0) : ((⟨t⟩ : Temperature) : ℝ) = t"
             },
@@ -29947,7 +29947,7 @@
               "text": "ofRealNonneg",
               "fullName": "Temperature.ofRealNonneg",
               "kind": "def",
-              "line": 173,
+              "line": 184,
               "doc": "Convenience: build a temperature from a real together with a proof of nonnegativity.",
               "signature": "noncomputable def ofRealNonneg (t : ℝ) (ht : 0 ≤ t) : Temperature"
             },
@@ -29955,7 +29955,7 @@
               "text": "ofRealNonneg_val",
               "fullName": "Temperature.ofRealNonneg_val",
               "kind": "lemma",
-              "line": 177,
+              "line": 188,
               "doc": null,
               "signature": "lemma ofRealNonneg_val {t : ℝ} (ht : 0 ≤ t) :\n    (ofRealNonneg t ht).val = ⟨t, ht⟩"
             }
@@ -29970,7 +29970,7 @@
               "text": "betaFromReal",
               "fullName": "Temperature.betaFromReal",
               "kind": "def",
-              "line": 187,
+              "line": 198,
               "doc": "Map a real `t` to the inverse temperature `β` corresponding to the temperature `Real.toNNReal t` (`max t 0`), returned as a real number.",
               "signature": "noncomputable def betaFromReal (t : ℝ) : ℝ"
             },
@@ -29978,7 +29978,7 @@
               "text": "beta_fun_T_formula",
               "fullName": "Temperature.beta_fun_T_formula",
               "kind": "lemma",
-              "line": 191,
+              "line": 202,
               "doc": "Explicit closed-form for `Beta_fun_T t` when `t > 0`.",
               "signature": "lemma beta_fun_T_formula (t : ℝ) (ht : 0 < t) :\n    betaFromReal kB t = 1 / ((kB : ℝ) * t)"
             },
@@ -29986,7 +29986,7 @@
               "text": "beta_fun_T_eq_on_Ioi",
               "fullName": "Temperature.beta_fun_T_eq_on_Ioi",
               "kind": "lemma",
-              "line": 196,
+              "line": 207,
               "doc": "On `Ioi 0`, `Beta_fun_T t` equals `1 / (kB * t)`.",
               "signature": "lemma beta_fun_T_eq_on_Ioi :\n    EqOn (betaFromReal kB) (fun t : ℝ => 1 / ((kB : ℝ) * t)) (Set.Ioi 0)"
             },
@@ -29994,7 +29994,7 @@
               "text": "deriv_beta_wrt_T",
               "fullName": "Temperature.deriv_beta_wrt_T",
               "kind": "lemma",
-              "line": 201,
+              "line": 212,
               "doc": null,
               "signature": "lemma deriv_beta_wrt_T (T : Temperature) (hT_pos : 0 < T.val) :\n    HasDerivWithinAt (betaFromReal kB) (-1 / ((kB : ℝ) * (T.val : ℝ)^2)) (Set.Ioi 0)\n      (T.val : ℝ)"
             },
@@ -30002,7 +30002,7 @@
               "text": "chain_rule_T_beta",
               "fullName": "Temperature.chain_rule_T_beta",
               "kind": "lemma",
-              "line": 221,
+              "line": 232,
               "doc": "Chain rule for β(T) : d/dT F(β(T)) = F'(β(T)) * (-1 / (kB * T^2)), within `Ioi 0`.",
               "signature": "lemma chain_rule_T_beta {F : ℝ → ℝ} {F' : ℝ}\n    (T : Temperature) (hT_pos : 0 < T.val)\n    (hF_deriv : HasDerivWithinAt F F' (Set.Ioi 0) (T.β kB : ℝ)) :\n    HasDerivWithinAt (fun t : ℝ => F (betaFromReal kB t))\n      (F' * (-1 / ((kB : ℝ)…"
             }
