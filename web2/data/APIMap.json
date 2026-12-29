@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "d49afd7f1e701b3335310369518eaaced88b0b3a",
-  "generatedAt": "2026-12-28T10:23:01.141Z",
+  "commit": "4e76aaeaa484b64526fcd10b6ac9b8f347642c59",
+  "generatedAt": "2026-12-29T00:38:26.441Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -33942,7 +33942,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 806,
+      "leanFiles": 807,
       "hasApiMap": false
     },
     {
@@ -34742,7 +34742,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics",
-      "leanFiles": 80,
+      "leanFiles": 81,
       "hasApiMap": false
     },
     {
@@ -34772,7 +34772,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces",
-      "leanFiles": 26,
+      "leanFiles": 27,
       "hasApiMap": false
     },
     {
@@ -34787,7 +34787,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces/Qubit",
-      "leanFiles": 5,
+      "leanFiles": 6,
       "hasApiMap": false
     },
     {
@@ -35212,7 +35212,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1059,
+      "leanFiles": 1070,
       "hasApiMap": false
     },
     {
@@ -35472,17 +35472,17 @@
     },
     {
       "path": "PhyslibAlpha/Cosmology",
-      "leanFiles": 8,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Cosmology/FLRW",
-      "leanFiles": 8,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField",
-      "leanFiles": 1,
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -36081,6 +36081,11 @@
       "hasApiMap": false
     },
     {
+      "path": "PhyslibAlpha/Plasma",
+      "leanFiles": 4,
+      "hasApiMap": false
+    },
+    {
       "path": "PhyslibAlpha/ProbabilisticTheory",
       "leanFiles": 240,
       "hasApiMap": false
@@ -36377,7 +36382,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 150,
+      "leanFiles": 156,
       "hasApiMap": false
     },
     {
@@ -36412,7 +36417,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 107,
+      "leanFiles": 108,
       "hasApiMap": false
     },
     {
@@ -36497,7 +36502,12 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/Modified",
-      "leanFiles": 1,
+      "leanFiles": 6,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/Modified/Common",
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {

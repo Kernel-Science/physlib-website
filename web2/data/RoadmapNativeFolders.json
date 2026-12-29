@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "d49afd7f1e701b3335310369518eaaced88b0b3a",
+  "revision": "4e76aaeaa484b64526fcd10b6ac9b8f347642c59",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -1947,6 +1947,13 @@
       "apiMaps": []
     },
     {
+      "path": "Plasma",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "ProbabilisticTheory",
       "libraries": [
         "Physlib",
@@ -2861,6 +2868,13 @@
     },
     {
       "path": "Relativity.Modified",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.Modified.Common",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -3903,6 +3917,7 @@
     "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Pauli.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean",
+    "Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliGroup.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/Basic.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean",
@@ -4473,6 +4488,7 @@
     "PhyslibAlpha/Cosmology/FLRW/FriedmannCurvature.lean",
     "PhyslibAlpha/Cosmology/FLRW/FriedmannEquations.lean",
     "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/Basic.lean",
+    "PhyslibAlpha/Cosmology/FLRW/HomogeneousScalarField/KleinGordon.lean",
     "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
     "PhyslibAlpha/Cosmology/FLRW/PerfectFluidStressEnergy.lean",
     "PhyslibAlpha/Cosmology/FLRW/Perturbation.lean",
@@ -4760,6 +4776,10 @@
     "PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/GaugeWeight.lean",
     "PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean",
     "PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean",
+    "PhyslibAlpha/Plasma/Basic.lean",
+    "PhyslibAlpha/Plasma/DebyeLength.lean",
+    "PhyslibAlpha/Plasma/InertialLength.lean",
+    "PhyslibAlpha/Plasma/PlasmaFrequency.lean",
     "PhyslibAlpha/ProbabilisticTheory/Algebra/Alternative.lean",
     "PhyslibAlpha/ProbabilisticTheory/Algebra/Derivation.lean",
     "PhyslibAlpha/ProbabilisticTheory/Algebra/NuclearInvolution.lean",
@@ -5096,6 +5116,7 @@
     "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
+    "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Conformal/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Conformal/Christoffel.lean",
@@ -5196,6 +5217,11 @@
     "PhyslibAlpha/Relativity/LorentzGroup/Invariants/Reynolds.lean",
     "PhyslibAlpha/Relativity/LorentzMix.lean",
     "PhyslibAlpha/Relativity/MinkowskiMatrix.lean",
+    "PhyslibAlpha/Relativity/Modified/Common/EinsteinResidual.lean",
+    "PhyslibAlpha/Relativity/Modified/Common/MinkowskiDiag.lean",
+    "PhyslibAlpha/Relativity/Modified/Common/RestAether.lean",
+    "PhyslibAlpha/Relativity/Modified/Common/StandardMu.lean",
+    "PhyslibAlpha/Relativity/Modified/Common/TorsionTrace.lean",
     "PhyslibAlpha/Relativity/Modified/Nordstrom/Basic.lean",
     "PhyslibAlpha/Relativity/PauliMatrices/Anticommuting.lean",
     "PhyslibAlpha/Relativity/PauliMatrices/SelfAdjoint.lean",
