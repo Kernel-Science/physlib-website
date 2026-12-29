@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "4e76aaeaa484b64526fcd10b6ac9b8f347642c59",
-  "generatedAt": "2026-12-29T00:38:26.441Z",
+  "commit": "b0285e50a1a074bc7e65040a1772118d915379a3",
+  "generatedAt": "2026-12-29T21:59:50.450Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -19292,7 +19292,7 @@
       "file": "Physlib/Relativity/General/API-map.md",
       "title": "General Relativity",
       "alpha": true,
-      "abstract": "General Relativity describes gravitation as the curvature of a four-dimensional Lorentzian\nspacetime whose metric is the fundamental dynamical field. This API formalises the coordinate form\nof that geometry for an explicit metric together with its inverse on a chart: the Levi-Civita\nChristoffel symbols, the Riemann curvature tensor with its algebraic symmetries, the Ricci tensor\nand scalar obtained by contracting it, the Einstein tensor with its metric trace and the resulting\nvacuum and Einstein-space conditions, and the Kretschmann curvature invariant, on top of the\ncoordinate differentiation and combinatorial lemmas those constructions rest on.",
+      "abstract": "General Relativity describes gravitation as the curvature of a four-dimensional Lorentzian\nspacetime whose metric is the fundamental dynamical field. This API formalises the coordinate form\nof that geometry for an explicit metric together with its inverse on a chart: the Levi-Civita\nChristoffel symbols, the Riemann curvature tensor with its algebraic symmetries, the Ricci tensor\nand scalar obtained by contracting it, the Einstein tensor and its trace, the field equations in\nvacuum and with matter, and the Kretschmann curvature invariant. These constructions use\ncoordinate differentiation and combinatorial identities.",
       "abstractHeading": "Abstract (Alpha)",
       "content": [
         {
@@ -19306,7 +19306,7 @@
             },
             {
               "title": "Metric geometry",
-              "body": "A spacetime metric on a chart carries a covariant metric field, its contravariant inverse, and the\nopen set on which the two contract to the Kronecker delta, with symmetry of the metric stored as a\nfield of the structure so that index symmetry never has to be reproved [8]{4}. Evaluating both\nfields in the standard basis gives the components of the metric and of its inverse, the\ncorresponding matrices, and the componentwise contractions expressing the two-sided inverse; as a\nconsequence the inverse metric matrix is the matrix inverse of the metric matrix, the inverse metric\nis symmetric on the regular domain, and its components are differentiable wherever the metric\ncomponents are. Lowering the components of a vector with the metric and raising them again with the\ninverse metric returns the vector, and the full double contraction of the inverse metric against\nthe metric equals one plus the number of spatial dimensions. A constant metric, and the\nfour-dimensional Minkowski metric of signature (−, +, +, +), are built from a pair of mutually\ninverse component tensors and serve as the flat reference backgrounds [8]."
+              "body": "A spacetime metric on a chart carries a covariant metric field, its contravariant inverse, and the\ndomain on which the two contract to the Kronecker delta, with symmetry of the metric stored as a\nfield of the structure [8]{4}. In the standard basis the component matrices are inverses on\nthis domain, so the inverse metric is symmetric there. At an interior point of the domain,\nif all metric components are differentiable, so are the inverse metric components [8].\nAt any point of the domain, lowering a vector's components with the metric and raising them\nagain with the inverse metric returns the vector. In $d$ spatial dimensions the trace of the\nmetric is $1+d$, so the trace of $a T + b g$ is $a$ times the trace of $T$ plus $b(1+d)$ [8].\nA constant metric and the four-dimensional Minkowski metric of signature (−, +, +, +) are\nbuilt from mutually inverse component tensors and serve as flat reference backgrounds [8]."
             },
             {
               "title": "Christoffel symbols",
@@ -19323,6 +19323,10 @@
             {
               "title": "Einstein tensor and the vacuum equations",
               "body": "The Einstein tensor is the trace reversal of the Ricci tensor, packaged as a symmetric covariant\ntwo-tensor with its component API, its symmetry as a field, and its flat instance [20]. From a\nRiemann tensor together with a metric and its inverse it is built as the Ricci tensor minus one\nhalf the Ricci scalar times the metric, with the expected symmetry, a basis representation, a\nbridge to the packaged tensor, and vanishing on flat curvature [21]. At the level of a coordinate\nmetric the Einstein components come from the Ricci components and the Ricci scalar, with the same\nsymmetry, a component bridge to the Riemann construction, and vanishing for a locally constant\nmetric; contracting two copies of a vector that is null for the metric against the Einstein tensor\nreproduces the same contraction against the Ricci tensor, which is the form in which the weak\nenergy condition implies the null convergence condition [24]. Contracting the Einstein components\nagainst the inverse metric gives one minus half of one plus the number of spatial dimensions, times\nthe Ricci scalar, and the same contraction for the Einstein tensor shifted by a cosmological\nconstant term adds the constant times one plus the number of spatial dimensions [22]. In three\nspatial dimensions the contraction of the Einstein tensor is minus the Ricci scalar, so the vacuum\nEinstein equation is equivalent to Ricci flatness, and the equation with a cosmological constant is\nequivalent to the Einstein-space condition that the Ricci tensor be the constant times the metric,\nwith scalar curvature four times the constant [23]{2}."
+            },
+            {
+              "title": "Einstein field equation with matter",
+              "body": "The four-dimensional Einstein field equation holds at a point of the metric domain when\n$G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\kappa T_{\\mu\\nu}$, with $\\kappa = 8\\pi G/c^4$.\nThe cosmological constant $\\Lambda$ has dimension $L^{-2}$, Newton's constant $G$ has dimension\n$L^3 M^{-1} T^{-2}$ and $c$ is the speed of light. The covariant stress-energy components use\nthe same chart as the metric [27]{3}.\n\nThe coupling $\\kappa$ has dimension $L^{-1} M^{-1} T^2$. Converting $G$ and $c$ to new units\nbefore computing $\\kappa$ gives the same result as converting $\\kappa$ directly [28].\nWhen $G \\ne 0$, the coupling is nonzero [28]. The field equation then forces the source\ncomponents to be symmetric at interior points where the metric is twice continuously\ndifferentiable [27].\n\nIn any spacetime dimension the inverse metric gives the stress-energy trace\n$T = g^{\\mu\\nu}T_{\\mu\\nu}$ [29]. In four dimensions, contracting the field equation gives\n$R = 4\\Lambda - \\kappa T$. A trace-free source therefore gives $R = 4\\Lambda$ [30].\n\nSubstituting the trace back into the field equation gives the equivalent trace-reversed form\n$R_{\\mu\\nu} = \\kappa (T_{\\mu\\nu} - \\frac{1}{2} T g_{\\mu\\nu}) + \\Lambda g_{\\mu\\nu}$.\nContracting this equation recovers the same scalar curvature [31]. When every source component\nvanishes at the point, the field equation reduces to the vacuum condition\n$R_{\\mu\\nu} = \\Lambda g_{\\mu\\nu}$ [31][23].\n\nFor a fixed pair of indices, let $D$ be the dimension of the metric component. The corresponding\nEinstein tensor component has dimension $D L^{-2}$ and the stress-energy component has dimension\n$D M L^{-1} T^{-2}$. The component equation is invariant under changes of units for any $D$ [32].\nThe trace of the metric is the dimensionless number $4$, so the same argument with $D = 1$\ngives unit invariance of the scalar trace equation [33].\nBoth results apply to a solution at a point in the original chart [34]."
             },
             {
               "title": "Kretschmann scalar",
@@ -19681,7 +19685,7 @@
               "text": "CoordinateMetric",
               "fullName": "GeneralRelativity.CoordinateMetric",
               "kind": "structure",
-              "line": 102,
+              "line": 106,
               "doc": "A spacetime metric tensor field `g_{μν}` and its inverse `g^{μν}` on a coordinate chart `SpaceTime d` that are symmetric and mutual inverses on the regular coordinate patch `domain`. Carrying `ginv` explicitly alongside `domain` allows closed-form inverse metrics (such as diagonal or constant metrics) to be used directly on open chart domains where the metric is nondegenerate, without inverting…",
               "signature": "structure CoordinateMetric (d : ℕ := 3) where\n  g : SpaceTime d → ℝT[d, .down, .down]\n  ginv : SpaceTime d → ℝT[d, .up, .up]\n  domain : Set (SpaceTime d)\n  symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ\n  inv_left : ∀ x ∈ domain,\n    permT id (IsRei…"
             },
@@ -19689,7 +19693,7 @@
               "text": "CoordinateMetric.gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.gComp",
               "kind": "def",
-              "line": 132,
+              "line": 136,
               "doc": "Standard-basis covariant metric component `g_{μν}` at a spacetime point.",
               "signature": "noncomputable def gComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19697,7 +19701,7 @@
               "text": "CoordinateMetric.ginvComp",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvComp",
               "kind": "def",
-              "line": 137,
+              "line": 141,
               "doc": "Standard-basis contravariant inverse metric component `g^{μν}` at a spacetime point.",
               "signature": "noncomputable def ginvComp {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d)\n    (μ ν : Fin 1 ⊕ Fin d) : ℝ"
             },
@@ -19705,7 +19709,7 @@
               "text": "CoordinateMetric.gMatrix",
               "fullName": "GeneralRelativity.CoordinateMetric.gMatrix",
               "kind": "def",
-              "line": 156,
+              "line": 160,
               "doc": "Matrix of covariant metric components `g_{μν}` at a spacetime point.",
               "signature": "noncomputable def gMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
             },
@@ -19713,7 +19717,7 @@
               "text": "CoordinateMetric.ginvMatrix",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix",
               "kind": "def",
-              "line": 161,
+              "line": 165,
               "doc": "Matrix of contravariant inverse metric components `g^{μν}` at a spacetime point.",
               "signature": "noncomputable def ginvMatrix {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) :\n    Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ"
             },
@@ -19721,7 +19725,7 @@
               "text": "CoordinateMetric.gComp_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.gComp_symm",
               "kind": "lemma",
-              "line": 166,
+              "line": 170,
               "doc": "Symmetry of covariant metric components: `g_{μν} = g_{νμ}`.",
               "signature": "lemma gComp_symm {d : ℕ} (C : CoordinateMetric d) (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d) :\n    C.gComp x μ ν = C.gComp x ν μ"
             },
@@ -19729,7 +19733,7 @@
               "text": "CoordinateMetric.ofInvLeft",
               "fullName": "GeneralRelativity.CoordinateMetric.ofInvLeft",
               "kind": "def",
-              "line": 219,
+              "line": 223,
               "doc": "Construct a coordinate metric from the covariant metric, its inverse, symmetry, and the left-inverse contraction `g_{μρ} g^{ρν} = δ_μ^ν` on `domain`, which also determines the right-inverse contraction `g^{μρ} g_{ρν} = δ^μ_ν`.",
               "signature": "noncomputable def ofInvLeft {d : ℕ}\n    (g : SpaceTime d → ℝT[d, .down, .down])\n    (ginv : SpaceTime d → ℝT[d, .up, .up])\n    (domain : Set (SpaceTime d))\n    (symm : ∀ x, {g x | μ ν = g x | ν μ}ᵀ)\n    (inv_left : ∀ x ∈ domain,\n      perm…"
             },
@@ -19737,7 +19741,7 @@
               "text": "CoordinateMetric.const",
               "fullName": "GeneralRelativity.CoordinateMetric.const",
               "kind": "def",
-              "line": 252,
+              "line": 256,
               "doc": "Constant symmetric invertible metric field defined everywhere on `SpaceTime d`.",
               "signature": "noncomputable def const {d : ℕ} (G : ℝT[d, .down, .down]) (Ginv : ℝT[d, .up, .up])\n    (hsymm : {G | μ ν = G | ν μ}ᵀ)\n    (hinv : permT id (IsReindexing.auto) {G | μ ρ ⊗ Ginv | ρ ν}ᵀ =\n      unitTensor (S := realLorentzTensor d) .up) : Coo…"
             },
@@ -19745,7 +19749,7 @@
               "text": "CoordinateMetric.minkowski",
               "fullName": "GeneralRelativity.CoordinateMetric.minkowski",
               "kind": "def",
-              "line": 261,
+              "line": 265,
               "doc": "The `(1 + d)`-dimensional flat Minkowski spacetime metric field built directly from `realLorentzTensor.coMetric d` (`η' d`) and `realLorentzTensor.contrMetric d` (`η d`) on `SpaceTime d` with global regular domain `Set.univ`.",
               "signature": "noncomputable def minkowski (d : ℕ := 3) : CoordinateMetric d"
             },
@@ -19753,7 +19757,7 @@
               "text": "CoordinateMetric.sum_g_mul_ginv",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_g_mul_ginv",
               "kind": "lemma",
-              "line": 306,
+              "line": 312,
               "doc": "Componentwise metric-inverse contraction on the regular domain: `∑ ρ, g_{μρ} g^{ρν} = δ_μ^ν`.",
               "signature": "lemma sum_g_mul_ginv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.gComp x μ ρ * C.ginvComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -19761,7 +19765,7 @@
               "text": "CoordinateMetric.sum_ginv_mul_g",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginv_mul_g",
               "kind": "lemma",
-              "line": 317,
+              "line": 323,
               "doc": "Componentwise inverse-metric contraction on the regular domain: `∑ ρ, g^{μρ} g_{ρν} = δ^μ_ν`.",
               "signature": "lemma sum_ginv_mul_g {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain)\n    (μ ν : Fin 1 ⊕ Fin d) :\n    (∑ ρ : Fin 1 ⊕ Fin d, C.ginvComp x μ ρ * C.gComp x ρ ν) = if μ = ν then 1 else 0"
             },
@@ -19769,15 +19773,23 @@
               "text": "CoordinateMetric.sum_ginvComp_mul_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_gComp",
               "kind": "lemma",
-              "line": 328,
+              "line": 334,
               "doc": "The inverse-metric contraction of the metric components is the spacetime dimension: `∑ μ ν, g^{μν} g_{μν} = 1 + d`, the trace of the metric.",
               "signature": "lemma sum_ginvComp_mul_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) :\n    (∑ μ : Fin 1 ⊕ Fin d, ∑ ν : Fin 1 ⊕ Fin d,\n        C.ginvComp x μ ν * C.gComp x μ ν) = (d : ℝ) + 1"
+            },
+            {
+              "text": "CoordinateMetric.sum_ginvComp_mul_add_gComp",
+              "fullName": "GeneralRelativity.CoordinateMetric.sum_ginvComp_mul_add_gComp",
+              "kind": "lemma",
+              "line": 359,
+              "doc": "For scalars `a` and `b`, covariant components `T` and metric `g` at a regular point, the trace of `a T + b g` is `a` times the trace of `T` plus `b` times the spacetime dimension.",
+              "signature": "lemma sum_ginvComp_mul_add_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (T : (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ) (a b : ℝ) :\n    (∑ i, ∑ j, C.ginvComp x i j * (a * T i j + b * C.gComp x i j)) =\n      …"
             },
             {
               "text": "CoordinateMetric.ginvMatrix_eq_inv",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvMatrix_eq_inv",
               "kind": "lemma",
-              "line": 398,
+              "line": 426,
               "doc": "On the regular domain, the inverse metric matrix equals the matrix inverse of `gMatrix`.",
               "signature": "lemma ginvMatrix_eq_inv {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    C.ginvMatrix x = (C.gMatrix x)⁻¹"
             },
@@ -19785,7 +19797,7 @@
               "text": "CoordinateMetric.ginv_symm",
               "fullName": "GeneralRelativity.CoordinateMetric.ginv_symm",
               "kind": "lemma",
-              "line": 409,
+              "line": 437,
               "doc": "Symmetry of the inverse metric tensor on the regular domain: `g^{μν} = g^{νμ}`.",
               "signature": "lemma ginv_symm {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d} (hx : x ∈ C.domain) :\n    {C.ginv x | μ ν = C.ginv x | ν μ}ᵀ"
             },
@@ -19793,7 +19805,7 @@
               "text": "CoordinateMetric.ginvComp_differentiableAt",
               "fullName": "GeneralRelativity.CoordinateMetric.ginvComp_differentiableAt",
               "kind": "lemma",
-              "line": 419,
+              "line": 447,
               "doc": "For a coordinate metric whose components are differentiable at an interior point of its regular domain, the inverse metric components are also differentiable at that point.",
               "signature": "lemma ginvComp_differentiableAt {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hdom : C.domain ∈ nhds x)\n    (hgD : ∀ a b, DifferentiableAt ℝ (fun y => C.gComp y a b) x)\n    (a b : Fin 1 ⊕ Fin d) :\n    DifferentiableAt ℝ (fun y =>…"
             },
@@ -19801,7 +19813,7 @@
               "text": "CoordinateMetric.contract_ginvComp_gComp",
               "fullName": "GeneralRelativity.CoordinateMetric.contract_ginvComp_gComp",
               "kind": "lemma",
-              "line": 391,
+              "line": 419,
               "doc": "Lowering the components of `v` with the metric and raising them again with the inverse metric returns `v`: `∑ l, g^{ρl} (∑ a, g_{la} v^a) = v^ρ`. This is the component form of `g^{ρl} g_{la} = δ^ρ_a`.",
               "signature": "lemma contract_ginvComp_gComp {d : ℕ} (C : CoordinateMetric d) {x : SpaceTime d}\n    (hx : x ∈ C.domain) (ρ : Fin 1 ⊕ Fin d) (v : Fin 1 ⊕ Fin d → ℝ) :\n    (∑ l, C.ginvComp x ρ l * (∑ a, C.gComp x l a * v a)) = v ρ"
             }
@@ -20869,6 +20881,222 @@
             }
           ],
           "exists": true
+        },
+        {
+          "index": 27,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/FieldEquation.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.EinsteinFieldEquationAt",
+              "fullName": "GeneralRelativity.CoordinateMetric.EinsteinFieldEquationAt",
+              "kind": "def",
+              "line": 80,
+              "doc": "At a point in the domain of a metric `g`, the Einstein tensor `G_{μν}` and the stress-energy components `T_{μν}` satisfy the field equation `G_{μν} + Λ g_{μν} = (8 π G / c⁴) T_{μν}`. The cosmological constant `Λ` has dimension `L⁻²` and Newton's constant `G` has dimension `L³ M⁻¹ T⁻²`. Their values, the speed of light `c` and the chart components must use the same system of units. Section D tre…",
+              "signature": "def EinsteinFieldEquationAt (C : CoordinateMetric 3) (c : SpeedOfLight)\n    (Λ : WithDim (L𝓭⁻¹ * L𝓭⁻¹) ℝ) (G : WithDim (L𝓭 * L𝓭 * L𝓭 * M𝓭⁻¹ * T𝓭⁻¹ * T𝓭⁻¹) ℝ)\n    (T : SpaceTime 3 → (Fin 1 ⊕ Fin 3) → (Fin 1 ⊕ Fin 3) → ℝ) (x : SpaceT…"
+            },
+            {
+              "text": "CoordinateMetric.EinsteinFieldEquationAt.apply_eq_swap",
+              "fullName": "GeneralRelativity.CoordinateMetric.EinsteinFieldEquationAt.apply_eq_swap",
+              "kind": "lemma",
+              "line": 93,
+              "doc": "At an interior point of the metric domain, the Einstein field equation forces the stress-energy components to be symmetric if the metric is twice continuously differentiable there and Newton's constant `G` is nonzero.",
+              "signature": "lemma EinsteinFieldEquationAt.apply_eq_swap (h : C.EinsteinFieldEquationAt c Λ G T x)\n    (hdom : C.domain ∈ nhds x) (hg : ∀ i j, ContDiffAt ℝ 2 (fun y => C.gComp y i j) x)\n    (hG : G.val ≠ 0) (i j : Fin 1 ⊕ Fin 3) : T x i j = T x j i"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 28,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/Coupling.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.einsteinCoupling",
+              "fullName": "GeneralRelativity.einsteinCoupling",
+              "kind": "def",
+              "line": 54,
+              "doc": "The Einstein gravitational coupling `κ = 8 π G / c⁴` in the units of Newton's constant `G` and the speed of light `c`.",
+              "signature": "noncomputable def einsteinCoupling (G : WithDim (L𝓭 * L𝓭 * L𝓭 * M𝓭⁻¹ * T𝓭⁻¹ * T𝓭⁻¹) ℝ)\n    (c : SpeedOfLight) : WithDim (L𝓭⁻¹ * M𝓭⁻¹ * T𝓭 * T𝓭) ℝ"
+            },
+            {
+              "text": "GeneralRelativity.einsteinCoupling_val",
+              "fullName": "GeneralRelativity.einsteinCoupling_val",
+              "kind": "lemma",
+              "line": 61,
+              "doc": "The numerical factor multiplying the stress-energy components in the field equation.",
+              "signature": "lemma einsteinCoupling_val :\n    (einsteinCoupling G c).val = 8 * Real.pi * G.val / (c : ℝ) ^ 4"
+            },
+            {
+              "text": "GeneralRelativity.einsteinCoupling_val_ne_zero",
+              "fullName": "GeneralRelativity.einsteinCoupling_val_ne_zero",
+              "kind": "lemma",
+              "line": 65,
+              "doc": "A nonzero Newton's constant gives a nonzero coupling to matter.",
+              "signature": "lemma einsteinCoupling_val_ne_zero (hG : G.val ≠ 0) : (einsteinCoupling G c).val ≠ 0"
+            },
+            {
+              "text": "GeneralRelativity.einsteinCoupling_scaleUnit",
+              "fullName": "GeneralRelativity.einsteinCoupling_scaleUnit",
+              "kind": "lemma",
+              "line": 73,
+              "doc": "Converting Newton's constant and the speed of light to new units before computing the Einstein coupling gives the same result as converting the coupling itself.",
+              "signature": "lemma einsteinCoupling_scaleUnit (u v : LTMCTUnitChoices) :\n    einsteinCoupling (scaleUnit u v G) (scaleUnit u v c) =\n      scaleUnit u v (einsteinCoupling G c)"
+            },
+            {
+              "text": "GeneralRelativity.einsteinCoupling_isDimensionallyCorrect",
+              "fullName": "GeneralRelativity.einsteinCoupling_isDimensionallyCorrect",
+              "kind": "lemma",
+              "line": 85,
+              "doc": "The Einstein coupling is a dimensionally correct function of Newton's constant and the speed of light.",
+              "signature": "lemma einsteinCoupling_isDimensionallyCorrect : IsDimensionallyCorrect einsteinCoupling"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 29,
+          "file": "PhyslibAlpha/Relativity/General/CoordinateMetric/Basic.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.stressEnergyTrace",
+              "fullName": "GeneralRelativity.CoordinateMetric.stressEnergyTrace",
+              "kind": "def",
+              "line": 370,
+              "doc": "The trace `g^{μν} T_{μν}` contracts the covariant stress-energy components `T_{μν}` with the inverse metric components `g^{μν}` in the same chart.",
+              "signature": "noncomputable def stressEnergyTrace {d : ℕ} (C : CoordinateMetric d)\n    (T : SpaceTime d → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ) (x : SpaceTime d) : ℝ"
+            },
+            {
+              "text": "CoordinateMetric.stressEnergyTrace_def",
+              "fullName": "GeneralRelativity.CoordinateMetric.stressEnergyTrace_def",
+              "kind": "lemma",
+              "line": 375,
+              "doc": "The stress-energy trace contracts both indices of the source with the inverse metric.",
+              "signature": "lemma stressEnergyTrace_def {d : ℕ} (C : CoordinateMetric d)\n    (T : SpaceTime d → (Fin 1 ⊕ Fin d) → (Fin 1 ⊕ Fin d) → ℝ) (x : SpaceTime d) :\n    C.stressEnergyTrace T x = ∑ i, ∑ j, C.ginvComp x i j * T x i j"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 30,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/FieldEquation.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.EinsteinFieldEquationAt.ricciScalar_eq",
+              "fullName": "GeneralRelativity.CoordinateMetric.EinsteinFieldEquationAt.ricciScalar_eq",
+              "kind": "lemma",
+              "line": 102,
+              "doc": "The trace of the four-dimensional field equation fixes the scalar curvature at the point.",
+              "signature": "lemma EinsteinFieldEquationAt.ricciScalar_eq (h : C.EinsteinFieldEquationAt c Λ G T x) :\n    C.ricciScalar x = 4 * Λ.val - (einsteinCoupling G c).val * C.stressEnergyTrace T x"
+            },
+            {
+              "text": "CoordinateMetric.EinsteinFieldEquationAt.ricciScalar_eq_of_stressEnergyTrace_eq_zero",
+              "fullName": "GeneralRelativity.CoordinateMetric.EinsteinFieldEquationAt.ricciScalar_eq_of_stressEnergyTrace_eq_zero",
+              "kind": "lemma",
+              "line": 116,
+              "doc": "For a trace-free source, the Einstein field equation gives a scalar curvature equal to four times the cosmological constant.",
+              "signature": "lemma EinsteinFieldEquationAt.ricciScalar_eq_of_stressEnergyTrace_eq_zero\n    (h : C.EinsteinFieldEquationAt c Λ G T x) (hT : C.stressEnergyTrace T x = 0) :\n    C.ricciScalar x = 4 * Λ.val"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 31,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/FieldEquation.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.ricciScalar_eq_of_ricciComp_eq",
+              "fullName": "GeneralRelativity.CoordinateMetric.ricciScalar_eq_of_ricciComp_eq",
+              "kind": "lemma",
+              "line": 125,
+              "doc": "Contracting the trace-reversed Ricci equation in four dimensions gives the scalar curvature in terms of the cosmological constant and the stress-energy trace.",
+              "signature": "lemma ricciScalar_eq_of_ricciComp_eq (hx : x ∈ C.domain)\n    (h : ∀ i j, C.ricciComp x i j = (einsteinCoupling G c).val *\n      (T x i j - C.stressEnergyTrace T x / 2 * C.gComp x i j) + Λ.val * C.gComp x i j) :\n    C.ricciScalar x = 4 * Λ.…"
+            },
+            {
+              "text": "CoordinateMetric.einsteinFieldEquationAt_iff_ricciComp_eq",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinFieldEquationAt_iff_ricciComp_eq",
+              "kind": "lemma",
+              "line": 140,
+              "doc": "In four dimensions the Einstein field equation is equivalent to the Ricci equation with trace-reversed stress-energy and a cosmological term.",
+              "signature": "lemma einsteinFieldEquationAt_iff_ricciComp_eq (hx : x ∈ C.domain) :\n    C.EinsteinFieldEquationAt c Λ G T x ↔\n      ∀ i j, C.ricciComp x i j = (einsteinCoupling G c).val *\n        (T x i j - C.stressEnergyTrace T x / 2 * C.gComp x i j) + …"
+            },
+            {
+              "text": "CoordinateMetric.einsteinFieldEquationAt_iff_ricciComp_eq_of_vacuum",
+              "fullName": "GeneralRelativity.CoordinateMetric.einsteinFieldEquationAt_iff_ricciComp_eq_of_vacuum",
+              "kind": "lemma",
+              "line": 156,
+              "doc": "At a vacuum point the field equation holds exactly when the Ricci tensor equals the cosmological constant times the metric.",
+              "signature": "lemma einsteinFieldEquationAt_iff_ricciComp_eq_of_vacuum (hx : x ∈ C.domain)\n    (hT : ∀ i j, T x i j = 0) :\n    C.EinsteinFieldEquationAt c Λ G T x ↔ ∀ i j, C.ricciComp x i j = Λ.val * C.gComp x i j"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 32,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/ComponentEquation.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.EinsteinComponentEquation",
+              "fullName": "GeneralRelativity.EinsteinComponentEquation",
+              "kind": "def",
+              "line": 55,
+              "doc": "For metric component `g` of dimension `D`, the Einstein component `E` and stress-energy component `T` satisfy `E + Λ g = (8 π G / c⁴) T`, where `Λ` is the cosmological constant, `G` is Newton's constant and `c` is the speed of light.",
+              "signature": "def EinsteinComponentEquation (D : Dimension LTMCTDimensionBase)\n    (E : WithDim (D * (L𝓭⁻¹ * L𝓭⁻¹)) ℝ) (g : WithDim D ℝ) (Λ : WithDim (L𝓭⁻¹ * L𝓭⁻¹) ℝ)\n    (G : WithDim (L𝓭 * L𝓭 * L𝓭 * M𝓭⁻¹ * T𝓭⁻¹ * T𝓭⁻¹) ℝ) (c : SpeedOfLight)\n …"
+            },
+            {
+              "text": "GeneralRelativity.einsteinComponentEquation_isDimensionallyCorrect",
+              "fullName": "GeneralRelativity.einsteinComponentEquation_isDimensionallyCorrect",
+              "kind": "lemma",
+              "line": 62,
+              "doc": "The component equation is invariant under changes of units for any metric dimension.",
+              "signature": "lemma einsteinComponentEquation_isDimensionallyCorrect (D : Dimension LTMCTDimensionBase) :\n    IsDimensionallyCorrect (EinsteinComponentEquation D)"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 33,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/TraceEquation.lean",
+          "declarations": [
+            {
+              "text": "GeneralRelativity.EinsteinTraceEquation",
+              "fullName": "GeneralRelativity.EinsteinTraceEquation",
+              "kind": "def",
+              "line": 55,
+              "doc": "The scalar trace equation `R = 4 Λ - (8 π G / c⁴) T` relates the scalar curvature `R` to the cosmological constant `Λ` and the stress-energy trace `T`, which has the dimension of pressure. The coupling uses Newton's constant `G` and the speed of light `c`.",
+              "signature": "def EinsteinTraceEquation (R Λ : WithDim (L𝓭⁻¹ * L𝓭⁻¹) ℝ)\n    (G : WithDim (L𝓭 * L𝓭 * L𝓭 * M𝓭⁻¹ * T𝓭⁻¹ * T𝓭⁻¹) ℝ) (c : SpeedOfLight)\n    (T : WithDim (M𝓭 * L𝓭⁻¹ * T𝓭⁻¹ * T𝓭⁻¹) ℝ) : Prop"
+            },
+            {
+              "text": "GeneralRelativity.einsteinTraceEquation_isDimensionallyCorrect",
+              "fullName": "GeneralRelativity.einsteinTraceEquation_isDimensionallyCorrect",
+              "kind": "lemma",
+              "line": 61,
+              "doc": "The trace equation holds in one system of units exactly when it holds in every system.",
+              "signature": "lemma einsteinTraceEquation_isDimensionallyCorrect :\n    IsDimensionallyCorrect EinsteinTraceEquation"
+            }
+          ],
+          "exists": true
+        },
+        {
+          "index": 34,
+          "file": "PhyslibAlpha/Relativity/General/Einstein/FieldEquation.lean",
+          "declarations": [
+            {
+              "text": "CoordinateMetric.EinsteinFieldEquationAt.einsteinComponentEquation_scaleUnit",
+              "fullName": "GeneralRelativity.CoordinateMetric.EinsteinFieldEquationAt.einsteinComponentEquation_scaleUnit",
+              "kind": "lemma",
+              "line": 177,
+              "doc": "Each component of a solution still satisfies the field equation after a change of units, for any dimension of the chosen metric component in the fixed chart.",
+              "signature": "lemma EinsteinFieldEquationAt.einsteinComponentEquation_scaleUnit\n    (h : C.EinsteinFieldEquationAt c Λ G T x) (D : Dimension LTMCTDimensionBase)\n    (i j : Fin 1 ⊕ Fin 3) (u v : LTMCTUnitChoices) :\n    EinsteinComponentEquation D (scaleU…"
+            },
+            {
+              "text": "CoordinateMetric.EinsteinFieldEquationAt.einsteinTraceEquation_scaleUnit",
+              "fullName": "GeneralRelativity.CoordinateMetric.EinsteinFieldEquationAt.einsteinTraceEquation_scaleUnit",
+              "kind": "lemma",
+              "line": 190,
+              "doc": "A solution still satisfies the trace equation after converting the scalar quantities to a new system of units.",
+              "signature": "lemma EinsteinFieldEquationAt.einsteinTraceEquation_scaleUnit\n    (h : C.EinsteinFieldEquationAt c Λ G T x) (u v : LTMCTUnitChoices) :\n    EinsteinTraceEquation (scaleUnit u v ⟨C.ricciScalar x⟩) (scaleUnit u v Λ)\n      (scaleUnit u v G) (s…"
+            }
+          ],
+          "exists": true
         }
       ],
       "references": [
@@ -20940,6 +21168,20 @@
           "done": true,
           "citations": [
             7
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            8
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            8
           ],
           "alpha": true
         },
@@ -21073,6 +21315,84 @@
           "done": true,
           "citations": [
             23
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            27
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            28
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            28
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            27
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            29
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            30
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            31
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            31,
+            23
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            32
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            33
+          ],
+          "alpha": true
+        },
+        {
+          "done": true,
+          "citations": [
+            34
           ],
           "alpha": true
         },
@@ -35212,7 +35532,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1070,
+      "leanFiles": 1087,
       "hasApiMap": false
     },
     {
@@ -35407,7 +35727,7 @@
     },
     {
       "path": "PhyslibAlpha/CondensedMatter",
-      "leanFiles": 70,
+      "leanFiles": 71,
       "hasApiMap": false
     },
     {
@@ -35432,7 +35752,7 @@
     },
     {
       "path": "PhyslibAlpha/CondensedMatter/IsingModel",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -35542,7 +35862,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics",
-      "leanFiles": 169,
+      "leanFiles": 172,
       "hasApiMap": false
     },
     {
@@ -35577,7 +35897,7 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/ForMathlib",
-      "leanFiles": 8,
+      "leanFiles": 11,
       "hasApiMap": false
     },
     {
@@ -35592,7 +35912,12 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/ForMathlib/Analysis",
-      "leanFiles": 1,
+      "leanFiles": 3,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/ForMathlib/Analysis/InnerProductSpace",
+      "leanFiles": 2,
       "hasApiMap": false
     },
     {
@@ -35602,6 +35927,16 @@
     },
     {
       "path": "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/ForMathlib/Data",
+      "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Mathematics/ForMathlib/Data/Real",
       "leanFiles": 1,
       "hasApiMap": false
     },
@@ -36382,7 +36717,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 156,
+      "leanFiles": 168,
       "hasApiMap": false
     },
     {
@@ -36417,7 +36752,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General",
-      "leanFiles": 108,
+      "leanFiles": 112,
       "hasApiMap": false
     },
     {
@@ -36427,7 +36762,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/General/Einstein",
-      "leanFiles": 4,
+      "leanFiles": 8,
       "hasApiMap": false
     },
     {
@@ -36483,6 +36818,16 @@
     {
       "path": "PhyslibAlpha/Relativity/General/Schwarzschild",
       "leanFiles": 1,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/KinematicalGroup",
+      "leanFiles": 4,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/Relativity/LinearFrameTransformation",
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -36582,17 +36927,22 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 26,
+      "leanFiles": 27,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space",
-      "leanFiles": 13,
+      "leanFiles": 14,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space/Derivatives",
       "leanFiles": 2,
+      "hasApiMap": false
+    },
+    {
+      "path": "PhyslibAlpha/SpaceAndTime/Space/EuclideanGroup",
+      "leanFiles": 1,
       "hasApiMap": false
     },
     {

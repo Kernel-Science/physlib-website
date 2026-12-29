@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "4e76aaeaa484b64526fcd10b6ac9b8f347642c59",
+  "revision": "b0285e50a1a074bc7e65040a1772118d915379a3",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -885,6 +885,13 @@
       "apiMaps": []
     },
     {
+      "path": "Mathematics.ForMathlib.Analysis.InnerProductSpace",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Mathematics.ForMathlib.Analysis.Normed",
       "libraries": [
         "PhyslibAlpha"
@@ -902,6 +909,20 @@
       "path": "Mathematics.ForMathlib.CStarAlgebra",
       "libraries": [
         "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.ForMathlib.Data",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Mathematics.ForMathlib.Data.Real",
+      "libraries": [
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -2821,6 +2842,20 @@
       "apiMaps": []
     },
     {
+      "path": "Relativity.KinematicalGroup",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "Relativity.LinearFrameTransformation",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "Relativity.LorentzAlgebra",
       "libraries": [
         "Physlib"
@@ -3142,7 +3177,8 @@
     {
       "path": "SpaceAndTime.Space.EuclideanGroup",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": []
     },
@@ -4453,6 +4489,7 @@
     "PhyslibAlpha/CondensedMatter/IsingModel/Basic.lean",
     "PhyslibAlpha/CondensedMatter/IsingModel/CanonicalEnsemble.lean",
     "PhyslibAlpha/CondensedMatter/IsingModel/Examples.lean",
+    "PhyslibAlpha/CondensedMatter/IsingModel/MeanField.lean",
     "PhyslibAlpha/CondensedMatter/QuasiLocal/Gibbs.lean",
     "PhyslibAlpha/CondensedMatter/QuasiLocal/GibbsSymmetry.lean",
     "PhyslibAlpha/CondensedMatter/QuasiLocal/Instances.lean",
@@ -4548,7 +4585,10 @@
     "PhyslibAlpha/Mathematics/ExteriorAlgebra.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/SumSmulPow.lean",
+    "PhyslibAlpha/Mathematics/ForMathlib/Analysis/InnerProductSpace/Decomposition.lean",
+    "PhyslibAlpha/Mathematics/ForMathlib/Analysis/InnerProductSpace/Rotation.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/MatrixExponential.lean",
+    "PhyslibAlpha/Mathematics/ForMathlib/Data/Real/Unbounded.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/Scalar.lean",
     "PhyslibAlpha/Mathematics/ForMathlib/Fin.lean",
@@ -5113,8 +5153,12 @@
     "PhyslibAlpha/Relativity/General/CoordinateMetric/Riemann.lean",
     "PhyslibAlpha/Relativity/General/CoordinateMetric/ToRiemannTensor.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Basic.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/ComponentEquation.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/Coupling.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/FieldEquation.lean",
     "PhyslibAlpha/Relativity/General/Einstein/OfRiemann.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
+    "PhyslibAlpha/Relativity/General/Einstein/TraceEquation.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
     "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
@@ -5210,6 +5254,14 @@
     "PhyslibAlpha/Relativity/General/Riemann/OfConnection.lean",
     "PhyslibAlpha/Relativity/General/Schwarzschild/IncompressibleSphere.lean",
     "PhyslibAlpha/Relativity/IsLorentzDeriv.lean",
+    "PhyslibAlpha/Relativity/KinematicalGroup/Basic.lean",
+    "PhyslibAlpha/Relativity/KinematicalGroup/Classification.lean",
+    "PhyslibAlpha/Relativity/KinematicalGroup/IntervalSubgroup.lean",
+    "PhyslibAlpha/Relativity/KinematicalGroup/InvariantInterval.lean",
+    "PhyslibAlpha/Relativity/LinearFrameTransformation/Basic.lean",
+    "PhyslibAlpha/Relativity/LinearFrameTransformation/Galilean.lean",
+    "PhyslibAlpha/Relativity/LinearFrameTransformation/Interval.lean",
+    "PhyslibAlpha/Relativity/LinearFrameTransformation/Lorentz.lean",
     "PhyslibAlpha/Relativity/LorentzGroup/Basic.lean",
     "PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean",
     "PhyslibAlpha/Relativity/LorentzGroup/FermionicParity.lean",
@@ -5252,6 +5304,7 @@
     "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/EuclideanGroup/Isometry.lean",
     "PhyslibAlpha/SpaceAndTime/Space/FieldLineCurvature.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/HalfPlane.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/Line.lean",
