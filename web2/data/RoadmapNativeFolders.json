@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "b0285e50a1a074bc7e65040a1772118d915379a3",
+  "revision": "cd4d4e0bf5056da7e13cb1b739535c4a08d4cb39",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -312,7 +312,21 @@
       "apiMaps": []
     },
     {
+      "path": "ClassicalMechanics.NewtonianGravity",
+      "libraries": [
+        "Physlib"
+      ],
+      "apiMaps": []
+    },
+    {
       "path": "ClassicalMechanics.NewtonianPotential",
+      "libraries": [
+        "PhyslibAlpha"
+      ],
+      "apiMaps": []
+    },
+    {
+      "path": "ClassicalMechanics.NewtonianPotential.GaussianDensity",
       "libraries": [
         "PhyslibAlpha"
       ],
@@ -3143,7 +3157,8 @@
     {
       "path": "SpaceAndTime.GalileanGroup",
       "libraries": [
-        "Physlib"
+        "Physlib",
+        "PhyslibAlpha"
       ],
       "apiMaps": [
         "Physlib"
@@ -3151,7 +3166,9 @@
     },
     {
       "path": "SpaceAndTime.ReferenceFrame",
-      "libraries": [],
+      "libraries": [
+        "PhyslibAlpha"
+      ],
       "apiMaps": [
         "Physlib"
       ]
@@ -3470,6 +3487,7 @@
     "Physlib/ClassicalMechanics/Lagrangian/FirstVariation.lean",
     "Physlib/ClassicalMechanics/Lagrangian/TotalDerivativeEquivalence.lean",
     "Physlib/ClassicalMechanics/Mass/MassUnit.lean",
+    "Physlib/ClassicalMechanics/NewtonianGravity/GravitationalConstant.lean",
     "Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean",
     "Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean",
     "Physlib/ClassicalMechanics/Pendulum/MiscellaneousPendulumPivotMotions.lean",
@@ -3618,6 +3636,7 @@
     "Physlib/Mathematics/ForMathlib/Geometry/Manifold/Sphere.lean",
     "Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean",
     "Physlib/Mathematics/ForMathlib/Hermitian.lean",
+    "Physlib/Mathematics/ForMathlib/HilbertSpace/HilbertBasis.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean",
     "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean",
@@ -3710,6 +3729,7 @@
     "Physlib/Optics/Basic.lean",
     "Physlib/Optics/Frequency.lean",
     "Physlib/Optics/Interface/Fresnel.lean",
+    "Physlib/Optics/Interface/Jones.lean",
     "Physlib/Optics/Polarization/Basic.lean",
     "Physlib/Optics/Polarization/CoherencyMatrix.lean",
     "Physlib/Optics/Polarization/Jones.lean",
@@ -4410,6 +4430,7 @@
     "PhyslibAlpha/ClassicalMechanics/MomentMap/Cohomology.lean",
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMass.lean",
     "PhyslibAlpha/ClassicalMechanics/MomentMap/GalileanMassCocycle.lean",
+    "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/GaussianDensity/Basic.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/GaussianKernel.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean",
     "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InvNormKernel.lean",
@@ -5160,7 +5181,6 @@
     "PhyslibAlpha/Relativity/General/Einstein/Trace.lean",
     "PhyslibAlpha/Relativity/General/Einstein/TraceEquation.lean",
     "PhyslibAlpha/Relativity/General/Einstein/Vacuum.lean",
-    "PhyslibAlpha/Relativity/General/GravitationalConstant.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Conformal/Basic.lean",
     "PhyslibAlpha/Relativity/General/Metrics/Conformal/Christoffel.lean",
@@ -5258,6 +5278,7 @@
     "PhyslibAlpha/Relativity/KinematicalGroup/Classification.lean",
     "PhyslibAlpha/Relativity/KinematicalGroup/IntervalSubgroup.lean",
     "PhyslibAlpha/Relativity/KinematicalGroup/InvariantInterval.lean",
+    "PhyslibAlpha/Relativity/KinematicalGroup/ReferenceFrame.lean",
     "PhyslibAlpha/Relativity/LinearFrameTransformation/Basic.lean",
     "PhyslibAlpha/Relativity/LinearFrameTransformation/Galilean.lean",
     "PhyslibAlpha/Relativity/LinearFrameTransformation/Interval.lean",
@@ -5299,7 +5320,11 @@
     "PhyslibAlpha/Relativity/Tensors/Equivariant.lean",
     "PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean",
     "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
+    "PhyslibAlpha/SpaceAndTime/GalileanGroup/Faithful.lean",
+    "PhyslibAlpha/SpaceAndTime/ReferenceFrame/Coordinates.lean",
+    "PhyslibAlpha/SpaceAndTime/ReferenceFrame/Galilean.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Axisymmetric.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/ContMDiff.lean",
     "PhyslibAlpha/SpaceAndTime/Space/CrossProduct.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
