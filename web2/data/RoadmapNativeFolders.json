@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "cd4d4e0bf5056da7e13cb1b739535c4a08d4cb39",
+  "revision": "24e4750f0642af78f45188e27daf439d8603028b",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -3732,6 +3732,7 @@
     "Physlib/Optics/Interface/Jones.lean",
     "Physlib/Optics/Polarization/Basic.lean",
     "Physlib/Optics/Polarization/CoherencyMatrix.lean",
+    "Physlib/Optics/Polarization/CoherencyStokes.lean",
     "Physlib/Optics/Polarization/Jones.lean",
     "Physlib/Optics/Wavelength.lean",
     "Physlib/Particles/BeyondTheStandardModel/GeorgiGlashow/Basic.lean",
@@ -3963,6 +3964,8 @@
     "Physlib/QuantumMechanics/HilbertSpaces/Effect.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Basic.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Operators.lean",
+    "Physlib/QuantumMechanics/HilbertSpaces/NormalChannel.lean",
+    "Physlib/QuantumMechanics/HilbertSpaces/NormalState.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Basic.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Gaussians.lean",
     "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
@@ -5319,7 +5322,6 @@
     "PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean",
     "PhyslibAlpha/Relativity/Tensors/Equivariant.lean",
     "PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean",
-    "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
     "PhyslibAlpha/SpaceAndTime/GalileanGroup/Faithful.lean",
     "PhyslibAlpha/SpaceAndTime/ReferenceFrame/Coordinates.lean",
     "PhyslibAlpha/SpaceAndTime/ReferenceFrame/Galilean.lean",

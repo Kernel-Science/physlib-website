@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "cd4d4e0bf5056da7e13cb1b739535c4a08d4cb39",
-  "generatedAt": "2026-12-30T21:43:00.318Z",
+  "commit": "24e4750f0642af78f45188e27daf439d8603028b",
+  "generatedAt": "2026-12-31T22:13:20.437Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -19626,31 +19626,39 @@
         },
         {
           "index": 5,
-          "file": "PhyslibAlpha/Relativity/Tensors/Reindexing.lean",
+          "file": "Physlib/Relativity/Tensors/Reindexing.lean",
           "declarations": [
             {
               "text": "IsReindexing.inv_eq_of_rightInverse",
               "fullName": "TensorSpecies.Tensor.IsReindexing.inv_eq_of_rightInverse",
               "kind": "lemma",
-              "line": 60,
-              "doc": "Evaluate `IsReindexing.inv` from an explicit injective permutation and its right inverse.",
-              "signature": "lemma inv_eq_of_rightInverse {C : Type} {n : ℕ} {c₁ c₂ : Fin n → C} (f g : Fin n → Fin n)\n    (hinj : ∀ a b : Fin n, f a = f b → a = b)\n    (hfg : ∀ i : Fin n, f (g i) = i) {hf : IsReindexing c₁ c₂ f} (i : Fin n) :\n    IsReindexing.inv f h…"
+              "line": 175,
+              "doc": "If `g` is a right inverse of the index relabelling `f`, then the inverse reindexing sends each index `i` to `g i`.",
+              "signature": "lemma inv_eq_of_rightInverse {n m : ℕ} {c : Fin n → C} {c1 : Fin m → C}\n    (f : Fin m → Fin n) (g : Fin n → Fin m)\n    (hfg : Function.RightInverse g f) {hf : IsReindexing c c1 f} (i : Fin n) :\n    hf.inv f i = g i"
             },
             {
-              "text": "IsReindexing.inv_swap",
-              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_swap",
+              "text": "IsReindexing.inv_eq_self_of_involutive",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_eq_self_of_involutive",
               "kind": "lemma",
-              "line": 67,
-              "doc": "The inverse of the rank-two swap `![1, 0]` is the swap itself.",
-              "signature": "lemma inv_swap {C : Type} {c₁ c₂ : Fin 2 → C} {hf : IsReindexing c₁ c₂ ![1, 0]} (i : Fin 2) :\n    IsReindexing.inv ![1, 0] hf i = ![1, 0] i"
+              "line": 183,
+              "doc": "If an index relabelling `f` is an involution, then the inverse reindexing sends each index `i` to `f i`.",
+              "signature": "lemma inv_eq_self_of_involutive {n : ℕ} {c c1 : Fin n → C} (f : Fin n → Fin n)\n    (hf_inv : Function.Involutive f) {hf : IsReindexing c c1 f} (i : Fin n) :\n    hf.inv f i = f i"
             },
             {
-              "text": "IsReindexing.inv_cycle3",
-              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_cycle3",
+              "text": "IsReindexing.inv_swap_two_eq",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_swap_two_eq",
               "kind": "lemma",
-              "line": 72,
-              "doc": "The inverse of the cyclic last-three-slot permutation `![0, 3, 1, 2]` is `![0, 2, 3, 1]`.",
-              "signature": "lemma inv_cycle3 {C : Type} {c₁ c₂ : Fin 4 → C} {hf : IsReindexing c₁ c₂ ![0, 3, 1, 2]}\n    (i : Fin 4) : IsReindexing.inv ![0, 3, 1, 2] hf i = ![0, 2, 3, 1] i"
+              "line": 189,
+              "doc": "The inverse of the two-index swap `![1, 0]` is the swap itself.",
+              "signature": "lemma inv_swap_two_eq {c c1 : Fin 2 → C} {hf : IsReindexing c c1 ![1, 0]} (i : Fin 2) :\n    hf.inv ![1, 0] i = ![1, 0] i"
+            },
+            {
+              "text": "IsReindexing.inv_cycle_last_three_eq",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_cycle_last_three_eq",
+              "kind": "lemma",
+              "line": 195,
+              "doc": "The inverse of the cyclic permutation `![0, 3, 1, 2]` of the last three indices of a four-index tensor is `![0, 2, 3, 1]`.",
+              "signature": "lemma inv_cycle_last_three_eq {c c1 : Fin 4 → C}\n    {hf : IsReindexing c c1 ![0, 3, 1, 2]} (i : Fin 4) :\n    hf.inv ![0, 3, 1, 2] i = ![0, 2, 3, 1] i"
             }
           ],
           "exists": true
@@ -22889,10 +22897,26 @@
               "signature": "def inv {n m : ℕ} {c : Fin n → C} {c1 : Fin m → C}\n    (σ : Fin m → Fin n) (h : IsReindexing c c1 σ) : Fin n → Fin m"
             },
             {
+              "text": "IsReindexing.inv_eq_of_rightInverse",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_eq_of_rightInverse",
+              "kind": "lemma",
+              "line": 175,
+              "doc": "If `g` is a right inverse of the index relabelling `f`, then the inverse reindexing sends each index `i` to `g i`.",
+              "signature": "lemma inv_eq_of_rightInverse {n m : ℕ} {c : Fin n → C} {c1 : Fin m → C}\n    (f : Fin m → Fin n) (g : Fin n → Fin m)\n    (hfg : Function.RightInverse g f) {hf : IsReindexing c c1 f} (i : Fin n) :\n    hf.inv f i = g i"
+            },
+            {
+              "text": "IsReindexing.inv_eq_self_of_involutive",
+              "fullName": "TensorSpecies.Tensor.IsReindexing.inv_eq_self_of_involutive",
+              "kind": "lemma",
+              "line": 183,
+              "doc": "If an index relabelling `f` is an involution, then the inverse reindexing sends each index `i` to `f i`.",
+              "signature": "lemma inv_eq_self_of_involutive {n : ℕ} {c c1 : Fin n → C} (f : Fin n → Fin n)\n    (hf_inv : Function.Involutive f) {hf : IsReindexing c c1 f} (i : Fin n) :\n    hf.inv f i = f i"
+            },
+            {
               "text": "IsReindexing.comp",
               "fullName": "TensorSpecies.Tensor.IsReindexing.comp",
               "kind": "lemma",
-              "line": 223,
+              "line": 250,
               "doc": "The composition of two maps satisfying `IsReindexing` also satisfies the `IsReindexing`.",
               "signature": "lemma comp {n n1 n2 : ℕ} {c : Fin n → C} {c1 : Fin n1 → C}\n    {c2 : Fin n2 → C} {σ : Fin n1 → Fin n} {σ2 : Fin n2 → Fin n1}\n    (h : IsReindexing c c1 σ) (h2 : IsReindexing c1 c2 σ2) : IsReindexing c c2 (σ ∘ σ2)"
             },
@@ -22900,7 +22924,7 @@
               "text": "IsReindexing.symm",
               "fullName": "TensorSpecies.Tensor.IsReindexing.symm",
               "kind": "lemma",
-              "line": 213,
+              "line": 240,
               "doc": "The inverse of a map satisfying `IsReindexing c c1 σ` is a reindexing of `c1` by `c`.",
               "signature": "lemma symm {n m : ℕ} {c : Fin n → C} {c1 : Fin m → C}\n    {σ : Fin m → Fin n} (h : IsReindexing c c1 σ) : IsReindexing c1 c (h.inv σ)"
             },
@@ -22908,7 +22932,7 @@
               "text": "IsReindexing.append_congr_left",
               "fullName": "TensorSpecies.Tensor.IsReindexing.append_congr_left",
               "kind": "lemma",
-              "line": 228,
+              "line": 255,
               "doc": null,
               "signature": "lemma append_congr_left {n n' n2 : ℕ} {c : Fin n → C} {c' : Fin n' → C}\n    {σ : Fin n' → Fin n} (c2 : Fin n2 → C) (h : IsReindexing c c' σ) :\n    IsReindexing (Fin.append c c2) (Fin.append c' c2)\n      (Fin.append (Fin.castAdd n2 ∘ σ) (Fi…"
             },
@@ -22916,7 +22940,7 @@
               "text": "IsReindexing.append_congr_right",
               "fullName": "TensorSpecies.Tensor.IsReindexing.append_congr_right",
               "kind": "lemma",
-              "line": 244,
+              "line": 271,
               "doc": null,
               "signature": "lemma append_congr_right {n n' n2 : ℕ} {c : Fin n → C} {c' : Fin n' → C}\n    {σ : Fin n' → Fin n} (c2 : Fin n2 → C) (h : IsReindexing c c' σ) :\n    IsReindexing (Fin.append c2 c) (Fin.append c2 c')\n      (Fin.append (Fin.castAdd n) (Fin.na…"
             },
@@ -22924,7 +22948,7 @@
               "text": "IsReindexing.append_swap",
               "fullName": "TensorSpecies.Tensor.IsReindexing.append_swap",
               "kind": "lemma",
-              "line": 269,
+              "line": 296,
               "doc": null,
               "signature": "lemma append_swap {n n2 : ℕ} {c : Fin n → C} {c2 : Fin n2 → C} :\n    IsReindexing (Fin.append c c2) (Fin.append c2 c)\n      (Fin.append (Fin.natAdd n) (Fin.castAdd n2))"
             },
@@ -22932,7 +22956,7 @@
               "text": "IsReindexing.succAbove",
               "fullName": "TensorSpecies.Tensor.IsReindexing.succAbove",
               "kind": "lemma",
-              "line": 418,
+              "line": 445,
               "doc": "Given a reindexing of `c` by `c1` via `σ`, removing the `i`-th entry of `c1` and the `(σ i)`-th entry of `c` yields a reindexing of `c ∘ (σ i).succAbove` by `c1 ∘ i.succAbove`. This unifies `succAbove_of_eq_zero` and `succAbove_of_neq_zero` via a case split on whether `σ i = 0`. This is used for the commutation of *permutation* of indices with *evaluation* of indices.",
               "signature": "lemma succAbove {n n1 : ℕ} {c : Fin (n + 1) → C} {c1 : Fin (n1 + 1) → C}\n    {σ : Fin (n1 + 1) → Fin (n + 1)} (i : Fin (n1 + 1))\n    (h : IsReindexing c c1 σ) :\n    IsReindexing (c ∘ (σ i).succAbove) (c1 ∘ i.succAbove)\n      (if hi : σ i =…"
             },
@@ -22940,7 +22964,7 @@
               "text": "IsReindexing.succSuccAbove",
               "fullName": "TensorSpecies.Tensor.IsReindexing.succSuccAbove",
               "kind": "lemma",
-              "line": 450,
+              "line": 477,
               "doc": "Given a reindexing of `c` by `c1` via `σ` and two distinct indices `i ≠ j`, removing the `i`-th and `j`-th entries of `c1` and the `(σ i)`-th and `(σ j)`-th entries of `c` yields a reindexing of `c ∘ (σ i).succSuccAbove (σ j)` by `c1 ∘ i.succSuccAbove j`. This is used for the commutation of *permutation* of indices with *contraction* of indices.",
               "signature": "lemma succSuccAbove {n n1 : ℕ} {c : Fin (n + 1 + 1) → C}\n    {c1 : Fin (n1 + 1 + 1) → C}\n    (i j : Fin (n1 + 1 + 1)) (hij : i ≠ j)\n    {σ : Fin (n1 + 1 + 1) → Fin (n + 1 + 1)} (hσ : IsReindexing c c1 σ) :\n    IsReindexing (c ∘  (σ i).succ…"
             }
@@ -34332,7 +34356,7 @@
   "directories": [
     {
       "path": "Physlib",
-      "leanFiles": 810,
+      "leanFiles": 813,
       "hasApiMap": false
     },
     {
@@ -34822,7 +34846,7 @@
     },
     {
       "path": "Physlib/Optics",
-      "leanFiles": 8,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
@@ -34832,7 +34856,7 @@
     },
     {
       "path": "Physlib/Optics/Polarization",
-      "leanFiles": 3,
+      "leanFiles": 4,
       "hasApiMap": false
     },
     {
@@ -35137,7 +35161,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics",
-      "leanFiles": 81,
+      "leanFiles": 83,
       "hasApiMap": false
     },
     {
@@ -35167,7 +35191,7 @@
     },
     {
       "path": "Physlib/QuantumMechanics/HilbertSpaces",
-      "leanFiles": 27,
+      "leanFiles": 29,
       "hasApiMap": false
     },
     {
@@ -35607,7 +35631,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1092,
+      "leanFiles": 1091,
       "hasApiMap": false
     },
     {
@@ -36797,7 +36821,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity",
-      "leanFiles": 168,
+      "leanFiles": 167,
       "hasApiMap": false
     },
     {
@@ -36972,7 +36996,7 @@
     },
     {
       "path": "PhyslibAlpha/Relativity/Tensors",
-      "leanFiles": 10,
+      "leanFiles": 9,
       "hasApiMap": false
     },
     {
