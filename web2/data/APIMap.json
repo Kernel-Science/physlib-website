@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "538ceb73d8cf65c5057f1028c3303b3f25de66a3",
-  "generatedAt": "2027-01-01T10:24:14.347Z",
+  "commit": "c791c6d9212001e896df1cc27697fc266762c8fc",
+  "generatedAt": "2027-01-01T22:33:28.230Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -24765,7 +24765,7 @@
               "text": "minkowskiProduct_eq_zero_forall_iff",
               "fullName": "Lorentz.Vector.minkowskiProduct_eq_zero_forall_iff",
               "kind": "lemma",
-              "line": 210,
+              "line": 218,
               "doc": null,
               "signature": "lemma minkowskiProduct_eq_zero_forall_iff {d : ℕ} (p : Vector d) :\n    (∀ q : Vector d, ⟪p, q⟫ₘ = 0) ↔ p = 0"
             },
@@ -24773,7 +24773,7 @@
               "text": "adjoint",
               "fullName": "Lorentz.Vector.adjoint",
               "kind": "def",
-              "line": 246,
+              "line": 254,
               "doc": "The adjoint of a linear map from `Vector d` to itself with respect to the `minkowskiProduct`.",
               "signature": "def adjoint {d : ℕ} (f : Vector d →ₗ[ℝ] Vector d) : Vector d →ₗ[ℝ] Vector d"
             },
@@ -24781,7 +24781,7 @@
               "text": "IsLorentz",
               "fullName": "Lorentz.Vector.IsLorentz",
               "kind": "def",
-              "line": 276,
+              "line": 284,
               "doc": "A linear map `Vector d →ₗ[ℝ] Vector d` satisfies `IsLorentz` if it preserves the minkowski product.",
               "signature": "def IsLorentz {d : ℕ} (f : Vector d →ₗ[ℝ] Vector d) :\n    Prop"
             },
@@ -24789,7 +24789,7 @@
               "text": "isLorentz_iff_toMatrix_mem_lorentzGroup",
               "fullName": "Lorentz.Vector.isLorentz_iff_toMatrix_mem_lorentzGroup",
               "kind": "lemma",
-              "line": 304,
+              "line": 312,
               "doc": null,
               "signature": "lemma isLorentz_iff_toMatrix_mem_lorentzGroup {d : ℕ} (f : Vector d →ₗ[ℝ] Vector d) :\n    IsLorentz f ↔ LinearMap.toMatrix Vector.basis Vector.basis f ∈ LorentzGroup d"
             }
@@ -26620,7 +26620,7 @@
               "text": "ReferenceFrame",
               "fullName": "ClassicalMechanics.ReferenceFrame",
               "kind": "structure",
-              "line": 53,
+              "line": 77,
               "doc": "A time origin and a time-indexed spatial origin and basis in `d`-dimensional space.",
               "signature": "structure ReferenceFrame (d : ℕ) where\n  timeOrigin : Time\n  origin : Time → Space d\n  origin_smooth : ContMDiff 𝓘(ℝ) (𝓡 d) ∞ origin\n  basis : Time → Module.Basis (Fin d) ℝ (EuclideanSpace ℝ (Fin d))\n  basis_smooth : ∀ i, ContMDiff 𝓘(ℝ)…"
             },
@@ -26667,7 +26667,7 @@
               "text": "ReferenceFrame.Orthonormal",
               "fullName": "ClassicalMechanics.ReferenceFrame.Orthonormal",
               "kind": "def",
-              "line": 76,
+              "line": 100,
               "doc": "Whether the frame's coordinate basis is orthonormal at every time.",
               "signature": "def Orthonormal : Prop"
             }
@@ -26682,7 +26682,7 @@
               "text": "ReferenceFrame.IsInertial",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial",
               "kind": "structure",
-              "line": 92,
+              "line": 123,
               "doc": "Whether a reference frame is related to its initial grid by uniform translation alone.",
               "signature": "structure IsInertial (frame : ReferenceFrame d) : Prop where\n  velocity_constant : frame.velocity.IsConst\n  basis_constant : frame.basis.IsConst"
             },
@@ -26703,7 +26703,7 @@
               "text": "IsInertial.velocity",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial.velocity",
               "kind": "def",
-              "line": 103,
+              "line": 134,
               "doc": "The time-independent velocity of an inertial frame's coordinate origin.",
               "signature": "def velocity : EuclideanSpace ℝ (Fin d)"
             }
@@ -26718,7 +26718,7 @@
               "text": "IsInertial.origin_vsub_eq",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial.origin_vsub_eq",
               "kind": "lemma",
-              "line": 107,
+              "line": 138,
               "doc": "The origin of an inertial frame moves by elapsed time times its constant velocity.",
               "signature": "lemma origin_vsub_eq (t₁ t₂ : Time) :\n    frame.origin t₂ -ᵥ frame.origin t₁ = (t₂ -ᵥ t₁) • h.velocity"
             }
@@ -26733,7 +26733,7 @@
               "text": "ReferenceFrame.Vector",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector",
               "kind": "structure",
-              "line": 149,
+              "line": 200,
               "doc": "The `d` real components used to express a vector quantity relative to `frame`.",
               "signature": "structure Vector (frame : ReferenceFrame d) where\n  components : Fin d → ℝ"
             },
@@ -26744,7 +26744,7 @@
               "text": "componentEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.componentEquiv",
               "kind": "def",
-              "line": 158,
+              "line": 209,
               "doc": "Equivalence between frame vectors and coordinate components",
               "signature": "def componentEquiv : frame.Vector ≃ (Fin d → ℝ)"
             },
@@ -26752,7 +26752,7 @@
               "text": "componentLinearEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.componentLinearEquiv",
               "kind": "def",
-              "line": 171,
+              "line": 222,
               "doc": "Linear equivalence between frame vectors and coordinate components.",
               "signature": "def componentLinearEquiv : frame.Vector ≃ₗ[ℝ] (Fin d → ℝ)"
             }
@@ -26782,7 +26782,7 @@
               "text": "Vector.dispEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.dispEquiv",
               "kind": "def",
-              "line": 179,
+              "line": 230,
               "doc": "Equivalence between frame vectors and geometric displacements in space, defined by the frame's basis at time coordinate `t`.",
               "signature": "def dispEquiv (t : ℝ) : frame.Vector ≃ₗ[ℝ] EuclideanSpace ℝ (Fin d)"
             },
@@ -26790,7 +26790,7 @@
               "text": "Vector.dispIsometry",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.dispIsometry",
               "kind": "def",
-              "line": 205,
+              "line": 256,
               "doc": "The linear isometry from frame vectors to geometric displacements at time `t`.",
               "signature": "def dispIsometry (t : ℝ) : frame.Vector ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin d)"
             }
@@ -26831,7 +26831,7 @@
               "text": "norm_euclidean_if_orthonormal",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.norm_euclidean_if_orthonormal",
               "kind": "lemma",
-              "line": 219,
+              "line": 270,
               "doc": "In an orthonormal frame, the squared norm is the sum of squared components.",
               "signature": "lemma norm_euclidean_if_orthonormal : frame.Orthonormal →\n    ∀ v : frame.Vector, ‖v‖^2 = ∑ i, (v.components i)^2"
             },
@@ -26839,7 +26839,7 @@
               "text": "inner_euclidean_if_orthonormal",
               "fullName": "ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal",
               "kind": "lemma",
-              "line": 209,
+              "line": 260,
               "doc": "In an orthonormal frame, the inner product is the sum of component products.",
               "signature": "lemma inner_euclidean_if_orthonormal : frame.Orthonormal →\n    ∀ v w : frame.Vector, ⟪v, w⟫ = ∑ i, v.components i * w.components i"
             }
@@ -26857,7 +26857,7 @@
               "text": "ReferenceFrame.timeEquiv",
               "fullName": "ClassicalMechanics.ReferenceFrame.timeEquiv",
               "kind": "def",
-              "line": 72,
+              "line": 96,
               "doc": "Convert a frame's real-valued time coordinate into an instant in affine time.",
               "signature": "def timeEquiv : ℝ ≃ᵃ[ℝ] Time"
             }
@@ -26872,7 +26872,7 @@
               "text": "IsInertial.of_relative_motion",
               "fullName": "ClassicalMechanics.ReferenceFrame.IsInertial.of_relative_motion",
               "kind": "lemma",
-              "line": 119,
+              "line": 150,
               "doc": "A frame with fixed axes moving uniformly relative to an inertial frame is inertial, with velocity given by addition of the ambient velocities.",
               "signature": "lemma of_relative_motion {other : ReferenceFrame d} {u : EuclideanSpace ℝ (Fin d)}\n    (hrel : ∀ t₁ t₂, (other.origin t₂ -ᵥ frame.origin t₂) -\n      (other.origin t₁ -ᵥ frame.origin t₁) = (t₂ -ᵥ t₁) • u)\n    (hbasis : ∀ t₁ t₂, other.basis …"
             }
@@ -35631,7 +35631,7 @@
     },
     {
       "path": "PhyslibAlpha",
-      "leanFiles": 1091,
+      "leanFiles": 1094,
       "hasApiMap": false
     },
     {
@@ -35941,7 +35941,7 @@
     },
     {
       "path": "PhyslibAlpha/KineticTheory",
-      "leanFiles": 11,
+      "leanFiles": 12,
       "hasApiMap": false
     },
     {
@@ -36521,7 +36521,7 @@
     },
     {
       "path": "PhyslibAlpha/Plasma",
-      "leanFiles": 4,
+      "leanFiles": 5,
       "hasApiMap": false
     },
     {
@@ -37031,7 +37031,7 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime",
-      "leanFiles": 31,
+      "leanFiles": 32,
       "hasApiMap": false
     },
     {
@@ -37046,12 +37046,12 @@
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space",
-      "leanFiles": 15,
+      "leanFiles": 16,
       "hasApiMap": false
     },
     {
       "path": "PhyslibAlpha/SpaceAndTime/Space/Derivatives",
-      "leanFiles": 2,
+      "leanFiles": 3,
       "hasApiMap": false
     },
     {

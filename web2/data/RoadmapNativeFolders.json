@@ -1,6 +1,6 @@
 {
   "repository": "leanprover-community/physlib",
-  "revision": "538ceb73d8cf65c5057f1028c3303b3f25de66a3",
+  "revision": "c791c6d9212001e896df1cc27697fc266762c8fc",
   "folders": [
     {
       "path": "ClassicalFieldTheory",
@@ -4570,6 +4570,7 @@
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Gaussian.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/Moments.lean",
     "PhyslibAlpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean",
+    "PhyslibAlpha/KineticTheory/VelocityDistributionOfEnergy.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/Basic.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/HodgeDecomposition.lean",
     "PhyslibAlpha/LatticeQFT/OpenSquareLattice/SpanningTree.lean",
@@ -4843,6 +4844,7 @@
     "PhyslibAlpha/Plasma/Basic.lean",
     "PhyslibAlpha/Plasma/DebyeLength.lean",
     "PhyslibAlpha/Plasma/InertialLength.lean",
+    "PhyslibAlpha/Plasma/PeriodicPotential.lean",
     "PhyslibAlpha/Plasma/PlasmaFrequency.lean",
     "PhyslibAlpha/ProbabilisticTheory/Algebra/Alternative.lean",
     "PhyslibAlpha/ProbabilisticTheory/Algebra/Derivation.lean",
@@ -5331,6 +5333,7 @@
     "PhyslibAlpha/SpaceAndTime/Space/Cylindrical.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Curl.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Div.lean",
+    "PhyslibAlpha/SpaceAndTime/Space/Derivatives/Laplacian.lean",
     "PhyslibAlpha/SpaceAndTime/Space/EuclideanGroup/Isometry.lean",
     "PhyslibAlpha/SpaceAndTime/Space/FieldLineCurvature.lean",
     "PhyslibAlpha/SpaceAndTime/Space/Surfaces/HalfPlane.lean",
