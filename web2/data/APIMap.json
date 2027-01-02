@@ -1,8 +1,8 @@
 {
   "repo": "leanprover-community/physlib",
   "branch": "master",
-  "commit": "c791c6d9212001e896df1cc27697fc266762c8fc",
-  "generatedAt": "2027-01-01T22:33:28.230Z",
+  "commit": "40ede53a10312581876a9ae88b357597a551e17a",
+  "generatedAt": "2027-01-02T09:46:45.719Z",
   "nodes": [
     {
       "path": "Physlib/ClassicalFieldTheory/GaugeTheory",
@@ -8670,7 +8670,7 @@
               "fullName": "Electromagnetism.ElectromagneticPotential.ofStaticPotentials",
               "kind": "def",
               "line": 226,
-              "doc": "The creation of of an electromagnetic potential from static potentials.",
+              "doc": "The creation of an electromagnetic potential from static potentials.",
               "signature": "noncomputable def ofStaticPotentials {d} (c : SpeedOfLight) (ϕ : Space d → ℝ)\n    (A : Space d → EuclideanSpace ℝ (Fin d)) : ElectromagneticPotential d"
             },
             {
@@ -11259,7 +11259,7 @@
               "fullName": "StandardModel.HiggsField.normSq",
               "kind": "def",
               "line": 858,
-              "doc": "Given an element `φ` of `HiggsField`, `normSq φ` is defined as the the function `SpaceTime → ℝ` obtained by taking the square norm of the pointwise Higgs vector. In other words, `normSq φ x = ‖φ x‖ ^ 2`.",
+              "doc": "Given an element `φ` of `HiggsField`, `normSq φ` is defined as the function `SpaceTime → ℝ` obtained by taking the square norm of the pointwise Higgs vector. In other words, `normSq φ x = ‖φ x‖ ^ 2`.",
               "signature": "def normSq (φ : HiggsField) : SpaceTime → ℝ"
             },
             {
@@ -27139,7 +27139,7 @@
               "fullName": "Space.homEuclideanSpaceSpace",
               "kind": "def",
               "line": 260,
-              "doc": "`Space d` is homoemorphic to d-dimensional euclidean space. This is used to define the `IsManifold` instance on `Space d`.",
+              "doc": "`Space d` is homeomorphic to d-dimensional euclidean space. This is used to define the `IsManifold` instance on `Space d`.",
               "signature": "noncomputable def homEuclideanSpaceSpace (d : ℕ) : EuclideanSpace ℝ (Fin d) ≃ₜ Space d where"
             },
             {
@@ -29579,7 +29579,7 @@
               "fullName": "CanonicalEnsemble.physicalProbability",
               "kind": "def",
               "line": 739,
-              "doc": "The dimensionless physical probability density. This is is the probability density w.r.t. the measure, obtained by dividing the phase space measure by the fundamental unit `h^dof`, making the probability density `ρ_phys = ρ_math * h^dof` dimensionless.",
+              "doc": "The dimensionless physical probability density. This is the probability density w.r.t. the measure, obtained by dividing the phase space measure by the fundamental unit `h^dof`, making the probability density `ρ_phys = ρ_math * h^dof` dimensionless.",
               "signature": "noncomputable def physicalProbability (T : Temperature) (i : ι) : ℝ"
             }
           ],
